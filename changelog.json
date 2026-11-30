@@ -1,5 +1,2852 @@
 [
   {
+    "timestamp": "2026-11-30T03:25:41.696746",
+    "date": "2026-11-30",
+    "summary": {
+      "new": 43,
+      "removed": 267,
+      "updated": 2
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "Tenderbest",
+          "address": "827 TAMPINES STREET 81 #01-128 TAMPINES GROVE, MR2 520827",
+          "type": "Hawker",
+          "number": "EEHK20230000621",
+          "scheme": "Eating Establishment",
+          "id": "4e24cbe3-2ce4-461f-aaec-e706a1114d7d",
+          "postal": "520827"
+        },
+        {
+          "name": "Tuan Yuan Chicken Rice",
+          "address": "1 CHOA CHU KANG GROVE #02-01 ITE COLLEGE WEST, Stall 9, Food Fest 688236",
+          "type": "Hawker",
+          "number": "EEHK26080000042",
+          "scheme": "Eating Establishment",
+          "id": "d26ef0bb-762d-448c-a550-7374d18dc917",
+          "postal": "688236"
+        },
+        {
+          "name": "Long John Silver's",
+          "address": "1 PASIR RIS CENTRAL STREET 3 #02-31/32 518457",
+          "type": "Restaurant",
+          "number": "EERT20240000013",
+          "scheme": "Eating Establishment",
+          "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
+          "postal": "518457"
+        },
+        {
+          "name": "PEZZO",
+          "address": "1 NORTHPOINT DRIVE #B2-152 NORTHPOINT CITY 768019",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBX22010013066",
+          "scheme": "Eating Establishment",
+          "id": "49b74e8e-3054-4cf6-ac23-1aa44135302b",
+          "postal": "768019"
+        },
+        {
+          "name": "Sushi Sedap",
+          "address": "4 Tampines central 5 #B1-12 tampines mall 529510",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26040000038",
+          "scheme": "Eating Establishment",
+          "id": "91835bbb-99ee-42bf-93e0-00d0c30d65fd",
+          "postal": "529510"
+        },
+        {
+          "name": "McDonald's",
+          "address": "113 ALJUNIED AVENUE 2 #01-01 380113",
+          "type": "Restaurant",
+          "number": "EERN20020011112",
+          "scheme": "Eating Establishment",
+          "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
+          "postal": "380113"
+        },
+        {
+          "name": "MR BEAN",
+          "address": "90 HOUGANG AVENUE 10 #B1-13A HOUGANG MALL 538766",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000178",
+          "scheme": "Eating Establishment",
+          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
+          "postal": "538766"
+        },
+        {
+          "name": "TENDERFRESH Xpress",
+          "address": "118 RIVERVALE DRIVE #01-K18/k19 Rivervale Plaza 540118",
+          "type": "Restaurant",
+          "number": "EERN21060012467",
+          "scheme": "Eating Establishment",
+          "id": "fa23a2c4-12e6-4c0a-aa89-d3552d6d92cb",
+          "postal": "540118"
+        },
+        {
+          "name": "Texas Chicken",
+          "address": "10 EUNOS ROAD 8 #01-148 SINGAPORE POST CENTRE 408600",
+          "type": "Restaurant",
+          "number": "EERT20250000688",
+          "scheme": "Eating Establishment",
+          "id": "71f85807-620e-4ad7-be65-0af09af47b4d",
+          "postal": "408600"
+        },
+        {
+          "name": "Mee Bagus",
+          "address": "12 HAIG ROAD Stall 3 #01-323 Kedai Kopi 430012",
+          "type": "Hawker",
+          "number": "EEHK20250000466",
+          "scheme": "Eating Establishment",
+          "id": "cd2b1a60-2b11-4a39-95b0-a904e73d1612",
+          "postal": "430012"
+        },
+        {
+          "name": "NANDHANA'S",
+          "address": "104 SYED ALWI ROAD 207680",
+          "type": "Restaurant",
+          "number": "EERT20240000392",
+          "scheme": "Eating Establishment",
+          "id": "05e1d8f3-8f02-462c-b33f-e6fbd6e4b5c8",
+          "postal": "207680"
+        },
+        {
+          "name": "NENE CHICKEN",
+          "address": "30 FOCH ROAD #01-02 Bistro 8, Stall 4 209276",
+          "type": "Hawker",
+          "number": "EEHK26100000169",
+          "scheme": "Eating Establishment",
+          "id": "c2a3daa9-ec19-4a9f-8474-752b3cbfb1ff",
+          "postal": "209276"
+        },
+        {
+          "name": "SPICY EXPRESS",
+          "address": "678A WOODLANDS AVENUE 6 #01-07 ADMIRALTY PLACE 731678",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240000522",
+          "scheme": "Eating Establishment",
+          "id": "0b39f767-5770-4227-bda3-b802daa6a1b0",
+          "postal": "731678"
+        },
+        {
+          "name": "Sanook Kitchen",
+          "address": "1 STADIUM PLACE #01-16/K8 397628",
+          "type": "Restaurant",
+          "number": "EERN21080012848",
+          "scheme": "Eating Establishment",
+          "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
+          "postal": "397628"
+        },
+        {
+          "name": "Pho Viet-Nam",
+          "address": "1 NORTHPOINT DRIVE #02-101 , 102 , 103 NORTHPOINT CITY, BAGUS FOOD HALL (STALL 5) 768019",
+          "type": "Hawker",
+          "number": "EEHK26090000055",
+          "scheme": "Eating Establishment",
+          "id": "ef509206-8ab7-42f3-81ce-3194805f8a7a",
+          "postal": "768019"
+        },
+        {
+          "name": "My Nasi Ayam",
+          "address": "376 BUKIT BATOK STREET 31 #01-126, STALL 15, KEDAI KOPI 650376",
+          "type": "Hawker",
+          "number": "EEHK20250000708",
+          "scheme": "Eating Establishment",
+          "id": "97136e58-b08c-46b7-bfb1-e4a688331ce1",
+          "postal": "650376"
+        },
+        {
+          "name": "Texas Chicken",
+          "address": "1 PUNGGOL DRIVE #01-10/11 ONE PUNGGOL 828629",
+          "type": "Restaurant",
+          "number": "EERT26060000002",
+          "scheme": "Eating Establishment",
+          "id": "71f85807-620e-4ad7-be65-0af09af47b4d",
+          "postal": "828629"
+        },
+        {
+          "name": "STUFF'D",
+          "address": "1 JURONG EAST STREET 21 #02-17/18 609606",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240001064",
+          "scheme": "Eating Establishment",
+          "id": "a8427a3e-4663-45c2-ac3b-4a8d0f946d26",
+          "postal": "609606"
+        },
+        {
+          "name": "TASTE OF INDONESIA EXPRESS",
+          "address": "1 TAMPINES WALK #B1-K4 OUR TAMPINES HUB 528523",
+          "type": "Restaurant",
+          "number": "EERT26060000025",
+          "scheme": "Eating Establishment",
+          "id": "2e83be17-2d14-440a-9f79-7847e26d9ec1",
+          "postal": "528523"
+        },
+        {
+          "name": "MR BEAN",
+          "address": "50 BUKIT BATOK WEST AVENUE 3 BUKIT BATOK POLYCLINIC 659164",
+          "type": "Restaurant",
+          "number": "EERT20220000157",
+          "scheme": "Eating Establishment",
+          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
+          "postal": "659164"
+        },
+        {
+          "name": "MEE CIK LING",
+          "address": "376 BUKIT BATOK STREET 31 Stall 10, Kedai Kopi #01-126 650376",
+          "type": "Hawker",
+          "number": "EEHK26070000071",
+          "scheme": "Eating Establishment",
+          "id": "1a953c97-8df7-4ac1-bb86-f7975a4b7b2a",
+          "postal": "650376"
+        },
+        {
+          "name": "Mee Bagus",
+          "address": "380 CLEMENTI AVENUE 5 #01-376 Kedai Kopi, Stall 3 120380",
+          "type": "Hawker",
+          "number": "EEHK20250000467",
+          "scheme": "Eating Establishment",
+          "id": "cd2b1a60-2b11-4a39-95b0-a904e73d1612",
+          "postal": "120380"
+        },
+        {
+          "name": "Tenderbest",
+          "address": "888 WOODLANDS DRIVE 50 #01-733 888 PLAZA, Stall 9 730888",
+          "type": "Hawker",
+          "number": "EEHN21060012452",
+          "scheme": "Eating Establishment",
+          "id": "4e24cbe3-2ce4-461f-aaec-e706a1114d7d",
+          "postal": "730888"
+        },
+        {
+          "name": "Telur Thai (S19) @ Kopitiam Tampines Mall",
+          "address": "4 TAMPINES CENTRAL 5 #04-27 TAMPINES MALL, Stall 19 529510",
+          "type": "Hawker",
+          "number": "EEHK20240000079",
+          "scheme": "Eating Establishment",
+          "id": "135a9f83-f2f4-40b3-8aac-e663ee9034df",
+          "postal": "529510"
+        },
+        {
+          "name": "Mee Bagus",
+          "address": "376 BUKIT BATOK STREET 31 #01-126, Stall 14, Kedai Kopi 650376",
+          "type": "Hawker",
+          "number": "EEHK25120000008",
+          "scheme": "Eating Establishment",
+          "id": "cd2b1a60-2b11-4a39-95b0-a904e73d1612",
+          "postal": "650376"
+        },
+        {
+          "name": "TEXAS CHICKEN",
+          "address": "1 PASIR RIS CLOSE #01-K101/K102/K103/K101A E!HUB@DOWNTOWN EAST 519599",
+          "type": "Restaurant",
+          "number": "EERT20240001301",
+          "scheme": "Eating Establishment",
+          "id": "53c88848-1280-4fee-b6dc-b5d1d941c07d",
+          "postal": "519599"
+        },
+        {
+          "name": "Sanook Kitchen",
+          "address": "16 LORONG MAMBONG HOLLAND VILLAGE 277677",
+          "type": "Restaurant",
+          "number": "EERN21080012849",
+          "scheme": "Eating Establishment",
+          "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
+          "postal": "277677"
+        },
+        {
+          "name": "SPRINGLEAF PRATA PLACE",
+          "address": "1 WOODLANDS STREET 81 #01-01 WOODLANDS COMMUNITY CLUB (U/C) 738526",
+          "type": "Restaurant",
+          "number": "EERT26100000018",
+          "scheme": "Eating Establishment",
+          "id": "97aab0ac-414e-458a-9758-d335f07b1e6b",
+          "postal": "738526"
+        },
+        {
+          "name": "READY TO EAT CORNER",
+          "address": "955 UPPER CHANGI ROAD NORTH 507662",
+          "type": "Food Kiosk",
+          "number": "EEFK26110000007",
+          "scheme": "Eating Establishment",
+          "id": "fb3f761e-6c41-44bc-b72e-028c75a57a71",
+          "postal": "507662"
+        },
+        {
+          "name": "NENE CHICKEN",
+          "address": "628 SENJA ROAD STALL 8, KOPITIAM CORNER #01-07 SENJA CENTRE 670628",
+          "type": "Hawker",
+          "number": "EEHK26030000072",
+          "scheme": "Eating Establishment",
+          "id": "c2a3daa9-ec19-4a9f-8474-752b3cbfb1ff",
+          "postal": "670628"
+        },
+        {
+          "name": "Telur Thai",
+          "address": "127 PLANTATION CRESCENT #03-02 KOUFU PLANTATION PLAZA, Stall 4 690127",
+          "type": "Hawker",
+          "number": "EEHK20250000775",
+          "scheme": "Eating Establishment",
+          "id": "7001901a-4b95-4a8b-8989-93cb7b0f369a",
+          "postal": "690127"
+        },
+        {
+          "name": "TENDERFRESH XPRESS",
+          "address": "118 RIVERVALE DRIVE #01-K18/k19 Rivervale Plaza 540118",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26040000057",
+          "scheme": "Eating Establishment",
+          "id": "fa23a2c4-12e6-4c0a-aa89-d3552d6d92cb",
+          "postal": "540118"
+        },
+        {
+          "name": "SAAP SAAP THAI",
+          "address": "1 PASIR RIS CENTRAL STREET 3 #02-24,#02-K01 WHITE SANDS 518457",
+          "type": "Restaurant",
+          "number": "EERT26020000076",
+          "scheme": "Eating Establishment",
+          "id": "9589c31f-fee1-4b1e-925f-755094a68b7a",
+          "postal": "518457"
+        },
+        {
+          "name": "SUPER SUSHI",
+          "address": "4 TAMPINES CENTRAL 5 #B1-K4 TAMPINES MALL 529510",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240000837",
+          "scheme": "Eating Establishment",
+          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
+          "postal": "529510"
+        },
+        {
+          "name": "MINORA CUISINE",
+          "address": "117 SYED ALWI ROAD 207685",
+          "type": "Restaurant",
+          "number": "EERX22020013462",
+          "scheme": "Eating Establishment",
+          "id": "338841a2-3dc5-4d28-bc6c-1d4bb184b13d",
+          "postal": "207685"
+        },
+        {
+          "name": "SUPER SUSHI",
+          "address": "50 JURONG GATEWAY ROAD #B1-28 JEM 608549",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26070000003",
+          "scheme": "Eating Establishment",
+          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
+          "postal": "608549"
+        },
+        {
+          "name": "MR BEAN",
+          "address": "1 BUKIT BATOK CENTRAL LINK #01-07A WEST MALL 658713",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000215",
+          "scheme": "Eating Establishment",
+          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
+          "postal": "658713"
+        },
+        {
+          "name": "MR BEAN",
+          "address": "10 SINARAN DRIVE #01-21 SQUARE 2 307506",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000206",
+          "scheme": "Eating Establishment",
+          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
+          "postal": "307506"
+        },
+        {
+          "name": "SUPER SUSHI",
+          "address": "1 JURONG WEST CENTRAL 2 #B1-03A JURONG POINT 648886",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26030000032",
+          "scheme": "Eating Establishment",
+          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
+          "postal": "648886"
+        },
+        {
+          "name": "Tenderbest (S9)@ FF 419 F&B",
+          "address": "419 TAMPINES STREET 41 #01-80 SUN PLAZA GARDENS, Stall 9 520419",
+          "type": "Hawker",
+          "number": "EEHK20230001206",
+          "scheme": "Eating Establishment",
+          "id": "7dc87f27-8aaa-4803-a900-d02f6eaddb56",
+          "postal": "520419"
+        },
+        {
+          "name": "TASTE OF INDONESIA EXPRESS",
+          "address": "1 JELEBU ROAD #01-42 BUKIT PANJANG PLAZA 677743",
+          "type": "Restaurant",
+          "number": "EERT26060000029",
+          "scheme": "Eating Establishment",
+          "id": "2e83be17-2d14-440a-9f79-7847e26d9ec1",
+          "postal": "677743"
+        },
+        {
+          "name": "MR BEAN",
+          "address": "205 HOUGANG STREET 21 #01-07 HEARTLAND MALL- KOVAN 530205",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000180",
+          "scheme": "Eating Establishment",
+          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
+          "postal": "530205"
+        },
+        {
+          "name": "My Nasi Ayam",
+          "address": "12 HAIG ROAD Stall 7 #01-323 HAIG VIEW (Kedai Kopi), Stall 7 430012",
+          "type": "Hawker",
+          "number": "EEHK20250000711",
+          "scheme": "Eating Establishment",
+          "id": "97136e58-b08c-46b7-bfb1-e4a688331ce1",
+          "postal": "430012"
+        }
+      ],
+      "removed": [
+        {
+          "name": "Sunbo Chicken Rice & Ayam Penyet (S7) @ Koufu Wisteria Mall",
+          "address": "598 YISHUN RING ROAD #B1-01 WISTERIA MALL, stall 7 768698",
+          "type": "Hawker",
+          "number": "EEHK20250000046",
+          "scheme": "Eating Establishment",
+          "id": "d39ecc4a-8871-4d09-a761-294fc806cd31",
+          "postal": "768698"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "133 NEW BRIDGE ROAD #B1-37 CHINATOWN POINT 059413",
+          "type": "Restaurant",
+          "number": "EERN21110013103",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "059413"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "888 WOODLANDS DRIVE 50 #01-729 730888",
+          "type": "Restaurant",
+          "number": "EERN21110013025",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "730888"
+        },
+        {
+          "name": "Mr Biryani",
+          "address": "27 UPPER EAST COAST ROAD CRESCENDO BUILDING 455211",
+          "type": "Restaurant",
+          "number": "EERT20250000792",
+          "scheme": "Eating Establishment",
+          "id": "46331d71-1210-4d8d-b02d-42b088e1f7e0",
+          "postal": "455211"
+        },
+        {
+          "name": "Sunbo Express Penyet + BBQ",
+          "address": "7 PASIR RIS CENTRAL #B2-17 PASIR RIS MALL, STALL 3, BAGUS 519612",
+          "type": "Hawker",
+          "number": "EEHK26060000064",
+          "scheme": "Eating Establishment",
+          "id": "651dc2a9-617c-4720-9db6-68b89d6b445b",
+          "postal": "519612"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "5 STADIUM WALK #01-31 LEISURE PARK KALLANG 397693",
+          "type": "Restaurant",
+          "number": "EERT20240001182",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "397693"
+        },
+        {
+          "name": "A&W",
+          "address": "53 ANG MO KIO AVENUE 3 #B1-47/48/ 51/51A AMK HUB 569933",
+          "type": "Restaurant",
+          "number": "EERN21110013211",
+          "scheme": "Eating Establishment",
+          "id": "6582f2a0-3687-45a5-8822-fe3666534ec0",
+          "postal": "569933"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "2 BUKIT BATOK WEST AVENUE 7 #01-09A HOME TEAM NS BUKIT BATOK CLUBHOUSE 659003",
+          "type": "Restaurant",
+          "number": "EERN21110013031",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "659003"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "208D NEW UPPER CHANGI ROAD #01-01 bedok town square 464208",
+          "type": "Restaurant",
+          "number": "EERN21110012986",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "464208"
+        },
+        {
+          "name": "Warehouse @ Chrisna Jenio Pte Ltd (Auntie Anne’s / RROOLL)",
+          "address": "1 JURONG WEST CENTRAL 2 #01-K2 JURONG POINT 648886",
+          "type": "Restaurant",
+          "number": "EERT20240001138",
+          "scheme": "Eating Establishment",
+          "id": "b75b12a6-173e-403b-984f-ea338662de63",
+          "postal": "648886"
+        },
+        {
+          "name": "Chicken Rice (S12)@Food Club Ngee Ann Polytechnic",
+          "address": "535 CLEMENTI ROAD #01-01 NGEE ANN POLYTECHNIC (Blk 22), Stall 12 599489",
+          "type": "Hawker",
+          "number": "EEHK20220000543",
+          "scheme": "Eating Establishment",
+          "id": "c8ec167b-198c-440b-aff2-e0577d016673",
+          "postal": "599489"
+        },
+        {
+          "name": "SOLDIER CHICKEN (S5) @ Broadway Coffeeshop Serangoon",
+          "address": "261 SERANGOON CENTRAL DRIVE #01-15, STALL 5 550261",
+          "type": "Hawker",
+          "number": "EEHK20240000943",
+          "scheme": "Eating Establishment",
+          "id": "a5d7798d-2745-4fc3-8fc7-dfb78bf3dd60",
+          "postal": "550261"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "678A WOODLANDS AVENUE 6 #01-04 ADMIRALTY PLACE 731678",
+          "type": "Restaurant",
+          "number": "EERT20230000292",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "731678"
+        },
+        {
+          "name": "Poulet",
+          "address": "201 VICTORIA STREET #04-12 BUGIS+ 188067",
+          "type": "Restaurant",
+          "number": "EERN21110013062",
+          "scheme": "Eating Establishment",
+          "id": "7ff20024-e719-4938-b00e-547276bea89c",
+          "postal": "188067"
+        },
+        {
+          "name": "Sunbo Express Chicken Rice + BBQ",
+          "address": "30 HOSPITAL BOULEVARD Stall 03 Foodgle Hub National Cancer Centre Singapore #02-06 Foodgle Hub National Cancer Centre Singapore, STALL 3 168583",
+          "type": "Hawker",
+          "number": "EEHK20250000614",
+          "scheme": "Eating Establishment",
+          "id": "34bbed7f-c497-4a75-88ce-e870d1614c51",
+          "postal": "168583"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 LENTOR CENTRAL #01-21/22 LENTOR MODERN 788887",
+          "type": "Restaurant",
+          "number": "EERT26040000017",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "788887"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "6 EU TONG SEN STREET #01-66 The Central 059817",
+          "type": "Restaurant",
+          "number": "EERN21110013154",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "059817"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "9 BISHAN PLACE #01-21 JUNCTION 8 SHOPPING CENTRE 579837",
+          "type": "Restaurant",
+          "number": "EERN21110013007",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "579837"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 PASIR RIS CENTRAL STREET 3 #01-14-15 WHITE SANDS 518457",
+          "type": "Restaurant",
+          "number": "EERN21110013028",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "518457"
+        },
+        {
+          "name": "Bai Wei Xiang Ayam Penyet & Chicken Rice (S7)@Foodgle Hub NTU 23",
+          "address": "38 NANYANG CRESCENT #01-51-58 BLK 23, Stall 7 636866",
+          "type": "Hawker",
+          "number": "EEHN21050012325",
+          "scheme": "Eating Establishment",
+          "id": "d2fd5544-21f8-4501-af66-a11689bda2cd",
+          "postal": "636866"
+        },
+        {
+          "name": "Sunbo Express Penyet + BBQ",
+          "address": "70 COMPASSVALE BOW #02-K05 BUANGKOK HAWKER CENTRE 544692",
+          "type": "Hawker",
+          "number": "EEHK25110000036",
+          "scheme": "Eating Establishment",
+          "id": "83a017ba-c8a8-47d1-ad25-cef9b7f89a63",
+          "postal": "544692"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 JELEBU ROAD #02-11 BUKIT PANJANG PLAZA 677743",
+          "type": "Restaurant",
+          "number": "EERN21110013181",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "677743"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 RAFFLES PLACE #02-24 ONE RAFFLES PLACE 048616",
+          "type": "Restaurant",
+          "number": "EERN21110013105",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "048616"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 JELEBU ROAD #02-12/13 BUKIT PANJANG PLAZA 677743",
+          "type": "Restaurant",
+          "number": "EERN21110013034",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "677743"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "930 YISHUN AVENUE 2 #B2-03 NORTHPOINT 769098",
+          "type": "Restaurant",
+          "number": "EERN21110013117",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "769098"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 PASIR RIS CLOSE #01-337 E!AVENUE@DOWNTOWN EAST 519599",
+          "type": "Restaurant",
+          "number": "EERN21110013012",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "519599"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "313 ORCHARD ROAD #B3-01 313 @ SOMERSET 238895",
+          "type": "Restaurant",
+          "number": "EERN21110013158",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "238895"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "2 SIMEI STREET 3 #01-03 CHANGI GENERAL HOSPITAL 529889",
+          "type": "Restaurant",
+          "number": "EERN21110013173",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "529889"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "78 AIRPORT BOULEVARD #B2-245 JEWEL CHANGI AIRPORT 819666",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230001040",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "819666"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "21 CHOA CHU KANG NORTH 6 #01-19/20 YEWTEE POINT 689578",
+          "type": "Restaurant",
+          "number": "EERN21110013035",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "689578"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "50 TAMPINES NORTH DRIVE 2 #03 COURTS MEGASTORE 528766",
+          "type": "Restaurant",
+          "number": "EERN21110013167",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "528766"
+        },
+        {
+          "name": "Wholesome @ HPB",
+          "address": "3 SECOND HOSPITAL AVENUE #01-04 HEALTH PROMOTION BOARD 168937",
+          "type": "Restaurant",
+          "number": "EERT20230000993",
+          "scheme": "Eating Establishment",
+          "id": "3425a5a6-1c57-4f29-8450-f87d65a46491",
+          "postal": "168937"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "14 SCOTTS ROAD #01-36 FAR EAST PLAZA 228213",
+          "type": "Restaurant",
+          "number": "EERN21110013099",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "228213"
+        },
+        {
+          "name": "JUST BREWIN",
+          "address": "452 RACE COURSE ROAD #01 218696",
+          "type": "Restaurant",
+          "number": "EERT20240001179",
+          "scheme": "Eating Establishment",
+          "id": "240ab020-9379-4b1d-b463-ef28cff27efa",
+          "postal": "218696"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "2 TELOK BLANGAH WAY #01-06A SAFRA Clubhouse (Mount Faber) 098803",
+          "type": "Restaurant",
+          "number": "EERN21110013183",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "098803"
+        },
+        {
+          "name": "HAI GE JI BEEF NOODLES",
+          "address": "68 ORCHARD ROAD #06-15/17 PLAZA SINGAPURA, STALL 11, KOPITIAM FOODHALL 238839",
+          "type": "Hawker",
+          "number": "EEHK26080000068",
+          "scheme": "Eating Establishment",
+          "id": "7e52d575-69ed-499e-97c1-a3bdcc9705d0",
+          "postal": "238839"
+        },
+        {
+          "name": "Sunbo Express Penyet + BBQ",
+          "address": "469 BUKIT BATOK WEST AVENUE 9 #01-20 HARMONY VILLAGE @ BUKIT BATOK, STALL 20 650469",
+          "type": "Hawker",
+          "number": "EEHK20250000763",
+          "scheme": "Eating Establishment",
+          "id": "83a017ba-c8a8-47d1-ad25-cef9b7f89a63",
+          "postal": "650469"
+        },
+        {
+          "name": "Hong Kong Street Live BBQ Seafood (MR6)@Kopitiam Lau Pa Sat",
+          "address": "18 RAFFLES QUAY TELOK AYER FESTIVAL MARKET, Stall 51 to 53 048582",
+          "type": "Hawker",
+          "number": "EEHK20240000548",
+          "scheme": "Eating Establishment",
+          "id": "d7b5f38f-ab08-4f2e-a113-dce2f59b8bd4",
+          "postal": "048582"
+        },
+        {
+          "name": "GRAIN PTE. LTD.",
+          "address": "5 BURN ROAD #05-01, #06-03 TEE YIH JIA FOOD BUILDING 369972",
+          "type": "Catering Company",
+          "number": "FPGN21100001606",
+          "scheme": "Food Preparation Area",
+          "id": "22592f09-eb20-4ce8-992d-6d2d6b07c620",
+          "postal": "369972"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "8 RAFFLES AVENUE #01-06/08 ESPLANADE MALL 039802",
+          "type": "Restaurant",
+          "number": "EERT20230001132",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "039802"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 JURONG WEST CENTRAL 2 #01-33A JURONG POINT SHOPPING CENTRE 648886",
+          "type": "Restaurant",
+          "number": "EERN21110013172",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "648886"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "475 CHOA CHU KANG AVENUE 3 #01-32 SUNSHINE PLACE 680475",
+          "type": "Restaurant",
+          "number": "EERT20240000064",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "680475"
+        },
+        {
+          "name": "Korean Cuisine (S6) @ Cantine Northpoint City",
+          "address": "1 NORTHPOINT DRIVE #02-101/102/103 NORTHPOINT CITY, STALL 6 768019",
+          "type": "Hawker",
+          "number": "EEHK20230001139",
+          "scheme": "Eating Establishment",
+          "id": "47aba601-eea8-4795-a865-698b4634ab7e",
+          "postal": "768019"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "8A Marina Boulevard #B2-19 Marina Bay Link Mall 018984",
+          "type": "Restaurant",
+          "number": "EERN21110013205",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "018984"
+        },
+        {
+          "name": "Happiness Chicken Rice",
+          "address": "1 JURONG EAST STREET 21 Stall No 7 @ Fork & Spoon Ng Teng Fong General Hospital #02-01A, #02-01B NG TENG FONG GENERAL HOSPITAL (TOWER B) 609606",
+          "type": "Hawker",
+          "number": "EEHK25120000044",
+          "scheme": "Eating Establishment",
+          "id": "e9a33dc4-1c73-4279-a87b-3fdd6ed1d1b9",
+          "postal": "609606"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "133 CANBERRA VIEW #02-13 CANBERRA PLAZA 750133",
+          "type": "Restaurant",
+          "number": "EERT26010000132",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "750133"
+        },
+        {
+          "name": "Sunbo Chicken Rice (MR3)@Cookhouse Whitesands",
+          "address": "1 PASIR RIS CENTRAL STREET 3 #03-01/02/03-26 518457",
+          "type": "Hawker",
+          "number": "EEHK20240000245",
+          "scheme": "Eating Establishment",
+          "id": "0ee563ea-5d79-4566-8cd7-c11ff9b43081",
+          "postal": "518457"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 PASIR RIS CENTRAL STREET 3 #03-03 White Sands Shopping Centre 518457",
+          "type": "Restaurant",
+          "number": "EERN21110013204",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "518457"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "30 SEMBAWANG DRIVE #01-25 SUN PLAZA 757713",
+          "type": "Restaurant",
+          "number": "EERN21110013022",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "757713"
+        },
+        {
+          "name": "Soldier Chicken",
+          "address": "61 TEBAN GARDENS ROAD Stall 8 #02-11 Fu Fa Cafe 600061",
+          "type": "Hawker",
+          "number": "EEHK26010000107",
+          "scheme": "Eating Establishment",
+          "id": "405105ab-965c-4bf6-8223-295fecba43e8",
+          "postal": "600061"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "598 Yishun Ring Road #B1-08 WISTERIA 768698",
+          "type": "Restaurant",
+          "number": "EERN21110013194",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "768698"
+        },
+        {
+          "name": "HAI GE JI BEEF NOODLES",
+          "address": "461 YISHUN AVENUE 6 #01-01 BLOSSOM SPRING @ YISHUN 760461",
+          "type": "Restaurant",
+          "number": "EERT26010000128",
+          "scheme": "Eating Establishment",
+          "id": "7e52d575-69ed-499e-97c1-a3bdcc9705d0",
+          "postal": "760461"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "80 MANDAI LAKE ROAD SINGAPORE ZOOLOGICAL GARDENS 729826",
+          "type": "Restaurant",
+          "number": "EERN21110012987",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "729826"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "78 AIRPORT BOULEVARD #B2-230 JEWEL CHANGI AIRPORT 819666",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26010000058",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "819666"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 CHOA CHU KANG STREET 53 #02-04 CHOA CHU KANG SPORTS CENTRE 689236",
+          "type": "Restaurant",
+          "number": "EERN22020013467",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "689236"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 BUKIT BATOK CENTRAL LINK #01-25/43 WEST MALL 658713",
+          "type": "Restaurant",
+          "number": "EERN21110013020",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "658713"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "23 SERANGOON CENTRAL #B1-32/33 NEX 556083",
+          "type": "Restaurant",
+          "number": "EERN21110013006",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "556083"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "10 PAYA LEBAR ROAD #B2-K7 PAYA LEBAR QUARTER,B2-K7 409057",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21110012955",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "409057"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "60 JURONG WEST STREET 91 #01-02 NANYANG COMMUNITY CLUB 649040",
+          "type": "Restaurant",
+          "number": "EERN21110013037",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "649040"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "190 LORONG 6 TOA PAYOH #01-578 310190",
+          "type": "Restaurant",
+          "number": "EERN21110013015",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "310190"
+        },
+        {
+          "name": "Kawan bowl scrambled egg rice (S26) @ Kopitiam Anchorvale Village.",
+          "address": "339 ANCHORVALE ROAD #02-26 540339",
+          "type": "Hawker",
+          "number": "EEHK20240001024",
+          "scheme": "Eating Establishment",
+          "id": "80365507-9fc0-49f0-bac0-68ccd3b5ecd8",
+          "postal": "540339"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "168 PUNGGOL FIELD #01-11/12 PUNGGOL PLAZA 820168",
+          "type": "Restaurant",
+          "number": "EERN21110013155",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "820168"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "604 SEMBAWANG ROAD #02-25 SEMBAWANG SHOPPING CENTRE 758459",
+          "type": "Restaurant",
+          "number": "EERT20230000436",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "758459"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "21 TAMPINES AVENUE 1 #01-03 TEMASEK POLYTECHNIC,BLK 30B 529757",
+          "type": "Restaurant",
+          "number": "EERN21110013120",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "529757"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "84 PUNGGOL WAY #01-84 PUNGGOL COAST HAWKER CENTRE 829911",
+          "type": "Restaurant",
+          "number": "EERT25100000050",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "829911"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "133 NEW BRIDGE ROAD #01-35 CHINATOWN POINT 059413",
+          "type": "Restaurant",
+          "number": "EERN21110012975",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "059413"
+        },
+        {
+          "name": "Namtown",
+          "address": "925 Yishun Central 1, (MR1) #01-211 Kedai Kopi Coffeeshop 760925",
+          "type": "Hawker",
+          "number": "EEHK25110000056",
+          "scheme": "Eating Establishment",
+          "id": "6ea78e70-d295-42ec-b30c-f5553cff5dd1",
+          "postal": "760925"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "83 PUNGGOL CENTRAL #B1-K13A WATERWAY POINT 828761",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000303",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "828761"
+        },
+        {
+          "name": "Buhari Cafe & Restaurant Indian Muslim Food",
+          "address": "80 AIRPORT BOULEVARD Upper Basement Canteen S1 THE ORCHIS FOOD COURT@CHANGI AIRPORT TERMINAL 1 819642",
+          "type": "Hawker",
+          "number": "EEHK25110000009",
+          "scheme": "Eating Establishment",
+          "id": "2c63e59a-0254-4edb-8ccb-22ce5afd963a",
+          "postal": "819642"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "598 YISHUN RING ROAD #01-13/58 WISTERIA MALL 768698",
+          "type": "Restaurant",
+          "number": "EERN21110012985",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "768698"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "6 POTONG PASIR AVENUE 2 #01-05 POTONG PASIR COMMUNITY CLUB 358361",
+          "type": "Restaurant",
+          "number": "EERN21110012995",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "358361"
+        },
+        {
+          "name": "Sunbo Express Chicken Rice",
+          "address": "1 PUNGGOL COAST ROAD MR3, Foodgle Hub #01-10 DIGIPEN INSTITUTE TECHNOLOGY OF SINGAPORE 828608",
+          "type": "Hawker",
+          "number": "EEHK26060000063",
+          "scheme": "Eating Establishment",
+          "id": "888d9fe5-c71c-4e38-9f0f-46e898639143",
+          "postal": "828608"
+        },
+        {
+          "name": "Sunbo Chicken Rice (S11)@Koufu KKWCH",
+          "address": "100 BUKIT TIMAH ROAD #01-28 KK WOMEN's AND CHILDREN's HOSPITAL, Stall 11 229899",
+          "type": "Hawker",
+          "number": "EEHK20240000978",
+          "scheme": "Eating Establishment",
+          "id": "a456af07-c644-4947-90c0-804e5cae0493",
+          "postal": "229899"
+        },
+        {
+          "name": "RROOLL",
+          "address": "1 SENGKANG SQUARE #B1-18 COMPASS ONE 545078",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000950",
+          "scheme": "Eating Establishment",
+          "id": "98647a82-0b52-4624-82e9-e1f7d5600687",
+          "postal": "545078"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 Tampines Walk #B1-52A Tampines Hub 528523",
+          "type": "Restaurant",
+          "number": "EERN21110013193",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "528523"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 ORCHID CLUB ROAD #01-38 ORCHID COUNTRY CLUB (POOLSIDE) 769162",
+          "type": "Hawker",
+          "number": "EEHN21110013003",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "769162"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "370 ALEXANDRA ROAD #01-15/16 ANCHORPOINT SHOPPING CENTRE 159953",
+          "type": "Restaurant",
+          "number": "EERN21110012974",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "159953"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "110 SENGKANG EAST WAY #02-07/08 SENGKANG GENERAL HOSPITAL 544886",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230000088",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "544886"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "51 UPPER SERANGOON ROAD #01-06 THE POIZ CENTRE 347697",
+          "type": "Restaurant",
+          "number": "EERN21110013148",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "347697"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "3 SILOSO ROAD #01-01 098977",
+          "type": "Restaurant",
+          "number": "EERT20240000224",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "098977"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "163 TANGLIN ROAD #B1-#120 TANGLIN MALL 247933",
+          "type": "Restaurant",
+          "number": "EERT25110000049",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "247933"
+        },
+        {
+          "name": "PASTRY COUNTER @ CAROUSEL",
+          "address": "25 SCOTTS ROAD SCOTTSWALK 228220",
+          "type": "Food Station",
+          "number": "EEDN21110000186",
+          "scheme": "Eating Establishment",
+          "id": "1aaac618-da3d-4525-9db1-2e772d96bd0a",
+          "postal": "228220"
+        },
+        {
+          "name": "SOLDIER CHICKEN PASTA - WESTERN (MR1) @ HONG LEE",
+          "address": "7 EUNOS CRESCENT #01-2665, STALL MR1 400007",
+          "type": "Hawker",
+          "number": "EEHK20230000961",
+          "scheme": "Eating Establishment",
+          "id": "3316fa52-df05-479f-8f9c-fd30b89bfe05",
+          "postal": "400007"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "20 Ah Hood Road #01-33/34 Zhongshan Mall 329984",
+          "type": "Restaurant",
+          "number": "EERN21110013175",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "329984"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "15 TAMPINES CENTRAL 1 #B1-07 TAMPINES MRT STATION (DT32) 529544",
+          "type": "Restaurant",
+          "number": "EERT26040000059",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "529544"
+        },
+        {
+          "name": "CENTRAL KITCHEN @ CAROUSEL",
+          "address": "25 SCOTTS ROAD SCOTTSWALK 228220",
+          "type": "Central Kitchen",
+          "number": "FPCN21110001615",
+          "scheme": "Food Preparation Area",
+          "id": "15714ea2-da8f-4707-8f9b-3bef26bbb7c6",
+          "postal": "228220"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "78 AIRPORT BOULEVARD #B2-275 /276/277, JEWEL CHANGI AIRPORT 819666",
+          "type": "Restaurant",
+          "number": "EERN21110013000",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "819666"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "118 RIVERVALE DRIVE #01-31 RIVERVALE PLAZA 540118",
+          "type": "Restaurant",
+          "number": "EERN21110013001",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "540118"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "762 JURONG WEST STREET 75 #01-324 Gek Poh Shopping Centre 640762",
+          "type": "Restaurant",
+          "number": "EERN21110013206",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "640762"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "162 BUKIT MERAH CENTRAL #01-3555 150162",
+          "type": "Restaurant",
+          "number": "EERN21110012984",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "150162"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "930 YISHUN AVENUE 2 #B1-25 769098",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21110012959",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "769098"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "802 BUKIT BATOK WEST AVENUE 5 #01-14 BUKIT GOMBAK MRT STATION 659083",
+          "type": "Restaurant",
+          "number": "EERN21110013203",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "659083"
+        },
+        {
+          "name": "Kawan Bowl Scrambled Egg Rice (S2) @ Kopitiam Sunshine Place",
+          "address": "475 CHOA CHU KANG AVENUE 3 #01-31 SUNSHINE PLACE, Stall 2 680475",
+          "type": "Hawker",
+          "number": "EEHK20240001022",
+          "scheme": "Eating Establishment",
+          "id": "6b056e75-9556-462d-b622-72192bb6141e",
+          "postal": "680475"
+        },
+        {
+          "name": "Soldier Chicken",
+          "address": "623 ELIAS ROAD STALL 1 #01-02 Coffee United Elias Mall 510623",
+          "type": "Hawker",
+          "number": "EEHK26020000083",
+          "scheme": "Eating Establishment",
+          "id": "405105ab-965c-4bf6-8223-295fecba43e8",
+          "postal": "510623"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "201 BOON LAY WAY #01-06 LAKESIDE MRT STATION 649845",
+          "type": "Restaurant",
+          "number": "EERT20220000962",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "649845"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "10 HOSPITAL BOULEVARD #01-04 OUTRAM COMMUNITY HOSPITAL 168582",
+          "type": "Restaurant",
+          "number": "EERT20240000170",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "168582"
+        },
+        {
+          "name": "Sunbo Express Chicken Rice + BBQ",
+          "address": "180 ANG MO KIO AVENUE 8 Blk E Stall 02 Foodgle Hub North Canteen #02 NANYANG POLYTECHNIC (NYP) 569830",
+          "type": "Hawker",
+          "number": "EEHK26010000065",
+          "scheme": "Eating Establishment",
+          "id": "a4c435f2-b282-4b26-af75-559cc09a6dba",
+          "postal": "569830"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "883 WOODLANDS STREET 82 #01-472 WOODLANDS NORTH PLAZA 730883",
+          "type": "Restaurant",
+          "number": "EERN21110013040",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "730883"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 VISTA EXCHANGE GREEN #B1-13 THE STAR VISTA 138617",
+          "type": "Restaurant",
+          "number": "EERT20240000225",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "138617"
+        },
+        {
+          "name": "Namtown",
+          "address": "678A WOODLANDS AVENUE 6 #01-03 ADMIRALTY WET MARKET & FOOD CENTRE 731678",
+          "type": "Restaurant",
+          "number": "EERT26060000017",
+          "scheme": "Eating Establishment",
+          "id": "bbbdedc5-bef4-4f58-968c-286a553ce4ba",
+          "postal": "731678"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 SENGKANG SQUARE #B1-15 COMPASS ONE 545078",
+          "type": "Restaurant",
+          "number": "EERN21110012991",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "545078"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "45 TELOK BLANGAH DRIVE #01-58/163 BLANGAH COURT 100045",
+          "type": "Restaurant",
+          "number": "EERT20240001153",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "100045"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "480 LORONG 6 TOA PAYOH #01-13 HDB HUB 310480",
+          "type": "Restaurant",
+          "number": "EERN21110013208",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "310480"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "252 NORTH BRIDGE ROAD #B1-36 RAFFLES CITY SHOPPING CENTRE 179103",
+          "type": "Restaurant",
+          "number": "EERN21110013176",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "179103"
+        },
+        {
+          "name": "Indonesian (S15) @  Food Club Ngee Ann Polytechnic",
+          "address": "535 CLEMENTI ROAD #01-01 NGEE ANN POLYTECHNIC Blk 22, Stall 15 599489",
+          "type": "Hawker",
+          "number": "EEHK20220000936",
+          "scheme": "Eating Establishment",
+          "id": "f7c7fb45-459c-4718-a06b-02998aa3732b",
+          "postal": "599489"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "1 BUKIT BATOK CENTRAL LINK #01-42 WEST MALL 658713",
+          "type": "Restaurant",
+          "number": "EERT25110000045",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "658713"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 SENGKANG SQUARE #01-20 COMPASS ONE 545078",
+          "type": "Restaurant",
+          "number": "EERN21110013126",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "545078"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "139 TAMPINES STREET 11 #01-66 521139",
+          "type": "Restaurant",
+          "number": "EERN21110013014",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "521139"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "11 RIVERVALE CRESCENT #01-36 RIVERVALE MALL 545082",
+          "type": "Restaurant",
+          "number": "EERN21110012992",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "545082"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "180 KITCHENER ROAD #B1-29/30 CITY SQUARE MALL 208539",
+          "type": "Restaurant",
+          "number": "EERN21110012972",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "208539"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "80 AIRPORT BOULEVARD #03-47/48 CHANGI AIRPORT TERMINAL 1 819642",
+          "type": "Hawker",
+          "number": "EEHK20240000085",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "819642"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "28 GAMBAS CRESCENT #03-#K1 NORDCOM TWO 757012",
+          "type": "Hawker",
+          "number": "EEHK25110000053",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "757012"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "632 BEDOK RESERVOIR ROAD #01-872 470632",
+          "type": "Restaurant",
+          "number": "EERN21110012994",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "470632"
+        },
+        {
+          "name": "Poulet + Brasserie",
+          "address": "2 ORCHARD TURN #B3-21 ION ORCHARD 238801",
+          "type": "Restaurant",
+          "number": "EERN21110013063",
+          "scheme": "Eating Establishment",
+          "id": "177855ba-e2ee-4af1-973e-ccfb34fc9e8f",
+          "postal": "238801"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "154 WEST COAST ROAD #B1-13 WEST COAST PLAZA 127371",
+          "type": "Restaurant",
+          "number": "EERN21110013168",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "127371"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "500 DOVER ROAD SINGAPORE POLYTECHNIC FOOD COURT 5 139651",
+          "type": "Restaurant",
+          "number": "EERN21110013044",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "139651"
+        },
+        {
+          "name": "Happiness Roasted Delight",
+          "address": "2 ANG MO KIO DRIVE (S8) @ Central Delights ITE College Central #04-04 ITE COLLEGE CENTRAL 567720",
+          "type": "Hawker",
+          "number": "EEHK25120000043",
+          "scheme": "Eating Establishment",
+          "id": "afbb876d-8289-404f-b3ff-fb04b14b9fbb",
+          "postal": "567720"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "302 TIONG BAHRU ROAD #B1-133/134 TIONG BAHRU PLAZA 168732",
+          "type": "Restaurant",
+          "number": "EERN21110012983",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "168732"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "23 SERANGOON CENTRAL #03-K10 NEX 556083",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21110012952",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "556083"
+        },
+        {
+          "name": "Warehouse @ Chrisna Jenio Pte Ltd (Auntie Anne’s / RROOLL)",
+          "address": "17 PETIR ROAD #B2-31 HILLION MALL 678278",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230001185",
+          "scheme": "Eating Establishment",
+          "id": "b75b12a6-173e-403b-984f-ea338662de63",
+          "postal": "678278"
+        },
+        {
+          "name": "Sunbo Express Chicken Rice + BBQ",
+          "address": "149 SIMS DRIVE STALL 03, FOODGLE HUB JAMES COOK UNIVERSITY SINGAPORE 387380",
+          "type": "Hawker",
+          "number": "EEHK26070000061",
+          "scheme": "Eating Establishment",
+          "id": "b9ba0d92-0e9f-43bf-9fe3-cf6c057655e1",
+          "postal": "387380"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "78 AIRPORT BOULEVARD #B2-272 JEWEL CHANGI AIRPORT 819666",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21110012957",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "819666"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "3155 COMMONWEALTH AVE WEST #B1-32/33 CLEMENTI MALL 129588",
+          "type": "Restaurant",
+          "number": "EERN21110013053",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "129588"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "107 NORTH BRIDGE ROAD #02-#31 FUNAN 179105",
+          "type": "Restaurant",
+          "number": "EERT25110000048",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "179105"
+        },
+        {
+          "name": "A&W",
+          "address": "418 NORTHSHORE DRIVE #01-01/02/03 NORTHSHORE PLAZA II 820418",
+          "type": "Restaurant",
+          "number": "EERN22030013539",
+          "scheme": "Eating Establishment",
+          "id": "6582f2a0-3687-45a5-8822-fe3666534ec0",
+          "postal": "820418"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "80 STAMFORD ROAD #01-62 SINGAPORE MANAGEMENT UNIVERSITY 178902",
+          "type": "Restaurant",
+          "number": "EERN21110013136",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "178902"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "501 JURONG WEST STREET 51 #01-257 640501",
+          "type": "Restaurant",
+          "number": "EERN21110013036",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "640501"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "30 YISHUN STREET 81 #01-02 NEE SOON SOUTH COMMUNITY CLUB 768455",
+          "type": "Restaurant",
+          "number": "EERT26070000119",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "768455"
+        },
+        {
+          "name": "Sunbo Express Chicken Rice & BBQ",
+          "address": "21/26 TAMPINES AVENUE 1 STALL 07 FOODGLE HUB (LEVEL 1 BUSINESS PARK CANTEEN) #01 TEMASEK POLYTECHNIC (TP) 529757",
+          "type": "Hawker",
+          "number": "EEHK26010000105",
+          "scheme": "Eating Establishment",
+          "id": "48d83d89-66bc-4b42-9ac1-c185ef17a1a0",
+          "postal": "529757"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "60 AIRPORT BOULEVARD MR 3 CHANGI AIRPORT TERMINAL 2 TRANSIT AREA 819643",
+          "type": "Hawker",
+          "number": "EEHK20220000960",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "819643"
+        },
+        {
+          "name": "Xiang Lian Korean & Japanese Food (MR2)@Koufu Sembawang Mart",
+          "address": "511 CANBERRA ROAD #01-01 SEMBAWANG MART, MR2 750511",
+          "type": "Hawker",
+          "number": "EEHK20250000044",
+          "scheme": "Eating Establishment",
+          "id": "163a9629-8b06-4900-9f0c-ea11a8dfdff7",
+          "postal": "750511"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "221 BOON LAY PLACE #01-108 BOON LAY SHOPPING CENTRE 640221",
+          "type": "Restaurant",
+          "number": "EERT20240000188",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "640221"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "253 CHOA CHU KANG AVENUE 1 #01-02 KEAT HONG SHOPPING CENTRE 680253",
+          "type": "Restaurant",
+          "number": "EERN21110013029",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "680253"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "311 New Upper Changi Road #01-96 Bedok Mall 467360",
+          "type": "Restaurant",
+          "number": "EERN21110013114",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "467360"
+        },
+        {
+          "name": "Wholesome Cafeteria @ Police cantonment complex (Mngd by food canopy Pte Ltd)",
+          "address": "391 NEW BRIDGE ROAD POLICE CANTONMENT COMPLEX, BLOCK A LEVEL 2 088762",
+          "type": "Staff Canteen",
+          "number": "EESC25110000026",
+          "scheme": "Eating Establishment",
+          "id": "bdb07e36-f538-4ca7-8dc6-9b26ba27e64f",
+          "postal": "088762"
+        },
+        {
+          "name": "Poulet",
+          "address": "252 NORTH BRIDGE ROAD #B1-65/66 RAFFLES CITY SHOPPING CENTRE, #B1-65/66 179103",
+          "type": "Restaurant",
+          "number": "EERN21110013061",
+          "scheme": "Eating Establishment",
+          "id": "7ff20024-e719-4938-b00e-547276bea89c",
+          "postal": "179103"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "339 THOMSON ROAD #01-07 THOMSON MEDICAL CENTRE 307677",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240001149",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "307677"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "30 WOODLANDS AVENUE 1 #01-23 THE WOODGROVE 739065",
+          "type": "Restaurant",
+          "number": "EERN21110013135",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "739065"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "53 ANG MO KIO AVENUE 3 #01-35 AMK HUB 569933",
+          "type": "Restaurant",
+          "number": "EERN21110013201",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "569933"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "40 Pasir Panjang Road #02-34 Maple Tree Business City 117383",
+          "type": "Restaurant",
+          "number": "EERN21110013197",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "117383"
+        },
+        {
+          "name": "RROOLL",
+          "address": "1 JELEBU ROAD #01-39 BUKIT PANJANG PLAZA 677743",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240000099",
+          "scheme": "Eating Establishment",
+          "id": "98647a82-0b52-4624-82e9-e1f7d5600687",
+          "postal": "677743"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "190 STADIUM BOULEVARD 397800",
+          "type": "Restaurant",
+          "number": "EERN21110013017",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "397800"
+        },
+        {
+          "name": "Cafe Fusion @ DHL Air Express Centre",
+          "address": "1 TAI SENG DRIVE #06 DHL AIR EXPRESS CENTRE 535215",
+          "type": "Staff Canteen",
+          "number": "EESC20220000674",
+          "scheme": "Eating Establishment",
+          "id": "0a15cd91-18e7-4d93-908f-4355228ea2eb",
+          "postal": "535215"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "126C TENGAH DRIVE #01-341 693126",
+          "type": "Restaurant",
+          "number": "EERT20240001083",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "693126"
+        },
+        {
+          "name": "Warehouse @ Chrisna Jenio Pte Ltd (Auntie Anne’s / RROOLL)",
+          "address": "290 ORCHARD ROAD #B1-K34 THE PARAGON 238859",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230001086",
+          "scheme": "Eating Establishment",
+          "id": "b75b12a6-173e-403b-984f-ea338662de63",
+          "postal": "238859"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "30 Tai Seng Street #02-02 BreadTalk IHQ 534013",
+          "type": "Restaurant",
+          "number": "EERN21110013147",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "534013"
+        },
+        {
+          "name": "Poulet Bijou",
+          "address": "78 AIRPORT BOULEVARD #01-227 JEWEL CHANGI AIRPORT 819666",
+          "type": "Restaurant",
+          "number": "EERT20220000431",
+          "scheme": "Eating Establishment",
+          "id": "37864f3c-c3f1-4f73-a9b5-45f963c64deb",
+          "postal": "819666"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "238 THOMSON ROAD #02-28/29 VELOCITY @ NOVENA SQUARE 307683",
+          "type": "Restaurant",
+          "number": "EERN21110013160",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "307683"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "1 NORTHPOINT DRIVE #B2-139 NORTHPOINT CITY 768019",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB25110000052",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "768019"
+        },
+        {
+          "name": "Warehouse @ Chrisna Jenio Pte Ltd (Auntie Anne’s / RROOLL)",
+          "address": "1 SENGKANG SQUARE #B1-18 COMPASS ONE 545078",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000911",
+          "scheme": "Eating Establishment",
+          "id": "b75b12a6-173e-403b-984f-ea338662de63",
+          "postal": "545078"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "18 YISHUN AVENUE 9 #01-78/79 JUNCTION NINE 768897",
+          "type": "Restaurant",
+          "number": "EERT20220000569",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "768897"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "370 ALEXANDRA ROAD #01-11 ANCHORPOINT SHOPPING CENTRE 159953",
+          "type": "Restaurant",
+          "number": "EERN21110013185",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "159953"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1B SCIENCE PARK DRIVE #01-34 GENEO 119315",
+          "type": "Restaurant",
+          "number": "EERT20250000768",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "119315"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "524A JELAPANG ROAD #01-04 GREENRIDGE SHOPPING CENTRE 671524",
+          "type": "Restaurant",
+          "number": "EERN21110013032",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "671524"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "68 ORCHARD ROAD #B2-37 PLAZA SINGAPURA 238839",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21110012953",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "238839"
+        },
+        {
+          "name": "Cookie Culture Pte Ltd",
+          "address": "262 JOO CHIAT ROAD #01-01 427516",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21070012605",
+          "scheme": "Eating Establishment",
+          "id": "acb57b3e-8f79-4a15-8f89-f4f1c43a3aa5",
+          "postal": "427516"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "290 ORCHARD ROAD #B1-39/40 THE PARAGON 238859",
+          "type": "Restaurant",
+          "number": "EERT20230000850",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "238859"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "4 BUKIT BATOK STREET 41 #01-32/33/34/35/36 LE QUEST 657991",
+          "type": "Restaurant",
+          "number": "EERN21110013046",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "657991"
+        },
+        {
+          "name": "MAKAN BOLEH",
+          "address": "11 RESEARCH LINK #01-03 119391",
+          "type": "Restaurant",
+          "number": "EERT20240001135",
+          "scheme": "Eating Establishment",
+          "id": "e5766605-e9b7-44e6-94f1-f1695f3ecacf",
+          "postal": "119391"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "5 TAMPINES STREET 32 #01-21 TAMPINES MART 529284",
+          "type": "Restaurant",
+          "number": "EERN21110013192",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "529284"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "100 BUKIT TIMAH ROAD #01-01A CHILDREN's EMERGENCY (KK WOMEN's AND CHILDREN's HOSPITAL) 229899",
+          "type": "Restaurant",
+          "number": "EERT20250000851",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "229899"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "524A JELAPANG ROAD #02-14 GREENRIDGE SHOPPING CENTRE 671524",
+          "type": "Restaurant",
+          "number": "EERN21110013199",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "671524"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "168 PUNGGOL FIELD #B1-02/03 PUNGGOL PLAZA 820168",
+          "type": "Restaurant",
+          "number": "EERN21110012993",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "820168"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 JURONG WEST CENTRAL 2 #01-30 JURONG POINT 648886",
+          "type": "Restaurant",
+          "number": "EERN21110013019",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "648886"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "10 PAYA LEBAR ROAD #B1-14 PLQ MALL 409057",
+          "type": "Restaurant",
+          "number": "EERN21110013041",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "409057"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "282 BISHAN STREET 22 #01-145 BISHAN NORTH SHOPPING MALL 570282",
+          "type": "Restaurant",
+          "number": "EERT26020000070",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "570282"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "4 TAMPINES CENTRAL 5 #01-47 TAMPINES MALL 529510",
+          "type": "Restaurant",
+          "number": "EERN21110012971",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "529510"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 MARINE PARADE CENTRAL #01-05 PARKWAY CENTRE 449408",
+          "type": "Restaurant",
+          "number": "EERN21110013113",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "449408"
+        },
+        {
+          "name": "Chicken Rice (S7)@Fork & Spoon Woodlands Mart",
+          "address": "768 WOODLANDS AVENUE 6 #01-30/32 WOODLANDS MART, Stall 7 730768",
+          "type": "Hawker",
+          "number": "EEHN22020013169",
+          "scheme": "Eating Establishment",
+          "id": "85dcaca4-83e8-4893-9baa-0800a5aa3623",
+          "postal": "730768"
+        },
+        {
+          "name": "Kebabs Faktory Pte Ltd",
+          "address": "28 GAMBAS CRESCENT #03-#K1 NORDCOM TWO 757012",
+          "type": "Central Kitchen",
+          "number": "FPCK25110000050",
+          "scheme": "Food Preparation Area",
+          "id": "9d2de194-c7dd-4086-a1ab-4ddb124d6fec",
+          "postal": "757012"
+        },
+        {
+          "name": "ASIAN COUNTER @ CAROUSEL",
+          "address": "25 SCOTTS ROAD SCOTTSWALK 228220",
+          "type": "Food Station",
+          "number": "EEDN21110000187",
+          "scheme": "Eating Establishment",
+          "id": "2478fce4-2b47-45e8-a572-d3be33a18db2",
+          "postal": "228220"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 VISTA EXCHANGE GREEN #01-22 THE STAR VISTA 138617",
+          "type": "Restaurant",
+          "number": "EERT20220001033",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "138617"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "18 YISHUN AVENUE 9 #02-03 JUNCTION NINE 768897",
+          "type": "Restaurant",
+          "number": "EERT20230000025",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "768897"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "73A AYER RAJAH CRESCENT #01-#34 AYER RAJAH FOOD CENTRE 1 139957",
+          "type": "Hawker",
+          "number": "EEHK25110000046",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "139957"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "21 CHOA CHU KANG AVENUE 4 #B1-34/35 Lot One Shopper's Mall 689812",
+          "type": "Restaurant",
+          "number": "EERN21110013164",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "689812"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 PASIR RIS CLOSE #02-307/308 E!HUB@DOWNTOWN EAST 519599",
+          "type": "Restaurant",
+          "number": "EERT20250000092",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "519599"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "383 BUKIT TIMAH ROAD #01-05 ALOCASSIA APARTMENTS 259727",
+          "type": "Restaurant",
+          "number": "EERN21110013178",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "259727"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "200 VICTORIA STREET #B1-25A BUGIS JUNCTION 188021",
+          "type": "Restaurant",
+          "number": "EERN21110013140",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "188021"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "59 NEW UPPER CHANGI ROAD #01-1278 461059",
+          "type": "Restaurant",
+          "number": "EERT20240001154",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "461059"
+        },
+        {
+          "name": "CHOPS! GRILL & SIDES",
+          "address": "8 JALAN AYER #01-02 STUDIO8 389144",
+          "type": "Central Kitchen",
+          "number": "FPCK20230001195",
+          "scheme": "Food Preparation Area",
+          "id": "33112105-c09c-4931-bd41-a053ad2c842a",
+          "postal": "389144"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "128 LORONG 1 TOA PAYOH #01-819 TOA PAYOH HEIGHTS 310128",
+          "type": "Restaurant",
+          "number": "EERT20230000893",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "310128"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "2 JURONG EAST STREET 21 #01-94 IMM BUILDING 609601",
+          "type": "Restaurant",
+          "number": "EERT20240001158",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "609601"
+        },
+        {
+          "name": "ASIAN KITCHEN @ ORCHARD HOTEL",
+          "address": "442 ORCHARD ROAD ORCHARD HOTEL, LEVEL 2, ASIAN KITCHEN 238879",
+          "type": "Central Kitchen",
+          "number": "FPCK20230001248",
+          "scheme": "Food Preparation Area",
+          "id": "4db0cf0f-8f34-4cf6-84c6-3edad044308e",
+          "postal": "238879"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "3 SIMEI STREET 6 #01-02/03 EASTPOINT MALL 528833",
+          "type": "Restaurant",
+          "number": "EERN21110012989",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "528833"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "14 SCOTTS ROAD #01-06 FAR EAST PLAZA 228213",
+          "type": "Restaurant",
+          "number": "EERN21110013027",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "228213"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "500 DOVER ROAD SINGAPORE POLYTECHNIC FOOD COURT 5 139651",
+          "type": "Restaurant",
+          "number": "EERN21110013133",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "139651"
+        },
+        {
+          "name": "Chicken Rice (MR2) @ Koufu Sun Plaza",
+          "address": "30 SEMBAWANG DRIVE #03-01B SUN PLAZA, (MR2) 757713",
+          "type": "Hawker",
+          "number": "EEHN22010013069",
+          "scheme": "Eating Establishment",
+          "id": "842447da-e887-44ac-923c-f5bfc749ad44",
+          "postal": "757713"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "701A YISHUN AVENUE 5 (PART OF) #01-06 761701",
+          "type": "Restaurant",
+          "number": "EERN21110013024",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "761701"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "302 TIONG BAHRU ROAD #01-103 TIONG BAHRU PLAZA 168732",
+          "type": "Restaurant",
+          "number": "EERN21110013179",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "168732"
+        },
+        {
+          "name": "Community Brew",
+          "address": "21 CANBERRA LINK #02-02 756973",
+          "type": "Restaurant",
+          "number": "EERT20250000766",
+          "scheme": "Eating Establishment",
+          "id": "e6e0a01c-2d06-4098-9224-12753d79033c",
+          "postal": "756973"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "11 JALAN TAN TOCK SENG #01-18 TAN TOCK SENG HOSPITAL 308433",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240000669",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "308433"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "823A TAMPINES STREET 81 #01-02 MULTI STOREY CAR PARK 521823",
+          "type": "Restaurant",
+          "number": "EERN21110012988",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "521823"
+        },
+        {
+          "name": "Sunbo Chicken Rice (S6) @ Koufu Nanyang Polytechnic",
+          "address": "180 ANG MO KIO AVENUE 8 NANYANG POLYTECHNIC Blk A Lvl 2 Ctrl South Canteen, Stall 6 569830",
+          "type": "Hawker",
+          "number": "EEHK20240000135",
+          "scheme": "Eating Establishment",
+          "id": "ea44ca19-7f5f-413a-bfb9-d461ce817f02",
+          "postal": "569830"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "681 PUNGGOL DRIVE #01-13 820681",
+          "type": "Restaurant",
+          "number": "EERN21110012990",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "820681"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "11 BIDADARI PARK DRIVE #B1-05 THE WOODLEIGH MALL 367803",
+          "type": "Restaurant",
+          "number": "EERT20230000786",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "367803"
+        },
+        {
+          "name": "Sunbo Express Penyet + BBQ",
+          "address": "9 WOODLANDS AVENUE 9 Stall 06, Foodgle Hub #03-01 BLK W4/W6 LAWN FOODCOURT, REPUBLIC POLYTECHNIC 738964",
+          "type": "Hawker",
+          "number": "EEHK26010000104",
+          "scheme": "Eating Establishment",
+          "id": "651dc2a9-617c-4720-9db6-68b89d6b445b",
+          "postal": "738964"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "238 THOMSON ROAD #01-17 NOVENA SQUARE 307683",
+          "type": "Restaurant",
+          "number": "EERN21110013004",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "307683"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 DUNDEE ROAD #01-02 QUEENS PEAK 149456",
+          "type": "Restaurant",
+          "number": "EERT20250000054",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "149456"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 HOUGANG STREET 91 #01-24/25 HOUGANG 1 538692",
+          "type": "Restaurant",
+          "number": "EERN21110013005",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "538692"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "462 TAMPINES STREET 44 #01-62 520462",
+          "type": "Restaurant",
+          "number": "EERN21110013182",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "520462"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "90 Yishun Central #01-02/03 Khoo Teck Puat Hospital 768828",
+          "type": "Restaurant",
+          "number": "EERN21110013165",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "768828"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "57 Dawson Road #01-12 Dawson Place 142047",
+          "type": "Restaurant",
+          "number": "EERN21110013134",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "142047"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "715 ANG MO KIO AVENUE 6 #01-4000 560715",
+          "type": "Restaurant",
+          "number": "EERN21110013009",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "560715"
+        },
+        {
+          "name": "Hai Ge Ji Hainanese Chicken Rice",
+          "address": "783 NORTH BRIDGE ROAD 198751",
+          "type": "Restaurant",
+          "number": "EERT20240000981",
+          "scheme": "Eating Establishment",
+          "id": "109ed962-08ac-406e-95df-1e0be4f0b976",
+          "postal": "198751"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "301 UPPER THOMSON ROAD #01-115 THOMSON PLAZA 574408",
+          "type": "Restaurant",
+          "number": "EERT26030000058",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "574408"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "2 ORCHARD LINK #02-19,#02-20 SCAPE 237978",
+          "type": "Restaurant",
+          "number": "EERT26030000003",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "237978"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 WOODLANDS SQUARE #01-40 CAUSEWAY POINT 738099",
+          "type": "Restaurant",
+          "number": "EERN21110013023",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "738099"
+        },
+        {
+          "name": "Poulet",
+          "address": "11 BIDADARI PARK DRIVE #B1-26/27 THE WOODLEIGH MALL 367803",
+          "type": "Restaurant",
+          "number": "EERT20230001085",
+          "scheme": "Eating Establishment",
+          "id": "7ff20024-e719-4938-b00e-547276bea89c",
+          "postal": "367803"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "65 AIRPORT BOULEVARD #03-11 CHANGI AIRPORT TERMINAL 3 TRANSIT AREA 819663",
+          "type": "Hawker",
+          "number": "EEHK20220000961",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "819663"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "744 BEDOK RESERVOIR ROAD #01-3031 470744",
+          "type": "Restaurant",
+          "number": "EERN21110013122",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "470744"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "70 COMPASSVALE BOW #01-#10 SENGKANG GRAND MALL 544692",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB25110000051",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "544692"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "587 BUKIT TIMAH ROAD #01-04 CORONATION PLAZA 269707",
+          "type": "Restaurant",
+          "number": "EERN21110013045",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "269707"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "9 BISHAN PLACE #01-31 JUNCTION 8 SHOPPING CENTRE 579837",
+          "type": "Restaurant",
+          "number": "EERN21110013150",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "579837"
+        },
+        {
+          "name": "Sunbo Express Penyet + BBQ",
+          "address": "1 BUKIT BATOK CENTRAL LINK STALL 10, KOPITIAM #04-01 WEST MALL 658713",
+          "type": "Hawker",
+          "number": "EEHK26050000068",
+          "scheme": "Eating Establishment",
+          "id": "651dc2a9-617c-4720-9db6-68b89d6b445b",
+          "postal": "658713"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "20 BEDOK NORTH STREET 2 #01-04 FENGSHAN COMMUNITY CLUB 469644",
+          "type": "Restaurant",
+          "number": "EERT20220000884",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "469644"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "21 CHOA CHU KANG AVENUE 4 #B1-28/29 689812",
+          "type": "Restaurant",
+          "number": "EERN21110013016",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "689812"
+        },
+        {
+          "name": "Geylang Serai Satay Pte Ltd @ Satay By The Bay",
+          "address": "18 MARINA GARDENS DRIVE #01-19 (Cart 6) GARDENS BY THE BAY 018953",
+          "type": "Hawker",
+          "number": "EEHN21120013032",
+          "scheme": "Eating Establishment",
+          "id": "b81ca58d-10b7-40cc-8972-97593a276076",
+          "postal": "018953"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "12 Marina View #02-07 Asia Square Tower 2 018961",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240001241",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "018961"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "30 Woodlands Avenue 1 #01-01/02/18/19, The Woodgrove 739065",
+          "type": "Restaurant",
+          "number": "EERN21110013038",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "739065"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "10 PAYA LEBAR ROAD #01-#K3 PLQ MALL 409057",
+          "type": "Restaurant",
+          "number": "EERT25110000047",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "409057"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "1 HARBOUR FRONT WALK #B2-K6 VIVO CITY 098585",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21110012958",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "098585"
+        },
+        {
+          "name": "Sunbo Express Chicken Rice",
+          "address": "9 WOODLANDS AVENUE 9 STALL 05, FOODGLE HUB (BLK W4/W6 LAWN FOODCOURT) #03-01 REPUBLIC POLYTECHNIC (RP) 738964",
+          "type": "Hawker",
+          "number": "EEHK26010000103",
+          "scheme": "Eating Establishment",
+          "id": "1b9a634d-ef6b-42f7-9bb5-dd22f0c47f97",
+          "postal": "738964"
+        },
+        {
+          "name": "RROOLL",
+          "address": "10 TAMPINES CENTRAL 1 #B1-K4 TAMPINES ONE 529536",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240000564",
+          "scheme": "Eating Establishment",
+          "id": "98647a82-0b52-4624-82e9-e1f7d5600687",
+          "postal": "529536"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 HARBOURFRONT WALK #B2-32 VIVO CITY 098585",
+          "type": "Restaurant",
+          "number": "EERN21110013049",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "098585"
+        },
+        {
+          "name": "Sunbo Express Chicken Rice + BBQ Chicken Rice & Ayam Penyet",
+          "address": "2 YISHUN CENTRAL 2 STALL 01, KOUFU #02-01 YISHUN COMMUNITY HOSPITAL 768024",
+          "type": "Hawker",
+          "number": "EEHK26040000060",
+          "scheme": "Eating Establishment",
+          "id": "d9e1ad80-750f-444a-8d88-93f798865360",
+          "postal": "768024"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "418 YISHUN AVENUE 11 #01-401 760418",
+          "type": "Restaurant",
+          "number": "EERT20230000024",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "760418"
+        },
+        {
+          "name": "Roasted Delights (S1) @ Foodgle ITE CentralAMK",
+          "address": "2 Ang Mo Kio Drive #01-14 ITE College Central, Stall 1 567720",
+          "type": "Hawker",
+          "number": "EEHN21080012650",
+          "scheme": "Eating Establishment",
+          "id": "72645ac7-05c5-450e-911e-64ed2ed7228c",
+          "postal": "567720"
+        },
+        {
+          "name": "Kin Aroy Thai Food (S6&S7) @Satay By The Bay",
+          "address": "18 MARINA GARDENS DRIVE #01-19 GARDENS BY THE BAY, Stall 6 & 7 018953",
+          "type": "Hawker",
+          "number": "EEHN21120013027",
+          "scheme": "Eating Establishment",
+          "id": "a64a577b-a4c0-401d-9b12-e0bcecb27607",
+          "postal": "018953"
+        },
+        {
+          "name": "SEAFOOD COUNTER @ CAROUSEL",
+          "address": "25 SCOTTS ROAD SCOTTSWALK 228220",
+          "type": "Food Station",
+          "number": "EEDN21110000184",
+          "scheme": "Eating Establishment",
+          "id": "521c55f0-5df9-472a-b062-79c25205a4eb",
+          "postal": "228220"
+        },
+        {
+          "name": "Happiness Sunbo Chicken Rice (S7)@Kopitiam KTPH",
+          "address": "90 YISHUN CENTRAL #01-12 KHOO TECK PUAT HOSPITAL 768828",
+          "type": "Hawker",
+          "number": "EEHK20240001086",
+          "scheme": "Eating Establishment",
+          "id": "c4ec2f2b-9310-4761-a60a-958b86c40920",
+          "postal": "768828"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "65 AIRPORT BOULEVARD #B2-26 CHANGI AIRPORT TERMINAL 3 819663",
+          "type": "Hawker",
+          "number": "EEHN22020013180",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "819663"
+        },
+        {
+          "name": "JAPANESE COUNTER @ CAROUSEL",
+          "address": "25 SCOTTS ROAD SCOTTSWALK 228220",
+          "type": "Food Station",
+          "number": "EEDN21110000183",
+          "scheme": "Eating Establishment",
+          "id": "90b75a5f-0e80-45e1-bf27-da2c9821058c",
+          "postal": "228220"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "407 NORTHSHORE DRIVE #02-06/07 820407",
+          "type": "Restaurant",
+          "number": "EERT20240000014",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "820407"
+        },
+        {
+          "name": "Happiness Sunbo Chicken Rice (MR3) @ Cantine Canberra Plaza",
+          "address": "133 CANBERRA VIEW #01-21/22/23 Canberra Plaza, MR3 750133",
+          "type": "Hawker",
+          "number": "EEHN22020013151",
+          "scheme": "Eating Establishment",
+          "id": "57f3b454-9b4c-4cab-ab46-2aed6e6c71f1",
+          "postal": "750133"
+        },
+        {
+          "name": "RROOLL",
+          "address": "1 WOODLANDS SQUARE #B1-K22 CAUSEWAY POINT 738099",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000442",
+          "scheme": "Eating Establishment",
+          "id": "98647a82-0b52-4624-82e9-e1f7d5600687",
+          "postal": "738099"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "18 YUNG HO ROAD 618591",
+          "type": "Restaurant",
+          "number": "EERN21110013043",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "618591"
+        },
+        {
+          "name": "NASTY COOKIE PTE. LTD.",
+          "address": "21 TAMPINES STREET 92 #04-03A HERSING KITCHEN 528891",
+          "type": "Central Kitchen",
+          "number": "FPCK20230000979",
+          "scheme": "Food Preparation Area",
+          "id": "2d8d1a8c-aa2d-45a9-baa7-6349020b6a7a",
+          "postal": "528891"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "35 JALAN MAS PUTEH PASIR PANJANG GARDENS 128635",
+          "type": "Restaurant",
+          "number": "EERN21110013051",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "128635"
+        },
+        {
+          "name": "CHOPS! GRILL & SIDES",
+          "address": "8 JALAN AYER #01-02 STUDIO8 389144",
+          "type": "Restaurant",
+          "number": "EERT20230001194",
+          "scheme": "Eating Establishment",
+          "id": "33112105-c09c-4931-bd41-a053ad2c842a",
+          "postal": "389144"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 JALAN ANAK BUKIT #B2-FB1 BUKIT TIMAH PLAZA 588996",
+          "type": "Restaurant",
+          "number": "EERN21110013145",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "588996"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "230 VICTORIA STREET #B1-09 BUGIS JUNCTION 188024",
+          "type": "Restaurant",
+          "number": "EERN21110012981",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "188024"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "277C COMPASSVALE LINK #01-13 543277",
+          "type": "Restaurant",
+          "number": "EERN21110013008",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "543277"
+        },
+        {
+          "name": "Chicken Rice (S6)@ Koufu SP Aero Hub",
+          "address": "500 DOVER ROAD FOOD COURT 4 @ AERO HUB SINGAPORE POLYTECHNIC, Stall 6 139651",
+          "type": "Hawker",
+          "number": "EEHN21100012686",
+          "scheme": "Eating Establishment",
+          "id": "62cf764e-e3f5-4375-b56a-8ac65a9b2f14",
+          "postal": "139651"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "301 UPPER THOMSON ROAD #01-97 THOMSON PLAZA 574408",
+          "type": "Restaurant",
+          "number": "EERN21110013107",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "574408"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "475 CHOA CHU KANG AVENUE 3 #01-22 SUNSHINE PLACE 680475",
+          "type": "Restaurant",
+          "number": "EERN21110013190",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "680475"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "275D COMPASSVALE LINK #01-01 KOPITIAM CITY ASPELLA 544275",
+          "type": "Restaurant",
+          "number": "EERN21110013137",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "544275"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "735 PASIR RIS STREET 72 #01-304B PASIR RIS WEST PLAZA 510735",
+          "type": "Restaurant",
+          "number": "EERN21110013189",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "510735"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "435 ORCHARD ROAD #B1-47 WISMA ATRIA 238877",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230000853",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "238877"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "271 BUKIT TIMAH ROAD #01-06 BALMORAL PLAZA 259708",
+          "type": "Restaurant",
+          "number": "EERN21110013151",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "259708"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "5 TAMPINES STREET 32 #01-07/16 529284",
+          "type": "Restaurant",
+          "number": "EERN21110013011",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "529284"
+        },
+        {
+          "name": "Poulet",
+          "address": "1 WOODLANDS SQUARE #B1-25 CAUSEWAY POINT 738099",
+          "type": "Restaurant",
+          "number": "EERT20220000865",
+          "scheme": "Eating Establishment",
+          "id": "7ff20024-e719-4938-b00e-547276bea89c",
+          "postal": "738099"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "820 THOMSON ROAD #01-30 MOUNT ALVERNIA HOSPITAL 574623",
+          "type": "Restaurant",
+          "number": "EERN21110013184",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "574623"
+        },
+        {
+          "name": "MEDITERRANEAN COUNTER @ CAROUSEL",
+          "address": "25 SCOTTS ROAD SCOTTSWALK 228220",
+          "type": "Food Station",
+          "number": "EEDN21110000185",
+          "scheme": "Eating Establishment",
+          "id": "f77c81b7-cf73-4974-806d-549f0dca0ec4",
+          "postal": "228220"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "1 JOO KOON CIRCLE #01-52PT/58 FAIRPRICE HUB 629117",
+          "type": "Restaurant",
+          "number": "EERT20240001152",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "629117"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "102 TOWNER ROAD #01-246 TOWNERVILLE 322102",
+          "type": "Restaurant",
+          "number": "EERN21110013030",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "322102"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 JOO KOON CIRCLE #01-21/22/24/25/26 FAIRPRICE HUB 629117",
+          "type": "Restaurant",
+          "number": "EERN21110013033",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "629117"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "50 JURONG GATEWAY ROAD #B1-32 JEM 608549",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000455",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "608549"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "80 MANDAI LAKE ROAD #02 SINGAPORE ZOOLOGICAL GARDENS 729826",
+          "type": "Restaurant",
+          "number": "EERT20240000063",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "729826"
+        },
+        {
+          "name": "Warehouse @ Chrisna Jenio Pte Ltd (Auntie Anne’s / RROOLL)",
+          "address": "53 ANG MO KIO AVENUE 3 #01-09/10 AMK HUB 569933",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21110012954",
+          "scheme": "Eating Establishment",
+          "id": "b75b12a6-173e-403b-984f-ea338662de63",
+          "postal": "569933"
+        },
+        {
+          "name": "Soldier Chicken",
+          "address": "306A WOODLANDS STREET 31 MR1 #01-01 Fuchun Neighbourhood Centre, MR TEH TARIK EATING HOUSE 731306",
+          "type": "Hawker",
+          "number": "EEHK25110000035",
+          "scheme": "Eating Establishment",
+          "id": "405105ab-965c-4bf6-8223-295fecba43e8",
+          "postal": "731306"
+        },
+        {
+          "name": "Auntie Anne's",
+          "address": "80 MARINE PARADE ROAD #B1-08 PARKWAY PARADE 449269",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21110012956",
+          "scheme": "Eating Establishment",
+          "id": "c32f85a6-9613-4879-a39e-f540487f0733",
+          "postal": "449269"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "9 AYER RAJAH AVENUE #B2-04 One-North MRT Station 138647",
+          "type": "Restaurant",
+          "number": "EERN21110013169",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "138647"
+        },
+        {
+          "name": "Soldier Chicken",
+          "address": "826 TAMPINES STREET 81 STALL 2 #01-86 KIMLY COFFEESHOP TAMPINES GROVE 520826",
+          "type": "Hawker",
+          "number": "EEHK26010000118",
+          "scheme": "Eating Establishment",
+          "id": "405105ab-965c-4bf6-8223-295fecba43e8",
+          "postal": "520826"
+        },
+        {
+          "name": "Warehouse @ Chrisna Jenio Pte Ltd (Auntie Anne’s / RROOLL)",
+          "address": "11 BIDADARI PARK DRIVE #B1-K22 THE WOODLEIGH MALL 367803",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230000768",
+          "scheme": "Eating Establishment",
+          "id": "b75b12a6-173e-403b-984f-ea338662de63",
+          "postal": "367803"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "1 NORTHPOINT DRIVE #01-173/174 NORTHPOINT CITY 768019",
+          "type": "Restaurant",
+          "number": "EERN21110013039",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "768019"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "68 ORCHARD ROAD #B2-33/34 PLAZA SINGAPURA 238839",
+          "type": "Restaurant",
+          "number": "EERT20220000916",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "238839"
+        },
+        {
+          "name": "Kentucky Fried Chicken Management Pte Ltd (KFC)",
+          "address": "133 CANBERRA VIEW #01-08/09 750133",
+          "type": "Restaurant",
+          "number": "EERN21110013047",
+          "scheme": "Eating Establishment",
+          "id": "3f73e2b7-1650-4804-84f0-c6d9ab8d2ceb",
+          "postal": "750133"
+        }
+      ],
+      "updated": [
+        {
+          "previous": {
+            "name": "MORE BATTER",
+            "address": "1 HARBOURFRONT WALK #02-117 VIVO CITY 098585",
+            "type": "Restaurant",
+            "number": "EERT20250000409",
+            "scheme": "Eating Establishment",
+            "id": "625c1c28-9ecb-4ea9-add3-37c5b8dd63ef",
+            "postal": "098585"
+          },
+          "current": {
+            "name": "SWENSEN'S UNLIMITED",
+            "address": "1 HARBOURFRONT WALK #02-117 VIVO CITY 098585",
+            "type": "Restaurant",
+            "number": "EERT20250000409",
+            "scheme": "Eating Establishment",
+            "id": "625c1c28-9ecb-4ea9-add3-37c5b8dd63ef",
+            "postal": "098585"
+          }
+        },
+        {
+          "previous": {
+            "name": "MORE BATTER",
+            "address": "60 AIRPORT BOULEVARD #01-03 CHANGI AIRPORT TERMINAL 2 819643",
+            "type": "Restaurant",
+            "number": "EERT20240000498",
+            "scheme": "Eating Establishment",
+            "id": "423f5fb8-1efb-42c3-88a4-e158cb81f097",
+            "postal": "819643"
+          },
+          "current": {
+            "name": "SWENSENS UNLIMITED",
+            "address": "60 AIRPORT BOULEVARD #01-03 CHANGI AIRPORT TERMINAL 2 819643",
+            "type": "Restaurant",
+            "number": "EERT20240000498",
+            "scheme": "Eating Establishment",
+            "id": "423f5fb8-1efb-42c3-88a4-e158cb81f097",
+            "postal": "819643"
+          }
+        }
+      ]
+    }
+  },
+  {
     "timestamp": "2026-11-28T03:57:43.149166",
     "date": "2026-11-28",
     "summary": {
@@ -9498,1993 +12345,6 @@
           "scheme": "Eating Establishment",
           "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
           "postal": "208539"
-        }
-      ],
-      "updated": []
-    }
-  },
-  {
-    "timestamp": "2026-09-30T01:20:05.939818",
-    "date": "2026-09-30",
-    "summary": {
-      "new": 47,
-      "removed": 172,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "NEO GARDEN CATERING PTE. LTD.",
-          "address": "30B QUALITY ROAD #03-03 618826",
-          "type": "Catering Company",
-          "number": "FPCA20250000040",
-          "scheme": "Food Preparation Area",
-          "id": "1078743b-5d11-456e-95c3-923bc8c62336",
-          "postal": "618826"
-        },
-        {
-          "name": "MR BEAN",
-          "address": "90 HOUGANG AVENUE 10 #B1-13A HOUGANG MALL 538766",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20220000178",
-          "scheme": "Eating Establishment",
-          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
-          "postal": "538766"
-        },
-        {
-          "name": "SUBWAY",
-          "address": "31 WOODLANDS AVENUE 6 #01-02 WOODLANDS GALAXY COMMUNITY CLUB 738991",
-          "type": "Restaurant",
-          "number": "EERN21120013223",
-          "scheme": "Eating Establishment",
-          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
-          "postal": "738991"
-        },
-        {
-          "name": "Tenderbest",
-          "address": "827 TAMPINES STREET 81 #01-128 TAMPINES GROVE, MR2 520827",
-          "type": "Hawker",
-          "number": "EEHK20230000621",
-          "scheme": "Eating Establishment",
-          "id": "4e24cbe3-2ce4-461f-aaec-e706a1114d7d",
-          "postal": "520827"
-        },
-        {
-          "name": "Sanook Kitchen",
-          "address": "180 KITCHENER ROAD #02-33/56 CITY SQUARE MALL 208539",
-          "type": "Restaurant",
-          "number": "EERT20250000405",
-          "scheme": "Eating Establishment",
-          "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
-          "postal": "208539"
-        },
-        {
-          "name": "MR BEAN",
-          "address": "205 HOUGANG STREET 21 #01-07 HEARTLAND MALL- KOVAN 530205",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20220000180",
-          "scheme": "Eating Establishment",
-          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
-          "postal": "530205"
-        },
-        {
-          "name": "TIP TOP",
-          "address": "1 PASIR RIS CLOSE #02-109 E!HUB@DOWNTOWN EAST 519599",
-          "type": "Restaurant",
-          "number": "EERT20240000728",
-          "scheme": "Eating Establishment",
-          "id": "87a00d7d-0af0-4000-be56-7b7facc1c180",
-          "postal": "519599"
-        },
-        {
-          "name": "Tim Hortons",
-          "address": "1 HARBOURFRONT WALK #01-207 VIVOCITY 098585",
-          "type": "Restaurant",
-          "number": "EERT26020000001",
-          "scheme": "Eating Establishment",
-          "id": "624c6a20-fbd9-43bd-b461-3ee4d21c0b46",
-          "postal": "098585"
-        },
-        {
-          "name": "LOCO LOCO",
-          "address": "7 MANDAI ESTATE #06-04 FOODFAB@MANDAI 729904",
-          "type": "Catering Company",
-          "number": "FPCA20240000830",
-          "scheme": "Food Preparation Area",
-          "id": "a7073c37-6be5-48ea-b355-7dc943498078",
-          "postal": "729904"
-        },
-        {
-          "name": "TEXAS CHICKEN",
-          "address": "2 TAMPINES CENTRAL 5 #05-03 CENTURY SQUARE 529509",
-          "type": "Restaurant",
-          "number": "EERN21070012596",
-          "scheme": "Eating Establishment",
-          "id": "53c88848-1280-4fee-b6dc-b5d1d941c07d",
-          "postal": "529509"
-        },
-        {
-          "name": "Tenderbest",
-          "address": "824 TAMPINES STREET 81 #01-38 TAMPINES GROVE, Stall 9 520824",
-          "type": "Hawker",
-          "number": "EEHN21060012440",
-          "scheme": "Eating Establishment",
-          "id": "4e24cbe3-2ce4-461f-aaec-e706a1114d7d",
-          "postal": "520824"
-        },
-        {
-          "name": "Yakiniku Shokudo",
-          "address": "10 EUNOS ROAD 8 #01-147 SINGAPORE POST CENTRE 408600",
-          "type": "Restaurant",
-          "number": "EERT20240000045",
-          "scheme": "Eating Establishment",
-          "id": "7febb99e-79f2-45a1-9f1b-a2fe974e405a",
-          "postal": "408600"
-        },
-        {
-          "name": "Huat Huat Barbeque Seafood",
-          "address": "1220 EAST COAST PARKWAY Stall 08 EAST COAST LAGOON FOOD VILLAGE 468960",
-          "type": "Hawker",
-          "number": "EEHK26090000061",
-          "scheme": "Eating Establishment",
-          "id": "75823705-b20b-4dba-943a-85befb5c388a",
-          "postal": "468960"
-        },
-        {
-          "name": "Tim Hortons",
-          "address": "3 TEMASEK BOULEVARD #01-314 SUNTEC CITY MALL 038983",
-          "type": "Restaurant",
-          "number": "EERT26020000003",
-          "scheme": "Eating Establishment",
-          "id": "624c6a20-fbd9-43bd-b461-3ee4d21c0b46",
-          "postal": "038983"
-        },
-        {
-          "name": "Khairunmiyah",
-          "address": "59 MARINE TERRACE #01-105 MARINE TERRACE HAVEN, Foodcourt :Chang Cheng Mee Wah , Stall 2 440059",
-          "type": "Hawker",
-          "number": "EEHK26090000068",
-          "scheme": "Eating Establishment",
-          "id": "0b40369e-00ad-446e-a8b8-c8889d69bbbe",
-          "postal": "440059"
-        },
-        {
-          "name": "Tim Hortons",
-          "address": "7 PASIR RIS CENTRAL #02-64 PASIR RIS MALL 519612",
-          "type": "Restaurant",
-          "number": "EERT26020000007",
-          "scheme": "Eating Establishment",
-          "id": "624c6a20-fbd9-43bd-b461-3ee4d21c0b46",
-          "postal": "519612"
-        },
-        {
-          "name": "Tenderbest",
-          "address": "888 WOODLANDS DRIVE 50 #01-733 888 PLAZA, Stall 9 730888",
-          "type": "Hawker",
-          "number": "EEHN21060012452",
-          "scheme": "Eating Establishment",
-          "id": "4e24cbe3-2ce4-461f-aaec-e706a1114d7d",
-          "postal": "730888"
-        },
-        {
-          "name": "Khairunmiyah",
-          "address": "201C Tampines Street 21 #01-01 Chang Cheng Mee Wah Coffeeshop, MR 5 523201",
-          "type": "Hawker",
-          "number": "EEHK26090000070",
-          "scheme": "Eating Establishment",
-          "id": "deaefb84-fab1-44fc-8e73-91b4179f4f54",
-          "postal": "523201"
-        },
-        {
-          "name": "SUBWAY",
-          "address": "9 WOODLANDS AVENUE 9 #01-02/03 REPUBLIC POLYTECHNIC 738964",
-          "type": "Restaurant",
-          "number": "EERN21110013109",
-          "scheme": "Eating Establishment",
-          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
-          "postal": "738964"
-        },
-        {
-          "name": "SUBWAY",
-          "address": "3 SIMEI STREET 6 #B1-10 EASTPOINT MALL 528833",
-          "type": "Restaurant",
-          "number": "EERN21110013149",
-          "scheme": "Eating Establishment",
-          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
-          "postal": "528833"
-        },
-        {
-          "name": "SAAP SAAP THAI",
-          "address": "1 PASIR RIS CENTRAL STREET 3 #02-24,#02-K01 WHITE SANDS 518457",
-          "type": "Restaurant",
-          "number": "EERT26020000076",
-          "scheme": "Eating Establishment",
-          "id": "9589c31f-fee1-4b1e-925f-755094a68b7a",
-          "postal": "518457"
-        },
-        {
-          "name": "PASTRY KITCHEN @ KHOO TECK PUAT HOSPITAL",
-          "address": "90 YISHUN CENTRAL KHOO TECK PUAT HOSPITAL 768828",
-          "type": "Central Kitchen",
-          "number": "FPCN21060001545",
-          "scheme": "Food Preparation Area",
-          "id": "0bb4b967-8f51-4aee-acbe-e0a96af39889",
-          "postal": "768828"
-        },
-        {
-          "name": "TEXAS CHICKEN",
-          "address": "1 PASIR RIS CLOSE #01-K101/K102/K103/K101A E!HUB@DOWNTOWN EAST 519599",
-          "type": "Restaurant",
-          "number": "EERT20240001301",
-          "scheme": "Eating Establishment",
-          "id": "53c88848-1280-4fee-b6dc-b5d1d941c07d",
-          "postal": "519599"
-        },
-        {
-          "name": "STUFF'D",
-          "address": "1 WOODLANDS SQUARE #B1-K17 CAUSEWAY POINT 738099",
-          "type": "Snack Bar / Bakery",
-          "number": "EEBN21110012929",
-          "scheme": "Eating Establishment",
-          "id": "a8427a3e-4663-45c2-ac3b-4a8d0f946d26",
-          "postal": "738099"
-        },
-        {
-          "name": "Sanook Kitchen",
-          "address": "3 GATEWAY DRIVE #B1-25 WESTGATE 608532",
-          "type": "Restaurant",
-          "number": "EERT20240000492",
-          "scheme": "Eating Establishment",
-          "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
-          "postal": "608532"
-        },
-        {
-          "name": "Wow Chicken Rice",
-          "address": "447A JALAN KAYU Stall 4 #01-01 FERNVALE LODGE, Stall 4 / Food City 791447",
-          "type": "Hawker",
-          "number": "EEHK26030000008",
-          "scheme": "Eating Establishment",
-          "id": "e507b46a-92ce-464b-a933-d534b5469706",
-          "postal": "791447"
-        },
-        {
-          "name": "Tuan Yuan Chicken Rice",
-          "address": "1 CHOA CHU KANG GROVE #02-01 ITE COLLEGE WEST, Stall 9, Food Fest 688236",
-          "type": "Hawker",
-          "number": "EEHK26080000042",
-          "scheme": "Eating Establishment",
-          "id": "d26ef0bb-762d-448c-a550-7374d18dc917",
-          "postal": "688236"
-        },
-        {
-          "name": "NEO GARDEN CATERING PTE. LTD.",
-          "address": "30B QUALITY ROAD #03-01/01/02 618826",
-          "type": "Catering Company",
-          "number": "FPCA20250000075",
-          "scheme": "Food Preparation Area",
-          "id": "1078743b-5d11-456e-95c3-923bc8c62336",
-          "postal": "618826"
-        },
-        {
-          "name": "McDonald's",
-          "address": "7 PASIR RIS CENTRAL #B1-41 519612",
-          "type": "Restaurant",
-          "number": "EERT20240000909",
-          "scheme": "Eating Establishment",
-          "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
-          "postal": "519612"
-        },
-        {
-          "name": "Khairunmiyah",
-          "address": "630 ANG MO KIO AVENUE 4 #01-972 YIO CHU KANG VIEW, Bgain 630 Eating House, Stall 7 560630",
-          "type": "Hawker",
-          "number": "EEHK26090000069",
-          "scheme": "Eating Establishment",
-          "id": "ca0b73fe-497f-4b1e-9a72-bff0a71f4c9e",
-          "postal": "560630"
-        },
-        {
-          "name": "Tim Hortons",
-          "address": "1 JURONG WEST CENTRAL 2 #01-26F/26G JURONG POINT 648886",
-          "type": "Restaurant",
-          "number": "EERT26020000005",
-          "scheme": "Eating Establishment",
-          "id": "624c6a20-fbd9-43bd-b461-3ee4d21c0b46",
-          "postal": "648886"
-        },
-        {
-          "name": "BREAD TOWN",
-          "address": "633 BUKIT BATOK CENTRAL #01-130A 650633",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26090000067",
-          "scheme": "Eating Establishment",
-          "id": "627d1508-8df6-46ae-93bf-a7734272dfcd",
-          "postal": "650633"
-        },
-        {
-          "name": "Steak 99",
-          "address": "311 NEW UPPER CHANGI ROAD #01-69, #01-70 BEDOK MALL 467360",
-          "type": "Restaurant",
-          "number": "EERT26090000072",
-          "scheme": "Eating Establishment",
-          "id": "825193a3-1a1e-4d2b-abb6-b7fd6ee11dce",
-          "postal": "467360"
-        },
-        {
-          "name": "SUBWAY",
-          "address": "548 WOODLANDS DRIVE 44 #01-23 VISTA POINT 730548",
-          "type": "Restaurant",
-          "number": "EERN21110013101",
-          "scheme": "Eating Establishment",
-          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
-          "postal": "730548"
-        },
-        {
-          "name": "COLD KITCHEN @ KHOO TECK PUAT HOSPITAL",
-          "address": "90 YISHUN CENTRAL KHOO TECK PUAT HOSPITAL 768828",
-          "type": "Central Kitchen",
-          "number": "FPCN21060001546",
-          "scheme": "Food Preparation Area",
-          "id": "4b12bad4-ec49-43e6-9720-a1d957b5fdbb",
-          "postal": "768828"
-        },
-        {
-          "name": "D'RUBINAH @ PUNGGOL",
-          "address": "10 TEBING LANE #01-03/04 828836",
-          "type": "Restaurant",
-          "number": "EERX21070012659",
-          "scheme": "Eating Establishment",
-          "id": "cd849299-fac1-4111-a9cb-f2725ef3a47e",
-          "postal": "828836"
-        },
-        {
-          "name": "Tim Hortons",
-          "address": "50 JURONG GATEWAY ROAD #01-47 JEM 608549",
-          "type": "Restaurant",
-          "number": "EERT26020000006",
-          "scheme": "Eating Establishment",
-          "id": "624c6a20-fbd9-43bd-b461-3ee4d21c0b46",
-          "postal": "608549"
-        },
-        {
-          "name": "SUBWAY",
-          "address": "20 EASTWOOD ROAD #01-11 EASTWOOD CENTRE 486442",
-          "type": "Restaurant",
-          "number": "EERT20240001159",
-          "scheme": "Eating Establishment",
-          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
-          "postal": "486442"
-        },
-        {
-          "name": "FLIPPER'S",
-          "address": "1 HARBOURFRONT WALK #01-188A VIVOCITY 098585",
-          "type": "Restaurant",
-          "number": "EERT26030000034",
-          "scheme": "Eating Establishment",
-          "id": "606d294c-88b9-43ef-88f9-4e099b71c39b",
-          "postal": "098585"
-        },
-        {
-          "name": "Tim Hortons",
-          "address": "23 SERANGOON CENTRAL #01-10 NEX 556083",
-          "type": "Restaurant",
-          "number": "EERT26020000002",
-          "scheme": "Eating Establishment",
-          "id": "624c6a20-fbd9-43bd-b461-3ee4d21c0b46",
-          "postal": "556083"
-        },
-        {
-          "name": "McDonald's",
-          "address": "1 KIM SENG PROMENADE #01-124 GREAT WORLD CITY 237994",
-          "type": "Restaurant",
-          "number": "EERN20020011059",
-          "scheme": "Eating Establishment",
-          "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
-          "postal": "237994"
-        },
-        {
-          "name": "TASTE OF INDONESIA EXPRESS",
-          "address": "1 JELEBU ROAD #01-42 BUKIT PANJANG PLAZA 677743",
-          "type": "Restaurant",
-          "number": "EERT26060000029",
-          "scheme": "Eating Establishment",
-          "id": "2e83be17-2d14-440a-9f79-7847e26d9ec1",
-          "postal": "677743"
-        },
-        {
-          "name": "Malay/Indian & Western Kitchen @ Khoo Teck Puat Hospital",
-          "address": "90 YISHUN CENTRAL KHOO TECK PUAT HOSPITAL 768828",
-          "type": "Central Kitchen",
-          "number": "FPCN21060001547",
-          "scheme": "Food Preparation Area",
-          "id": "4cf73c85-1a45-4e1b-a373-1adbb7f56422",
-          "postal": "768828"
-        },
-        {
-          "name": "Telur Thai (S19) @ Kopitiam Tampines Mall",
-          "address": "4 TAMPINES CENTRAL 5 #04-27 TAMPINES MALL, Stall 19 529510",
-          "type": "Hawker",
-          "number": "EEHK20240000079",
-          "scheme": "Eating Establishment",
-          "id": "135a9f83-f2f4-40b3-8aac-e663ee9034df",
-          "postal": "529510"
-        },
-        {
-          "name": "Telur Thai",
-          "address": "127 PLANTATION CRESCENT #03-02 KOUFU PLANTATION PLAZA, Stall 4 690127",
-          "type": "Hawker",
-          "number": "EEHK20250000775",
-          "scheme": "Eating Establishment",
-          "id": "7001901a-4b95-4a8b-8989-93cb7b0f369a",
-          "postal": "690127"
-        },
-        {
-          "name": "BREAD TOWN",
-          "address": "925 YISHUN CENTRAL 1 #01-229, Part Left 760925",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26090000066",
-          "scheme": "Eating Establishment",
-          "id": "627d1508-8df6-46ae-93bf-a7734272dfcd",
-          "postal": "760925"
-        },
-        {
-          "name": "NASTY COOKIE",
-          "address": "3 GATEWAY DRIVE #01-09 WESTGATE 608532",
-          "type": "Restaurant",
-          "number": "EERT20230000980",
-          "scheme": "Eating Establishment",
-          "id": "11a08e54-d670-488c-ad60-23bcd6e1184c",
-          "postal": "608532"
-        }
-      ],
-      "removed": [
-        {
-          "name": "FOUR SEASONS DURIANS",
-          "address": "2 TAMPINES CENTRAL 5 CENTURY SQUARE 529509",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20250000814",
-          "scheme": "Eating Establishment",
-          "id": "cf8884d2-7768-4545-979d-01cf67b22cf6",
-          "postal": "529509"
-        },
-        {
-          "name": "Fitra Chicken Rice (S18) @ Kopitiam Tampines Mall",
-          "address": "4 TAMPINES CENTRAL 5 #04-27-29 TAMPINES MALL, Stall 18 529510",
-          "type": "Hawker",
-          "number": "EEHN20110011531",
-          "scheme": "Eating Establishment",
-          "id": "e5c810d1-f65c-4dde-830d-cdf8ed713b23",
-          "postal": "529510"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "33 SENGKANG WEST AVENUE #B2-K6 THE SELETAR MALL 797653",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26040000004",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "797653"
-        },
-        {
-          "name": "HARYASIN WEDDING BIRYANI",
-          "address": "14 CUFF ROAD #1st Storey LITTLE INDIA CONSERVATION AREA 209725",
-          "type": "Restaurant",
-          "number": "EERT20250000847",
-          "scheme": "Eating Establishment",
-          "id": "f9c019d9-a4b3-4ff6-bdb4-e5518aa42c11",
-          "postal": "209725"
-        },
-        {
-          "name": "Hebat Ayam Penyet",
-          "address": "1 HARBOURFRONT WALK (S23) at Kopitiam Food Hall Vivo City #B2-40 VIVOCITY, STALL 23, KOPITIAM FOOD HALL 098585",
-          "type": "Hawker",
-          "number": "EEHK25100000066",
-          "scheme": "Eating Establishment",
-          "id": "f1c6eecf-4e4e-4ee1-acba-c4c4b78312b8",
-          "postal": "098585"
-        },
-        {
-          "name": "SIMPLY WRAPPS",
-          "address": "1 MARITIME SQUARE #01-51/52 HARBOURFRONT CENTRE 099253",
-          "type": "Restaurant",
-          "number": "EERN21090012881",
-          "scheme": "Eating Establishment",
-          "id": "f7e434fc-7b63-424a-9d98-5ae22c14b725",
-          "postal": "099253"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "2 ORCHARD TURN #B4-51 ION ORCHARD 238801",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20250000857",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "238801"
-        },
-        {
-          "name": "Yaya Bakery",
-          "address": "741 BEDOK RESERVOIR ROAD #01-3067 RESERVOIR VILLAGE 470741",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20250000860",
-          "scheme": "Eating Establishment",
-          "id": "afdf3d47-0667-4719-b5d3-4398c4ee4a02",
-          "postal": "470741"
-        },
-        {
-          "name": "21 On Rajah",
-          "address": "1 JALAN RAJAH #01 329133",
-          "type": "Central Kitchen",
-          "number": "FPCK20230001037",
-          "scheme": "Food Preparation Area",
-          "id": "671e206d-f8a1-4c32-a94c-0f81a712772f",
-          "postal": "329133"
-        },
-        {
-          "name": "ANDES",
-          "address": "750 Chai Chee Road #01-30 Technopark @ Chai Chee 469000",
-          "type": "Restaurant",
-          "number": "EERN21070012652",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "469000"
-        },
-        {
-          "name": "Rasa Sayang Chicken Rice (S4) @ FoodHub Clementi",
-          "address": "449 CLEMENTI AVENUE 3 #01-211, stall 4 120449",
-          "type": "Hawker",
-          "number": "EEHK20240000816",
-          "scheme": "Eating Establishment",
-          "id": "9b0d7a6e-8ea5-4d38-93e7-11aa24656d18",
-          "postal": "120449"
-        },
-        {
-          "name": "Fatty Bom Bom (S2) @ Grains & Hops 365B Hougang",
-          "address": "365B UPPER SERANGOON ROAD #01-1062 HOUGANG MEADOW, Stall 2 532365",
-          "type": "Hawker",
-          "number": "EEHK20230000721",
-          "scheme": "Eating Establishment",
-          "id": "f3c160e4-e06f-4618-9a15-3678e9ea9286",
-          "postal": "532365"
-        },
-        {
-          "name": "Fatty Bom Bom Sizzle",
-          "address": "40 MARGARET DRIVE #01-05, Stall 1 140040",
-          "type": "Hawker",
-          "number": "EEHK20230000730",
-          "scheme": "Eating Establishment",
-          "id": "6d87a5b0-74b8-4c9d-8b79-2fa3e8302726",
-          "postal": "140040"
-        },
-        {
-          "name": "Mana Lagi (S4) @ Foodhub 169 Stirling",
-          "address": "169 STIRLING ROAD #01-1175 STIRLING VIEW, Stall 4 140169",
-          "type": "Hawker",
-          "number": "EEHK20230000734",
-          "scheme": "Eating Establishment",
-          "id": "ce260761-86be-4e96-84de-5f7ecc97d038",
-          "postal": "140169"
-        },
-        {
-          "name": "Warung Penyet (S19)@The Food Place Raffles City",
-          "address": "252 NORTH BRIDGE ROAD #03-15/17 RAFFLES CITY SHOPPING CENTRE,Stall 19 179103",
-          "type": "Hawker",
-          "number": "EEHK20230000177",
-          "scheme": "Eating Establishment",
-          "id": "c0f9a766-d944-4da0-90bc-9886644b7874",
-          "postal": "179103"
-        },
-        {
-          "name": "Fatty Bom Bom Sizzle (S11) @ FoodHub 167 Marsiling",
-          "address": "167 WOODLANDS STREET 11 #01-07, Stall 11 730167",
-          "type": "Hawker",
-          "number": "EEHK20230000720",
-          "scheme": "Eating Establishment",
-          "id": "6d87a5b0-74b8-4c9d-8b79-2fa3e8302726",
-          "postal": "730167"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "1 JELEBU ROAD #01-68 BUKIT PANJANG PLAZA 677743",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB25120000071",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "677743"
-        },
-        {
-          "name": "Secret Recipe",
-          "address": "68 ORCHARD ROAD #03-18 PLAZA SINGAPURA 238839",
-          "type": "Restaurant",
-          "number": "EERN21080012707",
-          "scheme": "Eating Establishment",
-          "id": "1eb91603-64bb-4709-84ee-2e21a5aac3bf",
-          "postal": "238839"
-        },
-        {
-          "name": "Cafe Shiok! @ SAS (Managed by Sodexo Singapore)",
-          "address": "40 WOODLANDS STREET 41 #02-04 SINGAPORE AMERICAN SCHOOL 738547",
-          "type": "Hawker",
-          "number": "EEHK20220000370",
-          "scheme": "Eating Establishment",
-          "id": "87d0ed11-e8f2-4b03-9f1e-d4511ace60da",
-          "postal": "738547"
-        },
-        {
-          "name": "Roost",
-          "address": "10 AIRPORT BOULEVARD #01-10 CHANGI AIRPORT TERMINAL 4 819665",
-          "type": "Restaurant",
-          "number": "EERT20250000822",
-          "scheme": "Eating Establishment",
-          "id": "5965b877-26d4-4e8e-9076-d0dbf88530c4",
-          "postal": "819665"
-        },
-        {
-          "name": "ANDES",
-          "address": "2 JURONG EAST STREET 21 #01-96 IMM BUILDING 609601",
-          "type": "Restaurant",
-          "number": "EERT20240001249",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "609601"
-        },
-        {
-          "name": "Fitra Chicken Rice (MR1) @Foodjunction NEX",
-          "address": "23 Serangoon Central #04-36/37 NEX, MR1 556083",
-          "type": "Hawker",
-          "number": "EEHN21060012415",
-          "scheme": "Eating Establishment",
-          "id": "babdc1cd-d6e9-474e-bc7f-06d7e0545310",
-          "postal": "556083"
-        },
-        {
-          "name": "Happy Day",
-          "address": "665A PUNGGOL DRIVE #01-01 WATERWAY WOODCRESS 821665",
-          "type": "Restaurant",
-          "number": "EERT20250000873",
-          "scheme": "Eating Establishment",
-          "id": "036af346-946d-46c9-8511-ca7c0cad8f9d",
-          "postal": "821665"
-        },
-        {
-          "name": "ANDES",
-          "address": "3 SIMEI STREET 6 #01-13 EASTPOINT MALL 528833",
-          "type": "Restaurant",
-          "number": "EERN21060012480",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "528833"
-        },
-        {
-          "name": "Fitra Chicken Rice",
-          "address": "252 NORTH BRIDGE ROAD (S5)@The Food Place Raffles City #03-15, #03-16, #03-17 RAFFLES CITY SHOPPING CENTRE 179103",
-          "type": "Hawker",
-          "number": "EEHK20250000838",
-          "scheme": "Eating Establishment",
-          "id": "7e4e3477-7002-48e6-844b-fd38a0cdfeeb",
-          "postal": "179103"
-        },
-        {
-          "name": "Fitra Chicken Rice",
-          "address": "604 SEMBAWANG ROAD MR3 @ Kopitiam Sembawang Shopping Centre #B1-25/25A 758459",
-          "type": "Hawker",
-          "number": "EEHK20250000652",
-          "scheme": "Eating Establishment",
-          "id": "7e4e3477-7002-48e6-844b-fd38a0cdfeeb",
-          "postal": "758459"
-        },
-        {
-          "name": "Bok Bok Chicken",
-          "address": "1 SENGKANG SQUARE #03-13 COMPASS ONE 545078",
-          "type": "Restaurant",
-          "number": "EERN21080012712",
-          "scheme": "Eating Establishment",
-          "id": "3f4b7938-9bf2-4cd1-8e1b-503ea01b2f44",
-          "postal": "545078"
-        },
-        {
-          "name": "Hebat Ayam Penyet",
-          "address": "10 AIRPORT BOULEVARD #02-205 CHANGI AIRPORT TERMINAL 4 KOPITIAM, Stall 10 819665",
-          "type": "Hawker",
-          "number": "EEHK20250000559",
-          "scheme": "Eating Establishment",
-          "id": "1e42adbd-f854-4afb-87c2-f3689afc408e",
-          "postal": "819665"
-        },
-        {
-          "name": "Fitra Chicken Rice (S8)@Food Dynasty Lazada One",
-          "address": "51 BRAS BASAH ROAD #01-24/25 LAZADA ONE, Stall 8 189554",
-          "type": "Hawker",
-          "number": "EEHK20220000321",
-          "scheme": "Eating Establishment",
-          "id": "c30c8c03-3d50-4f67-942d-527aa3035d87",
-          "postal": "189554"
-        },
-        {
-          "name": "Easy Gourmet",
-          "address": "42 IMBIAH ROAD #01-K1 099701",
-          "type": "Restaurant",
-          "number": "EERT20250000823",
-          "scheme": "Eating Establishment",
-          "id": "5965b877-26d4-4e8e-9076-d0dbf88530c4",
-          "postal": "099701"
-        },
-        {
-          "name": "Hokkaido Baked Cheese Tart",
-          "address": "80 Marine Parade Road #01-23B Parkway Parade 449269",
-          "type": "Snack Bar / Bakery",
-          "number": "EEBN21080012668",
-          "scheme": "Eating Establishment",
-          "id": "0e377a5e-1fe7-4cb5-aef9-aef7c3e11147",
-          "postal": "449269"
-        },
-        {
-          "name": "Korea Culture",
-          "address": "65 AIRPORT BOULEVARD #03-33 CHANGI AIRPORT TERMINAL 3 819663",
-          "type": "Restaurant",
-          "number": "EERT20250000816",
-          "scheme": "Eating Establishment",
-          "id": "3cdc1589-a08d-43fc-a5cd-793d1ace3f28",
-          "postal": "819663"
-        },
-        {
-          "name": "Hokkaido Baked Cheese Tart",
-          "address": "1 Woodlands Square #B1-K25 Causeway Point 738099",
-          "type": "Snack Bar / Bakery",
-          "number": "EEBN21080012669",
-          "scheme": "Eating Establishment",
-          "id": "0e377a5e-1fe7-4cb5-aef9-aef7c3e11147",
-          "postal": "738099"
-        },
-        {
-          "name": "Fitra Chicken Rice (S16) @ FoodJunction Lot 1",
-          "address": "21 CHOA CHU KANG AVENUE 4 #04-14/15/16 LOT ONE, SHOPPERS' MALL, Stall 16 689812",
-          "type": "Hawker",
-          "number": "EEHN21030012219",
-          "scheme": "Eating Establishment",
-          "id": "6feb458c-e397-4421-99f8-ee844bf1a7cc",
-          "postal": "689812"
-        },
-        {
-          "name": "Belinda's Pancake (S27) @ Teck Ghee Court Food Centre",
-          "address": "341 ANG MO KIO AVENUE 1 #01-27 TECK GHEE COURT, Stall 27 560341",
-          "type": "Hawker",
-          "number": "EEHK20240000895",
-          "scheme": "Eating Establishment",
-          "id": "b7cd3772-9023-48ac-875f-98c5d4d3b718",
-          "postal": "560341"
-        },
-        {
-          "name": "ABANG GEMUK (S2) @ COFFEESHOP 506 BUKIT BATOK",
-          "address": "506 BUKIT BATOK STREET 52 #01-91 HILLGROVE GARDENS, STALL 2 650506",
-          "type": "Hawker",
-          "number": "EEHK20230000705",
-          "scheme": "Eating Establishment",
-          "id": "14ff1802-3045-46fe-979f-68ea7662099e",
-          "postal": "650506"
-        },
-        {
-          "name": "Yummy Sedap",
-          "address": "418 NORTHSHORE DRIVE #02-04 NORTHSHORE PLAZA II 820418",
-          "type": "Restaurant",
-          "number": "EERT20250000848",
-          "scheme": "Eating Establishment",
-          "id": "5cb4d8d2-793c-41b1-9ef1-7bfa7a878ffc",
-          "postal": "820418"
-        },
-        {
-          "name": "TASH TISH TOSH",
-          "address": "1000 EAST COAST PARKWAY #01-02 449876",
-          "type": "Restaurant",
-          "number": "EERT20240000652",
-          "scheme": "Eating Establishment",
-          "id": "adec902d-9096-4884-808b-0ce718cf6a42",
-          "postal": "449876"
-        },
-        {
-          "name": "SOYO-SOYO (JAPANESE CASUAL DINING)",
-          "address": "21 LOWER KENT RIDGE ROAD NATIONAL UNIVERSITY OF SINGAPORE, STALL 6, FRONTIER CANTEEN 119077",
-          "type": "Hawker",
-          "number": "EEHK25120000079",
-          "scheme": "Eating Establishment",
-          "id": "788e57cb-554e-425d-92bd-d04bbe468b27",
-          "postal": "119077"
-        },
-        {
-          "name": "Fitra Chicken Rice",
-          "address": "1 HARBOURFRONT WALK (S22) @ Kopitiam Food Hall Vivo City #B2-40 VIVOCITY, STALL 22, KOPITIAM FOOD HALL 098585",
-          "type": "Hawker",
-          "number": "EEHK25100000068",
-          "scheme": "Eating Establishment",
-          "id": "7e4e3477-7002-48e6-844b-fd38a0cdfeeb",
-          "postal": "098585"
-        },
-        {
-          "name": "ABANG GEMUK (S10) @ FOODHUB 547 SEGAR ROAD",
-          "address": "547 SEGAR ROAD #01-01 SEGAR VALE, (Stall 10) 670547",
-          "type": "Hawker",
-          "number": "EEHK20230000706",
-          "scheme": "Eating Establishment",
-          "id": "bbc989a7-3339-4374-9523-cba9918118fa",
-          "postal": "670547"
-        },
-        {
-          "name": "Staff Canteen Stall @ Nestle (Mngd By The Wok People)",
-          "address": "50 International Road 619625",
-          "type": "Staff Canteen",
-          "number": "EEFN21090012539",
-          "scheme": "Eating Establishment",
-          "id": "ce9c9714-ee0c-46fc-a05b-bd64549cbf2c",
-          "postal": "619625"
-        },
-        {
-          "name": "Cahaya Restaurant",
-          "address": "14 SCOTTS ROAD #05-69/91/92 FAR EAST PLAZA 228213",
-          "type": "Restaurant",
-          "number": "EERX21080012850",
-          "scheme": "Eating Establishment",
-          "id": "80dc99b6-4cfd-4662-9f1d-badde9041d3c",
-          "postal": "228213"
-        },
-        {
-          "name": "QUAN FENG FOOD SUPPLY PTE. LTD.",
-          "address": "3017 BEDOK NORTH STREET 5 #04-28 GOURMET EAST KITCHEN 486121",
-          "type": "Catering Company",
-          "number": "FPCA20240000415",
-          "scheme": "Food Preparation Area",
-          "id": "e76d91c4-f36c-41da-8bd4-11be765bb181",
-          "postal": "486121"
-        },
-        {
-          "name": "Taiwan Culture",
-          "address": "60 AIRPORT BOULEVARD #03-11/12 CHANGI AIRPORT TERMINAL 2 819643",
-          "type": "Restaurant",
-          "number": "EERT20240000815",
-          "scheme": "Eating Establishment",
-          "id": "8ba3be32-8cca-40ff-954a-d4b57b8d0ac0",
-          "postal": "819643"
-        },
-        {
-          "name": "Fitra Chicken Rice (MR3)@Cantine Corner Admiralty",
-          "address": "678A WOODLANDS AVENUE 6 #02-05 ADMIRALTY PLACE, MR3 731678",
-          "type": "Hawker",
-          "number": "EEHK20230000438",
-          "scheme": "Eating Establishment",
-          "id": "46e775cc-a75a-452c-80f0-9a5ab9c038eb",
-          "postal": "731678"
-        },
-        {
-          "name": "SELERA RESTAURANT",
-          "address": "15 MACKENZIE ROAD 228677",
-          "type": "Restaurant",
-          "number": "EERN21060012504",
-          "scheme": "Eating Establishment",
-          "id": "033b4db5-e729-40d2-a655-632a9c407a4e",
-          "postal": "228677"
-        },
-        {
-          "name": "Hokkaido Baked Cheese Tart",
-          "address": "1 Jurong West Central 2 #B1-K2 Jurong Point 648886",
-          "type": "Snack Bar / Bakery",
-          "number": "EEBN21080012666",
-          "scheme": "Eating Establishment",
-          "id": "0e377a5e-1fe7-4cb5-aef9-aef7c3e11147",
-          "postal": "648886"
-        },
-        {
-          "name": "Seyu Food Pte Ltd",
-          "address": "1 KAKI BUKIT ROAD 1 #05-20 ENTERPRISE ONE 415934",
-          "type": "Catering Company",
-          "number": "FPCA20220000454",
-          "scheme": "Food Preparation Area",
-          "id": "59cc5162-85af-4a67-98c5-acaccf112a20",
-          "postal": "415934"
-        },
-        {
-          "name": "LEMONGRASS",
-          "address": "476 UPPER SERANGOON VIEW #02-06 HOUGANG CAPEVIEW 530476",
-          "type": "Restaurant",
-          "number": "EERN21080012855",
-          "scheme": "Eating Establishment",
-          "id": "7f865958-75bd-4999-94f3-ec9c2fed9dd5",
-          "postal": "530476"
-        },
-        {
-          "name": "ABANG GEMUK (S12) @ FoodHub 48 Toh Guan",
-          "address": "48 TOH GUAN ROAD EAST #01-124/125/126/127/128/129 ENTERPRISE HUB, Stall 12 608586",
-          "type": "Hawker",
-          "number": "EEHK20230000708",
-          "scheme": "Eating Establishment",
-          "id": "a192a194-31eb-4fbf-b678-0926bb5d7d24",
-          "postal": "608586"
-        },
-        {
-          "name": "Yummy Sedap",
-          "address": "347 BUKIT BATOK STREET 34 #01-252 Foodclique Coffee Shop, Stall Num 7 650347",
-          "type": "Hawker",
-          "number": "EEHK26040000045",
-          "scheme": "Eating Establishment",
-          "id": "f6d5484d-cc55-440e-a51c-d0595549ad12",
-          "postal": "650347"
-        },
-        {
-          "name": "Fitra Chicken Rice (S5)@Kopitiam NUH Main Building",
-          "address": "5 LOWER KENT RIDGE ROAD #01-01 NATIONAL UNIVERSITY HOSPITAL, Stall 5 119074",
-          "type": "Hawker",
-          "number": "EEHK20250000360",
-          "scheme": "Eating Establishment",
-          "id": "aa29b72d-8882-49f8-9d3e-a62bd9240aa8",
-          "postal": "119074"
-        },
-        {
-          "name": "Good Day Cafe",
-          "address": "11 LOWER KENT RIDGE ROAD #01-02 NUS MEDICAL-SCIENCE LIBRARY 119083",
-          "type": "Restaurant",
-          "number": "EERT20240000948",
-          "scheme": "Eating Establishment",
-          "id": "86ffcf77-760d-4500-bc5b-ba219a8d726a",
-          "postal": "119083"
-        },
-        {
-          "name": "MALAY STALL (S4 & S5) @EAGLE (MNGD BY PRO*3 INSTITUTIONAL CTRG PL)",
-          "address": "51 CALSHOT ROAD #02-00 ENGINE OVERHAUL COMPLEX 509927",
-          "type": "Staff Canteen",
-          "number": "EESC20240000800",
-          "scheme": "Eating Establishment",
-          "id": "a0317bce-ccf3-42d5-830d-609ee262dec6",
-          "postal": "509927"
-        },
-        {
-          "name": "Bok Bok Chicken",
-          "address": "80 AIRPORT BOULEVARD #03-19 CHANGI AIRPORT TERMINAL 1, LEFT PART OF 819642",
-          "type": "Restaurant",
-          "number": "EERT20230000480",
-          "scheme": "Eating Establishment",
-          "id": "3f4b7938-9bf2-4cd1-8e1b-503ea01b2f44",
-          "postal": "819642"
-        },
-        {
-          "name": "Malay Cuisine @ Sky Cafe Infineon (mngd by Wok People)",
-          "address": "168 KALLANG WAY #07-00 INFINEON 349253",
-          "type": "Staff Canteen",
-          "number": "EEFN21090012534",
-          "scheme": "Eating Establishment",
-          "id": "32533cba-ca30-45a2-8341-242d4530e760",
-          "postal": "349253"
-        },
-        {
-          "name": "Stamfles International Pte Ltd",
-          "address": "2 Senoko South Road #05-02 758096",
-          "type": "Central Kitchen",
-          "number": "FPCK20250000821",
-          "scheme": "Food Preparation Area",
-          "id": "0d74158d-c5f6-4ebf-9565-da5c3aa10ccd",
-          "postal": "758096"
-        },
-        {
-          "name": "Hokkaido Baked Cheese Tart",
-          "address": "200 VICTORIA STREET #B1-K6 BUGIS JUNCTION 188021",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20220000696",
-          "scheme": "Eating Establishment",
-          "id": "0e377a5e-1fe7-4cb5-aef9-aef7c3e11147",
-          "postal": "188021"
-        },
-        {
-          "name": "Fitra Hainanese Chicken Rice (S1)@Food Republic Wisma Atria",
-          "address": "435 ORCHARD ROAD #04-02/14/32/33/37/38 WISMA ATRIA, STALL 1 238877",
-          "type": "Hawker",
-          "number": "EEHN21030012230",
-          "scheme": "Eating Establishment",
-          "id": "0d4b1c3c-b887-4494-8a06-64fcda1be7c9",
-          "postal": "238877"
-        },
-        {
-          "name": "ANDES",
-          "address": "1 Pasir Ris Close #02-325 E!Hub @ Downtown East 519599",
-          "type": "Restaurant",
-          "number": "EERN21070012650",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "519599"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "50 JURONG GATEWAY ROAD #B1-28 JEM 608549",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26070000003",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "608549"
-        },
-        {
-          "name": "HARYASIN WEDDING BRIYANI",
-          "address": "1009 ALJUNIED AVENUE 4 #01-22 ALJUNIED INDUSTRIAL ESTATE 389910",
-          "type": "Catering Company",
-          "number": "FPCA26030000027",
-          "scheme": "Food Preparation Area",
-          "id": "b95e07ff-21c8-4039-8dda-1c6c1a501d4b",
-          "postal": "389910"
-        },
-        {
-          "name": "INDIAN / MALAY KITCHEN @ RESORT WORLD SENTOSA",
-          "address": "8 SENTOSA GATEWAY Hard Rock Hotel, LEVEL B2 (BALLROOM) 098269",
-          "type": "Central Kitchen",
-          "number": "FPCN22020001658",
-          "scheme": "Food Preparation Area",
-          "id": "8fef7e19-d5c2-453f-b274-4283e76a3169",
-          "postal": "098269"
-        },
-        {
-          "name": "Hokkaido Baked Cheese Tart",
-          "address": "65 AIRPORT BOULEVARD #B2-11 CHANGI AIRPORT TERMINAL 3 819663",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20220000043",
-          "scheme": "Eating Establishment",
-          "id": "0e377a5e-1fe7-4cb5-aef9-aef7c3e11147",
-          "postal": "819663"
-        },
-        {
-          "name": "SHANTHEE'S CURRY RESTAURANT",
-          "address": "13 VEERASAMY ROAD 207321",
-          "type": "Restaurant",
-          "number": "EERT20230001016",
-          "scheme": "Eating Establishment",
-          "id": "2713edeb-c05a-41d4-8a2b-b124adee7c56",
-          "postal": "207321"
-        },
-        {
-          "name": "Warung Penyet (S7)@Koufu SKGH",
-          "address": "1 ANCHORVALE STREET #01-21 SENGKANG COMMUNITY HOSPITAL,Stall 7 544835",
-          "type": "Hawker",
-          "number": "EEHK20220000731",
-          "scheme": "Eating Establishment",
-          "id": "6f8eb965-ad96-4607-a431-4ef838124b72",
-          "postal": "544835"
-        },
-        {
-          "name": "MAGIC WOK RESTAURANT",
-          "address": "10 TAMPINES NORTH DRIVE 4 #01-05 JTC SPACE @ TAMPINES NORTH 528553",
-          "type": "Hawker",
-          "number": "EEHK20230000996",
-          "scheme": "Eating Establishment",
-          "id": "a27e2a3a-c50f-43d6-ad24-6b722585ca62",
-          "postal": "528553"
-        },
-        {
-          "name": "Chic-A-Boo Chicken Specialty",
-          "address": "604 Sembawang Road #01-02 Sembawang Shopping Centre 758459",
-          "type": "Restaurant",
-          "number": "EERN21070012616",
-          "scheme": "Eating Establishment",
-          "id": "29af124d-1e9e-42aa-bc6f-2aafa75bfe35",
-          "postal": "758459"
-        },
-        {
-          "name": "Fitra Chicken Rice (S4)@Cantine Northpoint",
-          "address": "1 NORTHPOINT DRIVE #02-101/102/103 NORTHPOINT CITY, stall 4 768019",
-          "type": "Hawker",
-          "number": "EEHK20240000786",
-          "scheme": "Eating Establishment",
-          "id": "5ee03f5a-70cf-46ea-9fe1-6f8fa8b6efee",
-          "postal": "768019"
-        },
-        {
-          "name": "Fitra Hainanese Chicken Rice (MR5)@Kopitiam Parkway Parade",
-          "address": "80 MARINE PARADE ROAD #B1-85 PARKWAY PARADE 449269",
-          "type": "Hawker",
-          "number": "EEHK20250000361",
-          "scheme": "Eating Establishment",
-          "id": "f89b1510-5f5a-4d74-a321-fc1cc8b16788",
-          "postal": "449269"
-        },
-        {
-          "name": "Makan Queen",
-          "address": "31 JURONG WEST STREET 63 #02-02 PIONEER MRT STATION (EW28) 648310",
-          "type": "Restaurant",
-          "number": "EERT20250000828",
-          "scheme": "Eating Establishment",
-          "id": "ddbca0b6-9392-434c-a8cc-2e78c87bbf5a",
-          "postal": "648310"
-        },
-        {
-          "name": "McDonald's",
-          "address": "4 TAMPINES CENTRAL 5 #01-33 TAMPINES MALL 529510",
-          "type": "Restaurant",
-          "number": "EERN20020011044",
-          "scheme": "Eating Establishment",
-          "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
-          "postal": "529510"
-        },
-        {
-          "name": "McDonald's",
-          "address": "762 JURONG WEST STREET 75 #02-250 GEK POH SHOPPING CENTRE 640762",
-          "type": "Restaurant",
-          "number": "EERN20020011022",
-          "scheme": "Eating Establishment",
-          "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
-          "postal": "640762"
-        },
-        {
-          "name": "Roost",
-          "address": "65 AIRPORT BOULEVARD #B2-34 CHANGI AIRPORT TERMINAL 3 BUILDING 819663",
-          "type": "Restaurant",
-          "number": "EERT20250000824",
-          "scheme": "Eating Establishment",
-          "id": "5965b877-26d4-4e8e-9076-d0dbf88530c4",
-          "postal": "819663"
-        },
-        {
-          "name": "21 On Rajah",
-          "address": "1 JALAN RAJAH #01 329133",
-          "type": "Restaurant",
-          "number": "EERN21060012456",
-          "scheme": "Eating Establishment",
-          "id": "671e206d-f8a1-4c32-a94c-0f81a712772f",
-          "postal": "329133"
-        },
-        {
-          "name": "Fatty Bom Bom Sizzle",
-          "address": "505 ANG MO KIO AVENUE 8 Stall 3 #01-2688 CHENG SAN CREST 560505",
-          "type": "Hawker",
-          "number": "EEHK25100000004",
-          "scheme": "Eating Establishment",
-          "id": "6d87a5b0-74b8-4c9d-8b79-2fa3e8302726",
-          "postal": "560505"
-        },
-        {
-          "name": "ABANG GEMUK",
-          "address": "8A ADMIRALTY STREET #07-14 FOOD XCHANGE @ ADMIRALTY 757437",
-          "type": "Central Kitchen",
-          "number": "FPCK20230000704",
-          "scheme": "Food Preparation Area",
-          "id": "6f49f8c4-4fa7-4efc-a2b9-b6cb1fa05d08",
-          "postal": "757437"
-        },
-        {
-          "name": "FATTY BOM BOM (S2) @ Grains & Hops 978 Toa Payoh",
-          "address": "978 TOA PAYOH NORTH #02-01, Stall 2 319001",
-          "type": "Hawker",
-          "number": "EEHK20230000725",
-          "scheme": "Eating Establishment",
-          "id": "1705adac-59aa-4b18-b59c-5fdc85c6f5de",
-          "postal": "319001"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "10 EUNOS ROAD 8 #B1-150 SINGAPORE POST CENTRE 408600",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20250000855",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "408600"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "930 YISHUN AVENUE 2 #B1-39 NORTHPOINT CITY 769098",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20250000856",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "769098"
-        },
-        {
-          "name": "Huat Huat Barbeque Seafood",
-          "address": "1220 EAST COAST PARKWAY East Coast Lagoon Food Village 468960",
-          "type": "Hawker",
-          "number": "EEHK20250000880",
-          "scheme": "Eating Establishment",
-          "id": "75823705-b20b-4dba-943a-85befb5c388a",
-          "postal": "468960"
-        },
-        {
-          "name": "AMBUR STAR BRIYANI",
-          "address": "23 UPPER DICKSON ROAD 01-01 207482",
-          "type": "Restaurant",
-          "number": "EERT20240000869",
-          "scheme": "Eating Establishment",
-          "id": "708bb29a-54df-4ff9-8dc6-82a0cca279f9",
-          "postal": "207482"
-        },
-        {
-          "name": "MANA LAGI",
-          "address": "477 TAMPINES STREET 43 #01-172 520477",
-          "type": "Restaurant",
-          "number": "EERT20230000715",
-          "scheme": "Eating Establishment",
-          "id": "836d3aa8-f3dc-491a-a431-4804613ddb00",
-          "postal": "520477"
-        },
-        {
-          "name": "Abang Gemuk (S1) @ FoodHub Aljunied",
-          "address": "119 ALJUNIED AVENUE 2 #01-54, Stall 1 380119",
-          "type": "Hawker",
-          "number": "EEHK20230000709",
-          "scheme": "Eating Establishment",
-          "id": "a210cf88-76ab-4cf8-b526-1d6c604b5146",
-          "postal": "380119"
-        },
-        {
-          "name": "Mana Lagi (S8) @ Foodhub 432A Bukit Batok",
-          "address": "432A BUKIT BATOK WEST AVENUE 8 #01-06 WEST SCAPE @ BUKIT BATOK, Stall 8 651432",
-          "type": "Hawker",
-          "number": "EEHK20250000310",
-          "scheme": "Eating Establishment",
-          "id": "3faf25ae-7602-4fac-8ea4-d198f214dae3",
-          "postal": "651432"
-        },
-        {
-          "name": "McDonald's",
-          "address": "1 MARITIME SQUARE #01-86/87/88/89 HARBOURFRONT CENTRE 099253",
-          "type": "Restaurant",
-          "number": "EERN20020011075",
-          "scheme": "Eating Establishment",
-          "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
-          "postal": "099253"
-        },
-        {
-          "name": "ABANG GEMUK",
-          "address": "8A ADMIRALTY STREET #03-36 FOOD XCHANGE @ ADMIRALTY 757437",
-          "type": "Central Kitchen",
-          "number": "FPCK20240000211",
-          "scheme": "Food Preparation Area",
-          "id": "6f49f8c4-4fa7-4efc-a2b9-b6cb1fa05d08",
-          "postal": "757437"
-        },
-        {
-          "name": "AL-AZHAR",
-          "address": "11 & 12 CHEONG CHIN NAM ROAD 599736",
-          "type": "Restaurant",
-          "number": "EERT20240000904",
-          "scheme": "Eating Establishment",
-          "id": "e1787484-2828-47c7-8b72-900d93cb3b65",
-          "postal": "599736"
-        },
-        {
-          "name": "ANDES",
-          "address": "10 AIRPORT BOULEVARD #02-202 CHANGI AIRPORT TERMINAL 4 819665",
-          "type": "Restaurant",
-          "number": "EERT20220000657",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "819665"
-        },
-        {
-          "name": "Fatty Bom Bom Sizzle ( S2 ) @ Kopitiam Corner 273 Punggol Place",
-          "address": "273C PUNGGOL PLACE #01-882 PUNGGOL REGALIA, (Stall 2) 823273",
-          "type": "Hawker",
-          "number": "EEHK20230000719",
-          "scheme": "Eating Establishment",
-          "id": "6d87a5b0-74b8-4c9d-8b79-2fa3e8302726",
-          "postal": "823273"
-        },
-        {
-          "name": "FATTY BOM BOM (S7) @ FOODHUB 145 TECK WHYE",
-          "address": "145 TECK WHYE AVENUE #01-153, Stall 7 680145",
-          "type": "Hawker",
-          "number": "EEHK20230000729",
-          "scheme": "Eating Establishment",
-          "id": "db83ea56-0a26-46e0-8d99-f96e5363c17a",
-          "postal": "680145"
-        },
-        {
-          "name": "Shanthee's Curry",
-          "address": "14 VEERASAMY ROAD 207322",
-          "type": "Catering Company",
-          "number": "FPCA20230001015",
-          "scheme": "Food Preparation Area",
-          "id": "2e1090fa-899b-432d-8efc-978e8ba4d1d5",
-          "postal": "207322"
-        },
-        {
-          "name": "AMRA CATERING PTE. LTD.",
-          "address": "8A ADMIRALTY STREET #04-06 FOOD XCHANGE @ ADMIRALTY 757437",
-          "type": "Catering Company",
-          "number": "FPGX21080001577",
-          "scheme": "Food Preparation Area",
-          "id": "dda434da-628e-4c8d-a2ed-c87ea6cab51d",
-          "postal": "757437"
-        },
-        {
-          "name": "SIMPLY WRAPPS",
-          "address": "252 NORTH BRIDGE ROAD #B1-78 RAFFLES CITY SHOPPING CENTRE 179103",
-          "type": "Restaurant",
-          "number": "EERT26010000113",
-          "scheme": "Eating Establishment",
-          "id": "f5386645-3499-4159-8ea4-cbcde88315e4",
-          "postal": "179103"
-        },
-        {
-          "name": "Warung Penyet (MR3)@The Food Market Century Square",
-          "address": "2 TAMPINES CENTRAL 5 #03-19 CENTURY SQUARE,MR3 529509",
-          "type": "Hawker",
-          "number": "EEHN22020013181",
-          "scheme": "Eating Establishment",
-          "id": "daab1d34-c1f1-4cda-aed8-66b4ffa12a6d",
-          "postal": "529509"
-        },
-        {
-          "name": "Central Kitchen @ Parkway East Hospital",
-          "address": "321 JOO CHIAT PLACE PARKWAY EAST HOSPITAL 427990",
-          "type": "Central Kitchen",
-          "number": "FPCX21070001561",
-          "scheme": "Food Preparation Area",
-          "id": "2f585854-2cf5-4796-b156-033cf7fa460c",
-          "postal": "427990"
-        },
-        {
-          "name": "WOKE RAMEN",
-          "address": "80 AIRPORT BOULEVARD #03-19 CHANGI AIRPORT TERMINAL 1, RIGHT PART OF 819642",
-          "type": "Restaurant",
-          "number": "EERT20230000481",
-          "scheme": "Eating Establishment",
-          "id": "694714fd-9c1d-43b2-9a04-e65a3c6d7129",
-          "postal": "819642"
-        },
-        {
-          "name": "WONG WONG CRISPY CURRY PUFF",
-          "address": "51 OLD AIRPORT ROAD #01-126 OLD AIRPORT ROAD HAWKERS' CENTRE 390051",
-          "type": "Hawker",
-          "number": "EEHK20250000867",
-          "scheme": "Eating Establishment",
-          "id": "00fde22a-2151-47ec-92ac-4db5b3b55eed",
-          "postal": "390051"
-        },
-        {
-          "name": "Fitra Chicken rice (S6) @ Gourmet Paradise Oasis Terraces",
-          "address": "681 Punggol Drive #04-01 Oasis Terraces, Stall 6 820681",
-          "type": "Hawker",
-          "number": "EEHN21020011640",
-          "scheme": "Eating Establishment",
-          "id": "7b2d1d7f-a416-4d22-994a-a80c04a25439",
-          "postal": "820681"
-        },
-        {
-          "name": "BokBok Chicken",
-          "address": "3 TEMASEK BOULEVARD #B1-100/101 SUNTEC CITY MALL 038983",
-          "type": "Restaurant",
-          "number": "EERT20230001203",
-          "scheme": "Eating Establishment",
-          "id": "907d3e77-4b16-40f8-9e05-ae66e003dc30",
-          "postal": "038983"
-        },
-        {
-          "name": "D’s Hood (S129) MarketPlace@Expo",
-          "address": "1 EXPO DRIVE #01-129 SINGAPORE EXPO, STALL 129 486150",
-          "type": "Hawker",
-          "number": "EEHK20240000939",
-          "scheme": "Eating Establishment",
-          "id": "5deccd6d-d118-4baf-9e06-ced4ba2ba02c",
-          "postal": "486150"
-        },
-        {
-          "name": "Singapore Food & Beverage Pte Ltd",
-          "address": "1 LARKHILL ROAD #01-06 AMARA SANCTUARY RESORT SENTOSA 099394",
-          "type": "Catering Company",
-          "number": "FPCA20240000858",
-          "scheme": "Food Preparation Area",
-          "id": "d9ee08fb-d73f-4153-af91-4cbdc03e74f7",
-          "postal": "099394"
-        },
-        {
-          "name": "LONTONG KITA / GRAIN & PADANG",
-          "address": "26 SENTOSA GATEWAY STALL C10 & C11 #02-202/203 SHOWPLACE (RESORTS WORLD SENTOSA), STALL 10/11, NASI & SPICE 098138",
-          "type": "Hawker",
-          "number": "EEHK26030000013",
-          "scheme": "Eating Establishment",
-          "id": "504674b8-4e87-4f1f-94b4-6ae960ec4b68",
-          "postal": "098138"
-        },
-        {
-          "name": "ANDES",
-          "address": "6 WOODLANDS SQUARE #01-13/16 WOODS SQUARE 737737",
-          "type": "Restaurant",
-          "number": "EERN21070012648",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "737737"
-        },
-        {
-          "name": "Levender Gourmet Pte Ltd",
-          "address": "3015 BEDOK NORTH STREET 5 #04-12 SHIMEI EAST KITCHEN 486350",
-          "type": "Catering Company",
-          "number": "FPGX21100001605",
-          "scheme": "Food Preparation Area",
-          "id": "d391471f-33b5-4421-a7a4-4efbbcbb6d4c",
-          "postal": "486350"
-        },
-        {
-          "name": "McDonald's",
-          "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #01-10/11 CHANGI CITY POINT 486038",
-          "type": "Restaurant",
-          "number": "EERN20020010964",
-          "scheme": "Eating Establishment",
-          "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
-          "postal": "486038"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "4 TAMPINES CENTRAL 5 #B1-K4 TAMPINES MALL 529510",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20240000837",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "529510"
-        },
-        {
-          "name": "TASH TISH TOSH",
-          "address": "50 KANDAHAR STREET 198900",
-          "type": "Restaurant",
-          "number": "EERT20240000653",
-          "scheme": "Eating Establishment",
-          "id": "adec902d-9096-4884-808b-0ce718cf6a42",
-          "postal": "198900"
-        },
-        {
-          "name": "Chic-A-Boo Chicken Specialty",
-          "address": "6 Raffles Boulevard #03-147 #03-148, Marina Square 039594",
-          "type": "Restaurant",
-          "number": "EERN21070012617",
-          "scheme": "Eating Establishment",
-          "id": "29af124d-1e9e-42aa-bc6f-2aafa75bfe35",
-          "postal": "039594"
-        },
-        {
-          "name": "D's Hood (MR1) @ The Broadway 334A Sembawang",
-          "address": "334A SEMBAWANG CLOSE #01-01, STALL MR1 751334",
-          "type": "Hawker",
-          "number": "EEHK20240000479",
-          "scheme": "Eating Establishment",
-          "id": "bbeff2ec-a433-4a9f-b37d-da38d3e61e53",
-          "postal": "751334"
-        },
-        {
-          "name": "Fitra Chicken Rice",
-          "address": "17 PETIR ROAD #02-15, #02-16, #02-17, #02-18, #02-19, #02-20 Hillion Mall Stall 17 Kopitiam HILLION MALL 678278",
-          "type": "Hawker",
-          "number": "EEHK26060000015",
-          "scheme": "Eating Establishment",
-          "id": "7e4e3477-7002-48e6-844b-fd38a0cdfeeb",
-          "postal": "678278"
-        },
-        {
-          "name": "ANDES",
-          "address": "1 JELEBU ROAD #03-10 BUKIT PANJANG PLAZA 677743",
-          "type": "Restaurant",
-          "number": "EERN21070012653",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "677743"
-        },
-        {
-          "name": "Shanthee's Curry",
-          "address": "14 VEERASAMY ROAD 207322",
-          "type": "Restaurant",
-          "number": "EERT20230001014",
-          "scheme": "Eating Establishment",
-          "id": "2e1090fa-899b-432d-8efc-978e8ba4d1d5",
-          "postal": "207322"
-        },
-        {
-          "name": "FOUR SEASONS DURIANS PTE LTD",
-          "address": "8A ADMIRALTY STREET #01-36 FOOD XCHANGE @ ADMIRALTY 757437",
-          "type": "Central Kitchen",
-          "number": "FPCK20250000813",
-          "scheme": "Food Preparation Area",
-          "id": "79fe1cfe-c3d9-4131-a3a8-ae3175c1bb95",
-          "postal": "757437"
-        },
-        {
-          "name": "Abang Gemuk (S3) @Food Paradise Sengkang",
-          "address": "279 SENGKANG EAST AVENUE #01-01 COMPASSVALE ANCILLA, Stall 3 540279",
-          "type": "Hawker",
-          "number": "EEHK20230000710",
-          "scheme": "Eating Establishment",
-          "id": "c9a1d890-a4da-4ae9-8044-249dbbac1a9a",
-          "postal": "540279"
-        },
-        {
-          "name": "Fitra Chicken Rice (S4) @ Cantine Causeway Point",
-          "address": "1 WOODLANDS SQUARE #07-03 CAUSEWAY POINT, Stall 4 738099",
-          "type": "Hawker",
-          "number": "EEHK20250000312",
-          "scheme": "Eating Establishment",
-          "id": "1a389773-112f-46b9-94ce-f99a07b1f3bc",
-          "postal": "738099"
-        },
-        {
-          "name": "ABANG GEMUK (S1) @ FoodHub 496 Jurong West",
-          "address": "496 JURONG WEST STREET 41 #01-84, Stall 1 640496",
-          "type": "Hawker",
-          "number": "EEHK20230000707",
-          "scheme": "Eating Establishment",
-          "id": "f1003e93-078c-440e-b0b5-a231dd31888a",
-          "postal": "640496"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "1 JURONG WEST CENTRAL 2 #B1-03A JURONG POINT 648886",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26030000032",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "648886"
-        },
-        {
-          "name": "Yummy Sedap",
-          "address": "1 WOODLANDS HEIGHT MR 1 #01-01 KOUFU GROUP HQ 737859",
-          "type": "Hawker",
-          "number": "EEHK26010000131",
-          "scheme": "Eating Establishment",
-          "id": "1514de17-1d07-473e-8d13-e4a4646d02a1",
-          "postal": "737859"
-        },
-        {
-          "name": "Fitra Hainanese Chicken Rice (S15)@Food Republic 313 Somerset",
-          "address": "313 ORCHARD ROAD #05-01/02/03 313 @ SOMERSET, STALL 15 238895",
-          "type": "Hawker",
-          "number": "EEHN20070011366",
-          "scheme": "Eating Establishment",
-          "id": "e2c85509-8e43-4afe-8fb3-7a36410e330d",
-          "postal": "238895"
-        },
-        {
-          "name": "MAGIC WOK FAMILY RESTAURANT",
-          "address": "11 TANJONG KATONG ROAD #B1-01/02/01B KINEX 437157",
-          "type": "Restaurant",
-          "number": "EERT20230001035",
-          "scheme": "Eating Establishment",
-          "id": "942cca52-811b-4c4b-893d-b4d7582c0d79",
-          "postal": "437157"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "30 SEMBAWANG DRIVE #B1-41 SUN PLAZA 757713",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20250000864",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "757713"
-        },
-        {
-          "name": "HARYASIN WEDDING BIRYANI",
-          "address": "14 CUFF ROAD #(1ST STOREY) LITTLE INDIA CONSERVATION AREA 209725",
-          "type": "Catering Company",
-          "number": "FPCA20250000852",
-          "scheme": "Food Preparation Area",
-          "id": "f9c019d9-a4b3-4ff6-bdb4-e5518aa42c11",
-          "postal": "209725"
-        },
-        {
-          "name": "Nasi Ayam Taman Serasi by Fitra (S14) @ Five Spice Jewel",
-          "address": "78 AIRPORT BOULEVARD #B2-238/239/240 Jewel Changi Airport, Stall 14 819666",
-          "type": "Hawker",
-          "number": "EEHN20090011477",
-          "scheme": "Eating Establishment",
-          "id": "86f283f4-0978-4e25-979c-1894cdb5d792",
-          "postal": "819666"
-        },
-        {
-          "name": "FATTY BOM BOM (S9) @ FOODHUB 455 SENGKANG",
-          "address": "455 SENGKANG WEST AVENUE #01-01, STALL 9 790455",
-          "type": "Hawker",
-          "number": "EEHK20230000728",
-          "scheme": "Eating Establishment",
-          "id": "655866d5-2e77-414c-8e46-22346eb68dcb",
-          "postal": "790455"
-        },
-        {
-          "name": "Fitra Chicken Rice (S18) @ The Food Place By Food Junction",
-          "address": "252 NORTH BRIDGE ROAD #03-15/17 RAFFLES CITY SHOPPING CENTRE 179103",
-          "type": "Hawker",
-          "number": "EEHN20070011365",
-          "scheme": "Eating Establishment",
-          "id": "7c118107-d835-4c19-be93-98c8bdb9a0fd",
-          "postal": "179103"
-        },
-        {
-          "name": "IMPERIAL MANUFACTURING PTE. LTD.",
-          "address": "1550 BEDOK NORTH AVENUE 4 #03-19 489950",
-          "type": "Catering Company",
-          "number": "FPCA20230000906",
-          "scheme": "Food Preparation Area",
-          "id": "879322b4-3255-42ac-baf5-9a524e285669",
-          "postal": "489950"
-        },
-        {
-          "name": "ANDES",
-          "address": "80 AIRPORT BOULEVARD,CHANGI AIRPORT #03-18 T1, LEVEL 3 VIEWING MALL CTRL 819642",
-          "type": "Restaurant",
-          "number": "EERN21070012647",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "819642"
-        },
-        {
-          "name": "V Happy Crab",
-          "address": "133 ANG MO KIO AVENUE 3 S8 #01-1635 KEBUN BARU SPRING / LIAN WAH KOPITIAM 560133",
-          "type": "Hawker",
-          "number": "EEHK20250000872",
-          "scheme": "Eating Establishment",
-          "id": "106f0fef-7089-471d-b5c0-297d63699758",
-          "postal": "560133"
-        },
-        {
-          "name": "LEMONGRASS",
-          "address": "625B TAMPINES STREET 61 #01-03 TAMPINES GREENVERGE 522625",
-          "type": "Restaurant",
-          "number": "EERT20250000785",
-          "scheme": "Eating Establishment",
-          "id": "2a64af5a-cb82-4ad5-afc1-1a18b18eeefc",
-          "postal": "522625"
-        },
-        {
-          "name": "OASIS SPICE CAFE @UNIVERSAL STUDIO  SINGAPORE (rws)",
-          "address": "30 SENTOSA GATEWAY #01-361 Universal Studios Singapore 098140",
-          "type": "Restaurant",
-          "number": "EERT20230001024",
-          "scheme": "Eating Establishment",
-          "id": "7c90bebc-8467-497c-83af-2e518054cf5b",
-          "postal": "098140"
-        },
-        {
-          "name": "Wok Qi Fried Rice",
-          "address": "728 ANG MO KIO AVENUE 6 MR1 KPH1990 #01-4200 560728",
-          "type": "Hawker",
-          "number": "EEHK26050000073",
-          "scheme": "Eating Establishment",
-          "id": "43ce6d64-696a-4f1b-8a94-6bc44f543759",
-          "postal": "560728"
-        },
-        {
-          "name": "Good Day Cafe",
-          "address": "2 ANG MO KIO DRIVE #02-01 / 02 ITE COLLEGE CENTRAL BLK C 567720",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20220000040",
-          "scheme": "Eating Establishment",
-          "id": "86ffcf77-760d-4500-bc5b-ba219a8d726a",
-          "postal": "567720"
-        },
-        {
-          "name": "Good Day Cafe",
-          "address": "2 ANG MO KIO DRIVE #02-08 ITE COLLEGE CENTRAL 567720",
-          "type": "Restaurant",
-          "number": "EERT20240000947",
-          "scheme": "Eating Establishment",
-          "id": "86ffcf77-760d-4500-bc5b-ba219a8d726a",
-          "postal": "567720"
-        },
-        {
-          "name": "FATTY BOM BOM (S3) GRAINS & HOPS 494 TAMPINES",
-          "address": "494 TAMPINES STREET 45 #01-06, Stall 3 523494",
-          "type": "Hawker",
-          "number": "EEHK20230000724",
-          "scheme": "Eating Establishment",
-          "id": "f3403c6c-5e5a-4300-be11-e452c7d1825d",
-          "postal": "523494"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "302 TIONG BAHRU ROAD #B1-K7 TIONG BAHRU PLAZA 168732",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB25120000013",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "168732"
-        },
-        {
-          "name": "Chic-A-Boo Chicken Specialty",
-          "address": "6 WOODLANDS SQUARE #01-12 WOODS SQUARE 737737",
-          "type": "Restaurant",
-          "number": "EERN21070012620",
-          "scheme": "Eating Establishment",
-          "id": "29af124d-1e9e-42aa-bc6f-2aafa75bfe35",
-          "postal": "737737"
-        },
-        {
-          "name": "FATTY BOM BOM X NASI KARI (S5) @ O2 Café 413 BB",
-          "address": "413 BUKIT BATOK WEST AVENUE 4 #01-220, STALL 5 650413",
-          "type": "Hawker",
-          "number": "EEHK20230000717",
-          "scheme": "Eating Establishment",
-          "id": "fa49e8f4-ae44-4420-b9cf-eab44bc006b4",
-          "postal": "650413"
-        },
-        {
-          "name": "Fitra Chicken Rice (S10)@Food Junction Westgate",
-          "address": "3 GATEWAY DRIVE #B1-29 WESTGATE, Stall 10 608532",
-          "type": "Hawker",
-          "number": "EEHK20230001292",
-          "scheme": "Eating Establishment",
-          "id": "e907442e-52ce-4195-9431-541989ef0dbe",
-          "postal": "608532"
-        },
-        {
-          "name": "MANA LAGI",
-          "address": "21 HOUGANG STREET 51 #01-04 HOUGANG GREEN SHOPPING MALL 538719",
-          "type": "Restaurant",
-          "number": "EERT20230001062",
-          "scheme": "Eating Establishment",
-          "id": "836d3aa8-f3dc-491a-a431-4804613ddb00",
-          "postal": "538719"
-        },
-        {
-          "name": "Fitra Chicken Rice (S2) @ Cantine Northshore",
-          "address": "418 NORTHSHORE DRIVE #02-07-09, Stall 2 820418",
-          "type": "Hawker",
-          "number": "EEHK20220000902",
-          "scheme": "Eating Establishment",
-          "id": "4a0ec60c-522c-4acf-8ce9-a47d44594242",
-          "postal": "820418"
-        },
-        {
-          "name": "Good Day Cafe (S21) @ Makan Place Ngee Ann Polytechnic",
-          "address": "535 CLEMENTI ROAD #02-02 NGEE ANN POLYTECHNIC (BLK 51), Stall 21 599489",
-          "type": "Hawker",
-          "number": "EEHK20230001017",
-          "scheme": "Eating Establishment",
-          "id": "429cdf86-ad49-4f09-b1a8-76f6be789a7f",
-          "postal": "599489"
-        },
-        {
-          "name": "Hebat Ayam Penyet",
-          "address": "2 TAMPINES CENTRAL 5 MR3@The Food Market Century Square #03-19 CENTURY SQUARE (MR3) 529509",
-          "type": "Hawker",
-          "number": "EEHK25100000067",
-          "scheme": "Eating Establishment",
-          "id": "f1c6eecf-4e4e-4ee1-acba-c4c4b78312b8",
-          "postal": "529509"
-        },
-        {
-          "name": "KCK FOOD CATERING PTE. LTD.",
-          "address": "8A ADMIRALTY STREET #06-21 FOOD XCHANGE @ ADMIRALTY 757437",
-          "type": "Catering Company",
-          "number": "FPGN21060001550",
-          "scheme": "Food Preparation Area",
-          "id": "a067e262-272c-48d7-88d4-97d23a46ca7f",
-          "postal": "757437"
-        },
-        {
-          "name": "LE MAK'S CHICK / BEVERAGE",
-          "address": "26 SENTOSA GATEWAY #02-202/203 SHOWPLACE (RESORTS WORLD SENTOSA), STALL 12/13, NASI & SPICE 098138",
-          "type": "Hawker",
-          "number": "EEHK26020000127",
-          "scheme": "Eating Establishment",
-          "id": "9b07fdc8-07e4-45b0-a216-94e600e264b8",
-          "postal": "098138"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "70 COMPASSVALE BOW #B1-03 SENGKANG GRAND MALL 544692",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26040000003",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "544692"
-        },
-        {
-          "name": "Fitra Chicken Rice (S3)@Kopitiam Hillion Mall",
-          "address": "17 PETIR ROAD #02-15/20 HILLION MALL, STALL 3 678278",
-          "type": "Hawker",
-          "number": "EEHN20080011400",
-          "scheme": "Eating Establishment",
-          "id": "f3843459-34f6-435e-8a12-1f7857e64856",
-          "postal": "678278"
-        },
-        {
-          "name": "Yummy Sedap",
-          "address": "110 YISHUN RING ROAD Stall 7 , Kimly Coffeeshop #01-401 CHONG PANG GARDEN 760110",
-          "type": "Hawker",
-          "number": "EEHK26010000074",
-          "scheme": "Eating Establishment",
-          "id": "c3fcda1e-3536-4ad6-8c47-74fbcb734dd1",
-          "postal": "760110"
-        },
-        {
-          "name": "Fitra Chicken Rice Ayam Penyet",
-          "address": "728 ANG MO KIO AVENUE 6 #01-4200, MR 2, KPH1990 560728",
-          "type": "Hawker",
-          "number": "EEHK26050000072",
-          "scheme": "Eating Establishment",
-          "id": "88230f65-be99-4ae3-b033-cde7e7aedf3d",
-          "postal": "560728"
-        },
-        {
-          "name": "Wok Qi Fried Rice",
-          "address": "7 PASIR RIS CENTRAL #B2-17 PASIR RIS MALL Cantine By Kopitam, MR6 519612",
-          "type": "Hawker",
-          "number": "EEHK26010000021",
-          "scheme": "Eating Establishment",
-          "id": "43ce6d64-696a-4f1b-8a94-6bc44f543759",
-          "postal": "519612"
-        },
-        {
-          "name": "SINGAPORE FOOD SOLUTIONS PTE. LTD.",
-          "address": "9 ENTERPRISE ROAD #02-00 629821",
-          "type": "Central Kitchen",
-          "number": "FPCK20250000442",
-          "scheme": "Food Preparation Area",
-          "id": "66419ee3-e0f5-4804-9952-bb9699eba9bc",
-          "postal": "629821"
-        },
-        {
-          "name": "Choice Food Yong Tau Foo",
-          "address": "5 LOWER KENT RIDGE ROAD #01-01 KOPITIAM - NATIONAL UNIVERSITY HOSPITAL, STALL 7 119074",
-          "type": "Hawker",
-          "number": "EEHK20250000831",
-          "scheme": "Eating Establishment",
-          "id": "0133ab8e-c3d5-44b2-9c14-4dad03b3ae47",
-          "postal": "119074"
-        },
-        {
-          "name": "MANA LAGI",
-          "address": "326 JURONG EAST STREET 31 #01-110 600326",
-          "type": "Restaurant",
-          "number": "EERT26010000108",
-          "scheme": "Eating Establishment",
-          "id": "836d3aa8-f3dc-491a-a431-4804613ddb00",
-          "postal": "600326"
-        },
-        {
-          "name": "13 Kitchen",
-          "address": "9012 TAMPINES STREET 93 #01-157 TAMPINES INDUSTRIAL PARK A RONG CHENG F&B, MR9 528845",
-          "type": "Hawker",
-          "number": "EEHK20250000788",
-          "scheme": "Eating Establishment",
-          "id": "5f1d492e-e8db-41dc-9b38-389464062311",
-          "postal": "528845"
-        },
-        {
-          "name": "FATTY BOM BOM (S11) @ FOOD HUB 209 UPPER CHANGI ROAD",
-          "address": "209 NEW UPPER CHANGI ROAD #01-633, Stall 11 460209",
-          "type": "Hawker",
-          "number": "EEHK20230000722",
-          "scheme": "Eating Establishment",
-          "id": "de7e4fa8-3415-4d52-93cf-d1152bc2039b",
-          "postal": "460209"
-        },
-        {
-          "name": "Soyo-Soyo (Japanese Casual Dining)",
-          "address": "2 ANG MO KIO DRIVE CENTRAL DELIGHTS FOODCOURT, STALL 4 #04-11 ITE COLLEGE CENTRAL 567720",
-          "type": "Hawker",
-          "number": "EEHK20250000866",
-          "scheme": "Eating Establishment",
-          "id": "a610d000-8965-4351-8723-e13a36a506c0",
-          "postal": "567720"
-        },
-        {
-          "name": "FATTY BOM BOM (S9) @ FoodHub 325 Clementi",
-          "address": "325 CLEMENTI AVENUE 5 #01-129, Stall 9 120325",
-          "type": "Hawker",
-          "number": "EEHK20230000726",
-          "scheme": "Eating Establishment",
-          "id": "b44002a4-9dca-4bb4-b0db-877eb3e7b3c6",
-          "postal": "120325"
-        },
-        {
-          "name": "SAKON THAI VILLAGE",
-          "address": "302 TIONG BAHRU ROAD #02-135 TIONG BAHRU PLAZA 168732",
-          "type": "Restaurant",
-          "number": "EERN21090012892",
-          "scheme": "Eating Establishment",
-          "id": "65a1b383-2510-4745-9dae-23d78efed785",
-          "postal": "168732"
-        },
-        {
-          "name": "ANDES",
-          "address": "32 NANYANG CRESCENT (CANTEEN 13) NANYANG TECHNOLOGICAL UNIVERSITY (HALL OF RESIDENCE 13) 637658",
-          "type": "Restaurant",
-          "number": "EERT26030000028",
-          "scheme": "Eating Establishment",
-          "id": "0faa4de1-f31a-4ef8-9dee-954861ff5c21",
-          "postal": "637658"
-        },
-        {
-          "name": "Fitra Hainanese Chicken Rice (S3)@Kopitiam Corner Dakota",
-          "address": "91 JALAN SATU #01-01, Stall 3 390091",
-          "type": "Hawker",
-          "number": "EEHK20240001107",
-          "scheme": "Eating Establishment",
-          "id": "9c82bda4-637f-45a7-82c4-ab3f4379713c",
-          "postal": "390091"
-        },
-        {
-          "name": "WOKE RAMEN",
-          "address": "1 SENGKANG SQUARE #03-13 COMPASS ONE 545078",
-          "type": "Restaurant",
-          "number": "EERT20240000814",
-          "scheme": "Eating Establishment",
-          "id": "694714fd-9c1d-43b2-9a04-e65a3c6d7129",
-          "postal": "545078"
-        },
-        {
-          "name": "Claypot Daddy",
-          "address": "60 AIRPORT BOULEVARD #03-11/12 CHANGI AIRPORT TERMINAL 2 BUILDING 819643",
-          "type": "Restaurant",
-          "number": "EERT20250000233",
-          "scheme": "Eating Establishment",
-          "id": "f83770ff-fb31-4cfa-96b0-2d41995cc111",
-          "postal": "819643"
-        },
-        {
-          "name": "Abang Gemuk (S4) @ Soon Huat FoodCenter 233 Toa Payoh",
-          "address": "233 LORONG 8 TOA PAYOH #01-268 TOA PAYOH EIGHT, Stall 4 310233",
-          "type": "Hawker",
-          "number": "EEHK20230000712",
-          "scheme": "Eating Establishment",
-          "id": "95bac22d-15d3-43c6-a2ff-2ace635fc4b5",
-          "postal": "310233"
-        },
-        {
-          "name": "Team Catering Pte Ltd",
-          "address": "3015 BEDOK NORTH STREET 5 #01-01 SHIMEI EAST KITCHEN 486350",
-          "type": "Catering Company",
-          "number": "FPGN21080001581",
-          "scheme": "Food Preparation Area",
-          "id": "36c5f862-0aca-4331-8b89-b47a857dedba",
-          "postal": "486350"
-        },
-        {
-          "name": "Western Kingdom (S4) @ Montfort Junior School",
-          "address": "52 HOUGANG AVENUE 8 MONTFORT JUNIOR SCHOOL, Stall 4 538786",
-          "type": "Canteen",
-          "number": "EESX21080007691",
-          "scheme": "Eating Establishment",
-          "id": "4cb6d198-d8a5-48ae-94f5-afe052cd5a61",
-          "postal": "538786"
-        },
-        {
-          "name": "FOODEX FOOD SERVICES PTE. LTD.",
-          "address": "22 SENOKO CRESCENT #01-#02, #03 758275",
-          "type": "Central Kitchen",
-          "number": "FPCK20240000810",
-          "scheme": "Food Preparation Area",
-          "id": "c7171390-82f0-407c-89ce-a7ef583bc6a2",
-          "postal": "758275"
-        },
-        {
-          "name": "KUCINA ITALIAN RESTAURANT",
-          "address": "11 TANJONG KATONG ROAD #B1-09/10 ONE KM 437157",
-          "type": "Restaurant",
-          "number": "EERN21080012829",
-          "scheme": "Eating Establishment",
-          "id": "b8858e04-0f5c-4607-ad7a-453d11a2e549",
-          "postal": "437157"
-        },
-        {
-          "name": "SAKON THAI",
-          "address": "1 PASIR RIS CLOSE #01-108 E!HUB@DOWNTOWN EAST 519599",
-          "type": "Restaurant",
-          "number": "EERT20220000713",
-          "scheme": "Eating Establishment",
-          "id": "4d60624a-70ec-4812-8be4-993ad3bc5831",
-          "postal": "519599"
-        },
-        {
-          "name": "Fitra Chicken Rice (S10)@The Food Market Century Square",
-          "address": "2 TAMPINES CENTRAL 5 #03-19 CENTURY SQUARE, Stall 10 529509",
-          "type": "Hawker",
-          "number": "EEHN21060012416",
-          "scheme": "Eating Establishment",
-          "id": "7ae8871f-9fa5-4c43-b8ea-ca8cce3457a3",
-          "postal": "529509"
-        },
-        {
-          "name": "FITRA CHICKEN RICE (S55) @ KOPITIAM SENGKANG",
-          "address": "10 Sengkang Square #01-01 Kopitiam Square, Stall 55 544829",
-          "type": "Hawker",
-          "number": "EEHX20080011427",
-          "scheme": "Eating Establishment",
-          "id": "09af2736-ce22-45f1-a082-39bf4f6855b4",
-          "postal": "544829"
-        },
-        {
-          "name": "ABANG GEMUK (S9) @ O2 CAFE 134 BUKIT BATOK",
-          "address": "134 BUKIT BATOK WEST AVENUE 6 #01-463, STALL 9 650134",
-          "type": "Hawker",
-          "number": "EEHK20230000711",
-          "scheme": "Eating Establishment",
-          "id": "d534c8ac-9b62-4d1f-b702-033e4348868b",
-          "postal": "650134"
         }
       ],
       "updated": []
