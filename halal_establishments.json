@@ -37,6 +37,15 @@
   },
   {
     "name": "$6 WESTERN",
+    "address": "226F ANG MO KIO AVENUE 1 #01-697 KEBUN BARU MALL, MR 3, BK 226F Ang Mo Kio 566226",
+    "type": "Hawker",
+    "number": "EEHK26110000119",
+    "scheme": "Eating Establishment",
+    "id": "8a8a7459-a63d-4df3-95a4-8d164327b124",
+    "postal": "566226"
+  },
+  {
+    "name": "$6 WESTERN",
     "address": "123 BEDOK NORTH STREET 2 #01-168, (MR2) @ BK 460123",
     "type": "Hawker",
     "number": "EEHK26080000141",
@@ -1294,6 +1303,15 @@
     "scheme": "Eating Establishment",
     "id": "66dfa7b5-7375-4bab-ae21-9411675816ac",
     "postal": "769098"
+  },
+  {
+    "name": "Aloes Kitchen",
+    "address": "23 BEACH VIEW #01-01 OASIA RESORT SENTOSA, BANQUET KITCHEN 098679",
+    "type": "Central Kitchen",
+    "number": "FPCK26120000011",
+    "scheme": "Food Preparation Area",
+    "id": "ae48e23f-25e9-40bf-87a1-294a643a9040",
+    "postal": "098679"
   },
   {
     "name": "ALPINE SPRING CATERING PTE. LTD.",
@@ -5365,21 +5383,21 @@
   },
   {
     "name": "Captain Kim Korean BBQ & Hotpot",
-    "address": "300 TAMPINES AVENUE 5 #01-06, 01D NTUC INCOME AT TAMPINES JUNCTION 529653",
-    "type": "Restaurant",
-    "number": "EERX21080012731",
-    "scheme": "Eating Establishment",
-    "id": "9d4cb9e6-2004-49c6-9aed-a8cf5e013a32",
-    "postal": "529653"
-  },
-  {
-    "name": "Captain Kim Korean BBQ & Hotpot",
     "address": "1 WOODLANDS ROAD #01-24 JUNCTION 10 677899",
     "type": "Restaurant",
     "number": "EERX21110013080",
     "scheme": "Eating Establishment",
     "id": "17afee8c-89a8-4752-b834-092827f2b4ae",
     "postal": "677899"
+  },
+  {
+    "name": "Captain Kim Korean BBQ & Hotpot",
+    "address": "300 TAMPINES AVENUE 5 #01-06, 01D NTUC INCOME AT TAMPINES JUNCTION 529653",
+    "type": "Restaurant",
+    "number": "EERX21080012731",
+    "scheme": "Eating Establishment",
+    "id": "9d4cb9e6-2004-49c6-9aed-a8cf5e013a32",
+    "postal": "529653"
   },
   {
     "name": "Carnival Bakery",
@@ -9477,6 +9495,15 @@
     "postal": "510258"
   },
   {
+    "name": "E18HTEENCHEFS",
+    "address": "200 VICTORIA STREET #04-06 BUGIS JUNCTION 188021",
+    "type": "Restaurant",
+    "number": "EERT26110000123",
+    "scheme": "Eating Establishment",
+    "id": "6b9646c5-4bda-4fcd-ba54-48da3d5451f3",
+    "postal": "188021"
+  },
+  {
     "name": "EARLE SWENSENS",
     "address": "7 PASIR RIS CENTRAL #02-16 519612",
     "type": "Restaurant",
@@ -9988,15 +10015,6 @@
     "scheme": "Eating Establishment",
     "id": "008ded89-78a7-4d68-8a1e-8fdc67f56423",
     "postal": "828761"
-  },
-  {
-    "name": "Encik Tan",
-    "address": "1 HOUGANG STREET 91 #01-35 HOUGANG 1 538692",
-    "type": "Restaurant",
-    "number": "EERT26060000042",
-    "scheme": "Eating Establishment",
-    "id": "008ded89-78a7-4d68-8a1e-8fdc67f56423",
-    "postal": "538692"
   },
   {
     "name": "Encik Tan (S1) @ North Spine Plaza NTU",
@@ -10717,6 +10735,15 @@
     "scheme": "Eating Establishment",
     "id": "7e4e3477-7002-48e6-844b-fd38a0cdfeeb",
     "postal": "820418"
+  },
+  {
+    "name": "Fitra Chicken Rice",
+    "address": "60 PAYA LEBAR ROAD Stall 09, Bagus #B1-51 PAYA LEBAR SQUARE 409051",
+    "type": "Hawker",
+    "number": "EEHK26110000124",
+    "scheme": "Eating Establishment",
+    "id": "7e4e3477-7002-48e6-844b-fd38a0cdfeeb",
+    "postal": "409051"
   },
   {
     "name": "Fitra Chicken Rice",
@@ -12933,6 +12960,15 @@
     "postal": "729904"
   },
   {
+    "name": "HAWA RESTAURANT",
+    "address": "801 TAMPINES AVENUE 4 #01-279 TAMPINES POLYVIEW 520801",
+    "type": "Restaurant",
+    "number": "EERT20230000974",
+    "scheme": "Eating Establishment",
+    "id": "2eed18ad-e9fd-4f54-a6bd-2a3d0eb2e284",
+    "postal": "520801"
+  },
+  {
     "name": "Hawkerman",
     "address": "108 ANG MO KIO AVENUE 4 #01-74 KEBUN BARU HEIGHTS, Stall 2 560108",
     "type": "Hawker",
@@ -13860,6 +13896,15 @@
     "postal": "138596"
   },
   {
+    "name": "Indian Express",
+    "address": "2 BAYFRONT AVENUE Stall 2, Rasapura Masters #B2-49/53 THE SHOPPES AT MARINA BAY SANDS 018972",
+    "type": "Hawker",
+    "number": "EEHK26110000118",
+    "scheme": "Eating Establishment",
+    "id": "07e1a468-4296-4d75-8d17-cfd59dc1c145",
+    "postal": "018972"
+  },
+  {
     "name": "Indian Food",
     "address": "306A WOODLANDS STREET 31 Stall MR3 @ Mr Teh Tarik Eating House #01-01 FUCHUN NEIGHBOURHOOD CENTRE 731306",
     "type": "Hawker",
@@ -14254,6 +14299,15 @@
     "scheme": "Eating Establishment",
     "id": "eb066172-ac43-4db5-b258-e45521f5c0c2",
     "postal": "119074"
+  },
+  {
+    "name": "JAPANESE KOREAN CUISINE",
+    "address": "5 CHANGI BUSINESS PARK CENTRAL 1 Food Arena Stall number (MR4) #02-01 CHANGI CITY, MR4 486038",
+    "type": "Hawker",
+    "number": "EEHK26110000128",
+    "scheme": "Eating Establishment",
+    "id": "1fa6441e-6d58-45b7-bed0-fca7e0fe506d",
+    "postal": "486038"
   },
   {
     "name": "Japanese, Seafood & Cold Station @ Peppermint",
@@ -16369,6 +16423,15 @@
     "scheme": "Eating Establishment",
     "id": "a270c4f1-833f-4f1b-9f64-fad74f459d26",
     "postal": "824622"
+  },
+  {
+    "name": "L & M Seafood",
+    "address": "201D TAMPINES STREET 21 Stall no 4@7-Stars #01-1105 524201",
+    "type": "Hawker",
+    "number": "EEHK26110000127",
+    "scheme": "Eating Establishment",
+    "id": "a270c4f1-833f-4f1b-9f64-fad74f459d26",
+    "postal": "524201"
   },
   {
     "name": "L & M Seafood",
@@ -19918,15 +19981,6 @@
   },
   {
     "name": "MR BEAN",
-    "address": "1 MARITIME SQUARE #01-K4 HARBOURFRONT CENTRE 099253",
-    "type": "Snack Bar / Bakery",
-    "number": "EESB20220000177",
-    "scheme": "Eating Establishment",
-    "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
-    "postal": "099253"
-  },
-  {
-    "name": "MR BEAN",
     "address": "1 FUSIONOPOLIS WAY #01-06 CONNEXIS 138632",
     "type": "Restaurant",
     "number": "EERT20220000174",
@@ -20005,6 +20059,15 @@
     "scheme": "Eating Establishment",
     "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
     "postal": "670445"
+  },
+  {
+    "name": "MR BEAN",
+    "address": "1 MARITIME SQUARE #01-K4 HARBOURFRONT CENTRE 099253",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB20220000177",
+    "scheme": "Eating Establishment",
+    "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
+    "postal": "099253"
   },
   {
     "name": "MR BEAN",
@@ -20638,21 +20701,21 @@
   },
   {
     "name": "MUNCHI PANCAKES",
-    "address": "17 PETIR ROAD #B2-44 HILLION MALL 678278",
-    "type": "Snack Bar / Bakery",
-    "number": "EESB25100000120",
-    "scheme": "Eating Establishment",
-    "id": "2186a456-c87c-4615-897c-20e30de4cbb1",
-    "postal": "678278"
-  },
-  {
-    "name": "MUNCHI PANCAKES",
     "address": "53 ANG MO KIO AVENUE 3 #01-11/01-12/01-13 AMK HUB 569933",
     "type": "Snack Bar / Bakery",
     "number": "EESB20240001292",
     "scheme": "Eating Establishment",
     "id": "2186a456-c87c-4615-897c-20e30de4cbb1",
     "postal": "569933"
+  },
+  {
+    "name": "MUNCHI PANCAKES",
+    "address": "17 PETIR ROAD #B2-44 HILLION MALL 678278",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB25100000120",
+    "scheme": "Eating Establishment",
+    "id": "2186a456-c87c-4615-897c-20e30de4cbb1",
+    "postal": "678278"
   },
   {
     "name": "MUNCHI PANCAKES",
@@ -21499,6 +21562,42 @@
     "scheme": "Food Preparation Area",
     "id": "17d11e5a-5f06-4e37-a822-d7ed44246cc0",
     "postal": "618826"
+  },
+  {
+    "name": "NEW HAWA RESTAURANT",
+    "address": "55 CHAI CHEE DRIVE #01-176 460055",
+    "type": "Restaurant",
+    "number": "EERT20230000968",
+    "scheme": "Eating Establishment",
+    "id": "3c8f5a39-400a-439c-9dda-32d34c4fbdd0",
+    "postal": "460055"
+  },
+  {
+    "name": "NEW HAWA RESTAURANT",
+    "address": "462 TAMPINES STREET 44 #01-64 520462",
+    "type": "Restaurant",
+    "number": "EERT20230000971",
+    "scheme": "Eating Establishment",
+    "id": "3c8f5a39-400a-439c-9dda-32d34c4fbdd0",
+    "postal": "520462"
+  },
+  {
+    "name": "NEW HAWA RESTAURANT",
+    "address": "537 BEDOK NORTH STREET 3 #01-539 460537",
+    "type": "Restaurant",
+    "number": "EERT20230000973",
+    "scheme": "Eating Establishment",
+    "id": "3c8f5a39-400a-439c-9dda-32d34c4fbdd0",
+    "postal": "460537"
+  },
+  {
+    "name": "NEW HAWA RESTAURANT",
+    "address": "18 YISHUN AVENUE 9 #01-37 JUNCTION NINE 768897",
+    "type": "Restaurant",
+    "number": "EERT20250000267",
+    "scheme": "Eating Establishment",
+    "id": "3c8f5a39-400a-439c-9dda-32d34c4fbdd0",
+    "postal": "768897"
   },
   {
     "name": "New Hope Food Industries Pte Ltd (Mngd by Polar Puffs & Cakes)",
@@ -23868,15 +23967,6 @@
     "postal": "648886"
   },
   {
-    "name": "Pho Viet-Nam",
-    "address": "1 NORTHPOINT DRIVE #02-101 , 102 , 103 NORTHPOINT CITY, BAGUS FOOD HALL (STALL 5) 768019",
-    "type": "Hawker",
-    "number": "EEHK26090000055",
-    "scheme": "Eating Establishment",
-    "id": "ef509206-8ab7-42f3-81ce-3194805f8a7a",
-    "postal": "768019"
-  },
-  {
     "name": "Pineapple @ Aaannngg Pte Ltd",
     "address": "11 CHANGI COAST WALK Safra Resort Sea Sports Centre 499740",
     "type": "Catering Company",
@@ -24688,15 +24778,6 @@
   },
   {
     "name": "POLAR PUFFS & CAKES",
-    "address": "1 WOODLANDS SQUARE #B1-K07 CAUSEWAY POINT 738099",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBX20040011257",
-    "scheme": "Eating Establishment",
-    "id": "b2adac46-db3a-49ce-a519-0c4642c6717f",
-    "postal": "738099"
-  },
-  {
-    "name": "POLAR PUFFS & CAKES",
     "address": "23 SERANGOON CENTRAL #03-K3/K4 NEX 556083",
     "type": "Snack Bar / Bakery",
     "number": "EEBN20030010669",
@@ -24847,6 +24928,15 @@
     "scheme": "Eating Establishment",
     "id": "b2adac46-db3a-49ce-a519-0c4642c6717f",
     "postal": "769098"
+  },
+  {
+    "name": "POLAR PUFFS & CAKES",
+    "address": "1 WOODLANDS SQUARE #B1-K07 CAUSEWAY POINT 738099",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBX20040011257",
+    "scheme": "Eating Establishment",
+    "id": "b2adac46-db3a-49ce-a519-0c4642c6717f",
+    "postal": "738099"
   },
   {
     "name": "POLAR PUFFS & CAKES",
@@ -26119,6 +26209,15 @@
   },
   {
     "name": "READY TO EAT CORNER",
+    "address": "799 BEDOK SOUTH AVENUE 1 ESSO BEDOK SOUTH 469335",
+    "type": "Food Kiosk",
+    "number": "EEFK26110000117",
+    "scheme": "Eating Establishment",
+    "id": "fb3f761e-6c41-44bc-b72e-028c75a57a71",
+    "postal": "469335"
+  },
+  {
+    "name": "READY TO EAT CORNER",
     "address": "955 UPPER CHANGI ROAD NORTH 507662",
     "type": "Food Kiosk",
     "number": "EEFK26110000007",
@@ -26479,21 +26578,21 @@
   },
   {
     "name": "Roost",
-    "address": "10 AIRPORT BOULEVARD #01-10 CHANGI AIRPORT TERMINAL 4 819665",
-    "type": "Restaurant",
-    "number": "EERT20250000822",
-    "scheme": "Eating Establishment",
-    "id": "5965b877-26d4-4e8e-9076-d0dbf88530c4",
-    "postal": "819665"
-  },
-  {
-    "name": "Roost",
     "address": "65 AIRPORT BOULEVARD #B2-34 CHANGI AIRPORT TERMINAL 3 BUILDING 819663",
     "type": "Restaurant",
     "number": "EERT20250000824",
     "scheme": "Eating Establishment",
     "id": "5965b877-26d4-4e8e-9076-d0dbf88530c4",
     "postal": "819663"
+  },
+  {
+    "name": "Roost",
+    "address": "10 AIRPORT BOULEVARD #01-10 CHANGI AIRPORT TERMINAL 4 819665",
+    "type": "Restaurant",
+    "number": "EERT20250000822",
+    "scheme": "Eating Establishment",
+    "id": "5965b877-26d4-4e8e-9076-d0dbf88530c4",
+    "postal": "819665"
   },
   {
     "name": "Roti Prata (S2) @ Mr Teh Tarik Eating House",
@@ -28674,15 +28773,6 @@
     "postal": "486121"
   },
   {
-    "name": "Springleaf Prata Place",
-    "address": "310 ORCHARD ROAD #B1-05 Hawkers Street (Stall7) TANG PLAZA 238864",
-    "type": "Hawker",
-    "number": "EEHK26010000115",
-    "scheme": "Eating Establishment",
-    "id": "2ea4c2d6-6230-4857-b632-cdd6d86a5c50",
-    "postal": "238864"
-  },
-  {
     "name": "SPRINGLEAF PRATA PLACE",
     "address": "106 CLEMENTI STREET 12 #01-64 SUNSET WAY ESTATE 120106",
     "type": "Restaurant",
@@ -28699,6 +28789,15 @@
     "scheme": "Eating Establishment",
     "id": "97aab0ac-414e-458a-9758-d335f07b1e6b",
     "postal": "347836"
+  },
+  {
+    "name": "Springleaf Prata Place",
+    "address": "310 ORCHARD ROAD #B1-05 Hawkers Street (Stall7) TANG PLAZA 238864",
+    "type": "Hawker",
+    "number": "EEHK26010000115",
+    "scheme": "Eating Establishment",
+    "id": "2ea4c2d6-6230-4857-b632-cdd6d86a5c50",
+    "postal": "238864"
   },
   {
     "name": "SPRINGLEAF PRATA PLACE",
@@ -29644,6 +29743,15 @@
     "scheme": "Eating Establishment",
     "id": "64334c6d-f225-43c9-b688-a8804e238a9a",
     "postal": "569933"
+  },
+  {
+    "name": "SUBWAY",
+    "address": "45 TELOK BLANGAH DRIVE #01-163 BLANGAH COURT 100045",
+    "type": "Restaurant",
+    "number": "EERT26120000007",
+    "scheme": "Eating Establishment",
+    "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+    "postal": "100045"
   },
   {
     "name": "Sugar Mama Lah",
@@ -31330,21 +31438,21 @@
   },
   {
     "name": "TASTE OF INDONESIA EXPRESS",
-    "address": "1 TAMPINES WALK #B1-K4 OUR TAMPINES HUB 528523",
-    "type": "Restaurant",
-    "number": "EERT26060000025",
-    "scheme": "Eating Establishment",
-    "id": "2e83be17-2d14-440a-9f79-7847e26d9ec1",
-    "postal": "528523"
-  },
-  {
-    "name": "TASTE OF INDONESIA EXPRESS",
     "address": "1 JELEBU ROAD #01-42 BUKIT PANJANG PLAZA 677743",
     "type": "Restaurant",
     "number": "EERT26060000029",
     "scheme": "Eating Establishment",
     "id": "2e83be17-2d14-440a-9f79-7847e26d9ec1",
     "postal": "677743"
+  },
+  {
+    "name": "TASTE OF INDONESIA EXPRESS",
+    "address": "1 TAMPINES WALK #B1-K4 OUR TAMPINES HUB 528523",
+    "type": "Restaurant",
+    "number": "EERT26060000025",
+    "scheme": "Eating Establishment",
+    "id": "2e83be17-2d14-440a-9f79-7847e26d9ec1",
+    "postal": "528523"
   },
   {
     "name": "Tasty Indian Cafe",
@@ -31897,15 +32005,6 @@
   },
   {
     "name": "TEXAS CHICKEN",
-    "address": "476 Upper Serangoon View #02-17 Multi Storey Car Park 530476",
-    "type": "Restaurant",
-    "number": "EERN21070012595",
-    "scheme": "Eating Establishment",
-    "id": "53c88848-1280-4fee-b6dc-b5d1d941c07d",
-    "postal": "530476"
-  },
-  {
-    "name": "TEXAS CHICKEN",
     "address": "190 LORONG 6 TOA PAYOH #02-516 310190",
     "type": "Restaurant",
     "number": "EERT20240001140",
@@ -31930,6 +32029,15 @@
     "scheme": "Eating Establishment",
     "id": "53c88848-1280-4fee-b6dc-b5d1d941c07d",
     "postal": "519599"
+  },
+  {
+    "name": "TEXAS CHICKEN",
+    "address": "476 Upper Serangoon View #02-17 Multi Storey Car Park 530476",
+    "type": "Restaurant",
+    "number": "EERN21070012595",
+    "scheme": "Eating Establishment",
+    "id": "53c88848-1280-4fee-b6dc-b5d1d941c07d",
+    "postal": "530476"
   },
   {
     "name": "TEXAS CHICKEN",
@@ -34792,6 +34900,15 @@
     "scheme": "Food Preparation Area",
     "id": "714ddcde-42b0-4bd2-bb97-fd79a9ab6a1e",
     "postal": "119085"
+  },
+  {
+    "name": "Western/Dim Sum/Chicken Rice/Seafood",
+    "address": "11 YISHUN INDUSTRIAL STREET 1 Stall 2 #01-120 NORTH SPRING BIZHUB, 89.7 Supper Club Yishun (Stall 2) 768089",
+    "type": "Hawker",
+    "number": "EEHK26110000129",
+    "scheme": "Eating Establishment",
+    "id": "e2860d88-6af1-43b3-bb61-5a91021e1e93",
+    "postal": "768089"
   },
   {
     "name": "WEWA",
