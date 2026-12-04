@@ -1,5 +1,354 @@
 [
   {
+    "timestamp": "2026-12-04T11:08:27.086467",
+    "date": "2026-12-04",
+    "summary": {
+      "new": 29,
+      "removed": 8,
+      "updated": 0
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "Makan Malah!",
+          "address": "1 CREATE WAY #01-02 UNIVERSITY TOWN (CREATE) 138602",
+          "type": "Restaurant",
+          "number": "EERT26120000018",
+          "scheme": "Eating Establishment",
+          "id": "3e8a77d9-cd81-418e-8807-7b1930134847",
+          "postal": "138602"
+        },
+        {
+          "name": "Mgt Canteen @Sembawang Seatrium(mngd by Catering Solutions P/L)",
+          "address": "60 ADMIRALTY ROAD WEST SEMBAWANG SHIPYARD 759956",
+          "type": "Staff Canteen",
+          "number": "EESC20240000793",
+          "scheme": "Eating Establishment",
+          "id": "2b20be58-8d45-4d46-aea0-fc4643340cae",
+          "postal": "759956"
+        },
+        {
+          "name": "Indonesian (S15) @  Food Club Ngee Ann Polytechnic",
+          "address": "535 CLEMENTI ROAD #01-01 NGEE ANN POLYTECHNIC Blk 22, Stall 15 599489",
+          "type": "Hawker",
+          "number": "EEHK20220000936",
+          "scheme": "Eating Establishment",
+          "id": "f7c7fb45-459c-4718-a06b-02998aa3732b",
+          "postal": "599489"
+        },
+        {
+          "name": "Hot Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000032",
+          "scheme": "Eating Establishment",
+          "id": "be833db1-a47a-4343-bd7c-b948f6bf4a38",
+          "postal": "169075"
+        },
+        {
+          "name": "Wholesome Cafeteria @ Police cantonment complex (Mngd by food canopy Pte Ltd)",
+          "address": "391 NEW BRIDGE ROAD POLICE CANTONMENT COMPLEX, BLOCK A LEVEL 2 088762",
+          "type": "Staff Canteen",
+          "number": "EESC25110000026",
+          "scheme": "Eating Establishment",
+          "id": "bdb07e36-f538-4ca7-8dc6-9b26ba27e64f",
+          "postal": "088762"
+        },
+        {
+          "name": "Seafood Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000036",
+          "scheme": "Eating Establishment",
+          "id": "e418ed44-a6a9-480c-8d30-8a6efd765b7e",
+          "postal": "169075"
+        },
+        {
+          "name": "PARIS BAGUETTE",
+          "address": "4 TAMPINES CENTRAL 5 #01-33 TAMPINES MALL 529510",
+          "type": "Restaurant",
+          "number": "EERT26120000015",
+          "scheme": "Eating Establishment",
+          "id": "9644c78c-892d-4c65-bb34-5487ef4bb544",
+          "postal": "529510"
+        },
+        {
+          "name": "Community Brew",
+          "address": "21 CANBERRA LINK #02-02 756973",
+          "type": "Restaurant",
+          "number": "EERT20250000766",
+          "scheme": "Eating Establishment",
+          "id": "e6e0a01c-2d06-4098-9224-12753d79033c",
+          "postal": "756973"
+        },
+        {
+          "name": "SIMPLY WRAPPS",
+          "address": "7 WALLICH STREET #B1-13 #B1-14 GUOCO TOWER 078884",
+          "type": "Restaurant",
+          "number": "EERT26120000025",
+          "scheme": "Eating Establishment",
+          "id": "f5386645-3499-4159-8ea4-cbcde88315e4",
+          "postal": "078884"
+        },
+        {
+          "name": "Side Dish Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000041",
+          "scheme": "Eating Establishment",
+          "id": "0bce3d55-d084-454f-b1f2-e206d19f9a1f",
+          "postal": "169075"
+        },
+        {
+          "name": "BBQ Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000040",
+          "scheme": "Eating Establishment",
+          "id": "910bf7f4-e569-4828-861a-3d5fb6315e84",
+          "postal": "169075"
+        },
+        {
+          "name": "DELIZ CAFE",
+          "address": "445 BEDOK NORTH STREET 1 #01-04 DJITSUN MALL BEDOK 469661",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26120000029",
+          "scheme": "Eating Establishment",
+          "id": "e7489d75-193a-4e1d-9e0d-203054d4e3b8",
+          "postal": "469661"
+        },
+        {
+          "name": "Desserts Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000034",
+          "scheme": "Eating Establishment",
+          "id": "3897afc4-72bb-49bb-85ba-2c85690262bc",
+          "postal": "169075"
+        },
+        {
+          "name": "DOMINO'S PIZZA SINGAPORE PTE. LTD.",
+          "address": "501 WEST COAST DRIVE #01-250 120501",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26120000026",
+          "scheme": "Eating Establishment",
+          "id": "ab0aa252-0db8-47bc-aaf9-8af49544ceec",
+          "postal": "120501"
+        },
+        {
+          "name": "Cold Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000035",
+          "scheme": "Eating Establishment",
+          "id": "819b77c0-951c-47a1-bc22-81101c86d516",
+          "postal": "169075"
+        },
+        {
+          "name": "Wholesome @ HPB",
+          "address": "3 SECOND HOSPITAL AVENUE #01-04 HEALTH PROMOTION BOARD 168937",
+          "type": "Restaurant",
+          "number": "EERT20230000993",
+          "scheme": "Eating Establishment",
+          "id": "3425a5a6-1c57-4f29-8450-f87d65a46491",
+          "postal": "168937"
+        },
+        {
+          "name": "AJ Delights",
+          "address": "85 REDHILL LANE STALL 16 #01-16 REDHILL FOOD CENTRE 150085",
+          "type": "Hawker",
+          "number": "EEHK26120000017",
+          "scheme": "Eating Establishment",
+          "id": "9ae7b2a6-3fb8-4445-9223-f220866c9f77",
+          "postal": "150085"
+        },
+        {
+          "name": "Snacks Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000039",
+          "scheme": "Eating Establishment",
+          "id": "f7e073ac-166b-4616-b025-358759377ea2",
+          "postal": "169075"
+        },
+        {
+          "name": "Soups and Congee Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000037",
+          "scheme": "Eating Establishment",
+          "id": "846747a5-a5e2-4fbb-82e7-e734a8ed86d1",
+          "postal": "169075"
+        },
+        {
+          "name": "Atrium's Hainanese Chicken Rice @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000031",
+          "scheme": "Eating Establishment",
+          "id": "3af86a23-5204-4f23-99ad-7005ff719b9a",
+          "postal": "169075"
+        },
+        {
+          "name": "Bored Tacos",
+          "address": "301 UPPER THOMSON ROAD #01-38, #01-39 THOMSON PLAZA 574408",
+          "type": "Restaurant",
+          "number": "EERT26120000021",
+          "scheme": "Eating Establishment",
+          "id": "e3378363-ed42-4f74-8037-1a218258551e",
+          "postal": "574408"
+        },
+        {
+          "name": "DIY and Carving Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000038",
+          "scheme": "Eating Establishment",
+          "id": "d4eeec90-026c-4b55-83f7-13bac505b261",
+          "postal": "169075"
+        },
+        {
+          "name": "BREADWERKS",
+          "address": "94A DAWSON ROAD #01-02 SKYPARC @ DAWSON 142094",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB25100000069",
+          "scheme": "Eating Establishment",
+          "id": "0bf9bde9-74a8-49a6-9456-7034bb5ade1d",
+          "postal": "142094"
+        },
+        {
+          "name": "Drinks",
+          "address": "11 YISHUN INDUSTRIAL STREET 1 #01-120 NORTH SPRING BIZHUB, 89.7 Supper Club Yishun (Stall 1) 768089",
+          "type": "Hawker",
+          "number": "EEHK26120000022",
+          "scheme": "Eating Establishment",
+          "id": "15e84b1d-976a-497b-83ec-4347e2e3cacd",
+          "postal": "768089"
+        },
+        {
+          "name": "Coffee & Tea Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000033",
+          "scheme": "Eating Establishment",
+          "id": "760b6e0d-8f82-4f6a-a28a-69a9c168ddb7",
+          "postal": "169075"
+        },
+        {
+          "name": "Chef’s Live Station @ Atrium Restaurant",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Food Station",
+          "number": "EEFS26120000030",
+          "scheme": "Eating Establishment",
+          "id": "c0f3d18f-46a0-4f30-9847-cfe7fa6f1692",
+          "postal": "169075"
+        },
+        {
+          "name": "Heavenly Wang",
+          "address": "1 JOO KOON CIRCLE #01-44/46 FAIRPRICE HUB 629117",
+          "type": "Restaurant",
+          "number": "EERT26110000113",
+          "scheme": "Eating Establishment",
+          "id": "cd36d89f-b7ee-484b-8ced-cbcecd381471",
+          "postal": "629117"
+        },
+        {
+          "name": "WINGSTOP",
+          "address": "11 RIVERVALE CRESCENT #01-17/18 RIVERVALE MALL 545082",
+          "type": "Restaurant",
+          "number": "EERT26120000024",
+          "scheme": "Eating Establishment",
+          "id": "5078bd18-9cd6-436e-8ff3-0f2e55f795dc",
+          "postal": "545082"
+        },
+        {
+          "name": "Mei Mei Carrot Cake - Japanese",
+          "address": "547 SEGAR ROAD #01-01 Foodhub, Stall 2 670547",
+          "type": "Hawker",
+          "number": "EEHK26120000012",
+          "scheme": "Eating Establishment",
+          "id": "228431b8-78fd-4714-94d1-ca95b06dd0c8",
+          "postal": "670547"
+        }
+      ],
+      "removed": [
+        {
+          "name": "BAYFRONT CATERING SERVICES",
+          "address": "8A ADMIRALTY STREET #06-24 FOOD XCHANGE @ ADMIRALTY 757437",
+          "type": "Catering Company",
+          "number": "FPCA20240000028",
+          "scheme": "Food Preparation Area",
+          "id": "e3b75e42-a0f6-4b5a-b5ba-527dfe23573a",
+          "postal": "757437"
+        },
+        {
+          "name": "NENE CHICKEN",
+          "address": "628 SENJA ROAD STALL 8, KOPITIAM CORNER #01-07 SENJA CENTRE 670628",
+          "type": "Hawker",
+          "number": "EEHK26030000072",
+          "scheme": "Eating Establishment",
+          "id": "c2a3daa9-ec19-4a9f-8474-752b3cbfb1ff",
+          "postal": "670628"
+        },
+        {
+          "name": "Mee Bagus",
+          "address": "925 YISHUN CENTRAL 1 Stall 5 #01-211 Kedai Kopi 760925",
+          "type": "Hawker",
+          "number": "EEHK20250000465",
+          "scheme": "Eating Establishment",
+          "id": "cd2b1a60-2b11-4a39-95b0-a904e73d1612",
+          "postal": "760925"
+        },
+        {
+          "name": "Fusion Western Cuisine (S5) @ST 82 Coffee House",
+          "address": "844 TAMPINES STREET 82 #01-131 TAMPINES VILLE 520844",
+          "type": "Hawker",
+          "number": "EEHN21040012238",
+          "scheme": "Eating Establishment",
+          "id": "f8291a25-5e06-4126-b422-cfe3a54cf01b",
+          "postal": "520844"
+        },
+        {
+          "name": "PIZZA HUT SINGAPORE PTE LTD",
+          "address": "83 PUNGGOL CENTRAL #B1-11 WATERWAY POINT (WEST WING) 828761",
+          "type": "Restaurant",
+          "number": "EERN21080012771",
+          "scheme": "Eating Establishment",
+          "id": "e622d67a-d3f9-4600-89e9-00c069b21b87",
+          "postal": "828761"
+        },
+        {
+          "name": "4FINGERS CRISPY CHICKEN",
+          "address": "2 MAJU AVENUE MR2 SERANGOON GARDEN ESTATE 556680",
+          "type": "Hawker",
+          "number": "EEHK26010000034",
+          "scheme": "Eating Establishment",
+          "id": "90b83324-363a-4406-9afa-08b19b67522d",
+          "postal": "556680"
+        },
+        {
+          "name": "CINNABON",
+          "address": "2 ORCHARD TURN #B4-61 ION ORCHARD 238801",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240000429",
+          "scheme": "Eating Establishment",
+          "id": "41a48d25-48b0-4e13-aa53-38806f2ecdbf",
+          "postal": "238801"
+        },
+        {
+          "name": "Chic-A-Boo Chicken Specialty",
+          "address": "6 WOODLANDS SQUARE #01-12 WOODS SQUARE 737737",
+          "type": "Restaurant",
+          "number": "EERN21070012620",
+          "scheme": "Eating Establishment",
+          "id": "29af124d-1e9e-42aa-bc6f-2aafa75bfe35",
+          "postal": "737737"
+        }
+      ],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-03T21:34:16.853465",
     "date": "2026-12-03",
     "summary": {
@@ -13471,57 +13820,6 @@
           "postal": "519612"
         }
       ],
-      "updated": []
-    }
-  },
-  {
-    "timestamp": "2026-10-04T00:35:22.211963",
-    "date": "2026-10-04",
-    "summary": {
-      "new": 4,
-      "removed": 0,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "Ananas Cafe (S1) Padang House",
-          "address": "301 YISHUN AVENUE 2 #01-01 YISHUN MRT STATION Part A, (Stall 1) 769093",
-          "type": "Hawker",
-          "number": "EEHK20240000520",
-          "scheme": "Eating Establishment",
-          "id": "36c8b878-4ee5-4c8b-9826-e9ba283daf54",
-          "postal": "769093"
-        },
-        {
-          "name": "Stamfles International Pte Ltd",
-          "address": "2 Senoko South Road #05-02 758096",
-          "type": "Central Kitchen",
-          "number": "FPCK20250000821",
-          "scheme": "Food Preparation Area",
-          "id": "0d74158d-c5f6-4ebf-9565-da5c3aa10ccd",
-          "postal": "758096"
-        },
-        {
-          "name": "Roost",
-          "address": "65 AIRPORT BOULEVARD #B2-34 CHANGI AIRPORT TERMINAL 3 BUILDING 819663",
-          "type": "Restaurant",
-          "number": "EERT20250000824",
-          "scheme": "Eating Establishment",
-          "id": "5965b877-26d4-4e8e-9076-d0dbf88530c4",
-          "postal": "819663"
-        },
-        {
-          "name": "Roost",
-          "address": "10 AIRPORT BOULEVARD #01-10 CHANGI AIRPORT TERMINAL 4 819665",
-          "type": "Restaurant",
-          "number": "EERT20250000822",
-          "scheme": "Eating Establishment",
-          "id": "5965b877-26d4-4e8e-9076-d0dbf88530c4",
-          "postal": "819665"
-        }
-      ],
-      "removed": [],
       "updated": []
     }
   }
