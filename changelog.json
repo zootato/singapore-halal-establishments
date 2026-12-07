@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-07T03:22:08.996341",
+    "date": "2026-12-07",
+    "summary": {
+      "new": 1,
+      "removed": 0,
+      "updated": 0
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "Sanook Kitchen",
+          "address": "460 ALEXANDRA ROAD #02-12/12A/K1 MTOWER 119963",
+          "type": "Restaurant",
+          "number": "EERT26120000023",
+          "scheme": "Eating Establishment",
+          "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
+          "postal": "119963"
+        }
+      ],
+      "removed": [],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-05T03:39:00.702535",
     "date": "2026-12-05",
     "summary": {
@@ -13486,39 +13510,6 @@
           "scheme": "Eating Establishment",
           "id": "c9107003-0a58-4e72-b6a1-a1530b67eccd",
           "postal": "409057"
-        }
-      ],
-      "removed": [],
-      "updated": []
-    }
-  },
-  {
-    "timestamp": "2026-10-07T01:29:13.049496",
-    "date": "2026-10-07",
-    "summary": {
-      "new": 2,
-      "removed": 0,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "The Soup Spoon Union",
-          "address": "180 KITCHENER ROAD #B1-K10/K11/K13 CITY SQUARE MALL 208539",
-          "type": "Restaurant",
-          "number": "EERT26100000003",
-          "scheme": "Eating Establishment",
-          "id": "32ac13e9-4d85-432e-b2f1-694f9d2a2c93",
-          "postal": "208539"
-        },
-        {
-          "name": "JEEWA LTD",
-          "address": "2A MANDAI ESTATE #02-02 CT FOODNEX 729928",
-          "type": "Catering Company",
-          "number": "FPCA26100000010",
-          "scheme": "Food Preparation Area",
-          "id": "385921b4-c7e2-4ba6-b2a0-be0b5f3df771",
-          "postal": "729928"
         }
       ],
       "removed": [],
