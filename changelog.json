@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-08T07:38:51.718183",
+    "date": "2026-12-08",
+    "summary": {
+      "new": 0,
+      "removed": 1,
+      "updated": 0
+    },
+    "changes": {
+      "new": [],
+      "removed": [
+        {
+          "name": "THE COFFEE BEAN & TEA LEAF",
+          "address": "1 Stadium Place #01-44/45 Kallang Wave Mall 397628",
+          "type": "Restaurant",
+          "number": "EERN21120013299",
+          "scheme": "Eating Establishment",
+          "id": "4d57bbd4-9bf2-4ab8-9791-05213305f92b",
+          "postal": "397628"
+        }
+      ],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-07T03:22:08.996341",
     "date": "2026-12-07",
     "summary": {
@@ -13481,39 +13505,6 @@
           }
         }
       ]
-    }
-  },
-  {
-    "timestamp": "2026-10-08T01:50:17.368446",
-    "date": "2026-10-08",
-    "summary": {
-      "new": 2,
-      "removed": 0,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "HA-JUN KOREAN",
-          "address": "1 NORTH BUONA VISTA LINK #01-02 139691",
-          "type": "Restaurant",
-          "number": "EERT20250000298",
-          "scheme": "Eating Establishment",
-          "id": "58f3214a-f3a1-4632-bef7-22dda2c530a2",
-          "postal": "139691"
-        },
-        {
-          "name": "Papa Ayam",
-          "address": "10 PAYA LEBAR ROAD #B2-K3 PLQ MALL 409057",
-          "type": "Restaurant",
-          "number": "EERT26090000004",
-          "scheme": "Eating Establishment",
-          "id": "c9107003-0a58-4e72-b6a1-a1530b67eccd",
-          "postal": "409057"
-        }
-      ],
-      "removed": [],
-      "updated": []
     }
   }
 ]
