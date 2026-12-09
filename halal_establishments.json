@@ -1746,6 +1746,15 @@
     "postal": "769093"
   },
   {
+    "name": "Anbu & Spice",
+    "address": "55 LENGKOK BAHRU #01-387 777 Coffeshop, MR1 151055",
+    "type": "Hawker",
+    "number": "EEHK26120000016",
+    "scheme": "Eating Establishment",
+    "id": "902ad09a-973a-402a-b2ef-094cec83007d",
+    "postal": "151055"
+  },
+  {
     "name": "Anderson Cafeteria@Tuas Checkpoint (Mngd by Foodgle Hub P/L)",
     "address": "501 JALAN AHMAD IBRAHIM TUAS CHECK POINT 639937",
     "type": "Staff Canteen",
@@ -4284,6 +4293,15 @@
     "postal": "690127"
   },
   {
+    "name": "Buhari Cafe & Restaurant Indian Muslim Food",
+    "address": "80 AIRPORT BOULEVARD Upper Basement Canteen S1 THE ORCHIS FOOD COURT@CHANGI AIRPORT TERMINAL 1 819642",
+    "type": "Hawker",
+    "number": "EEHK25110000009",
+    "scheme": "Eating Establishment",
+    "id": "2c63e59a-0254-4edb-8ccb-22ce5afd963a",
+    "postal": "819642"
+  },
+  {
     "name": "BUMBU MAS KITCHEN",
     "address": "1007 ALJUNIED AVENUE 4 #01-01 389908",
     "type": "Central Kitchen",
@@ -5311,15 +5329,6 @@
   },
   {
     "name": "CANADIAN 2 FOR 1 PIZZA",
-    "address": "67 BRIGHTON CRESCENT 559212",
-    "type": "Snack Bar / Bakery",
-    "number": "EESB26060000032",
-    "scheme": "Eating Establishment",
-    "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
-    "postal": "559212"
-  },
-  {
-    "name": "CANADIAN 2 FOR 1 PIZZA",
     "address": "806 WOODLANDS STREET 81 #01-03 730806",
     "type": "Snack Bar / Bakery",
     "number": "EEBN21050012269",
@@ -5428,15 +5437,6 @@
   },
   {
     "name": "Captain Kim Korean BBQ & Hotpot",
-    "address": "3151 COMMONWEALTH AVENUE WEST #02-05/06/07 GRANTRAL MALL @ CLEMENTI 129581",
-    "type": "Restaurant",
-    "number": "EERT20230000092",
-    "scheme": "Eating Establishment",
-    "id": "17afee8c-89a8-4752-b834-092827f2b4ae",
-    "postal": "129581"
-  },
-  {
-    "name": "Captain Kim Korean BBQ & Hotpot",
     "address": "1 WOODLANDS ROAD #01-24 JUNCTION 10 677899",
     "type": "Restaurant",
     "number": "EERX21110013080",
@@ -5452,6 +5452,15 @@
     "scheme": "Eating Establishment",
     "id": "9d4cb9e6-2004-49c6-9aed-a8cf5e013a32",
     "postal": "529653"
+  },
+  {
+    "name": "Captain Kim Korean BBQ & Hotpot",
+    "address": "3151 COMMONWEALTH AVENUE WEST #02-05/06/07 GRANTRAL MALL @ CLEMENTI 129581",
+    "type": "Restaurant",
+    "number": "EERT20230000092",
+    "scheme": "Eating Establishment",
+    "id": "17afee8c-89a8-4752-b834-092827f2b4ae",
+    "postal": "129581"
   },
   {
     "name": "Carnival Bakery",
@@ -6505,6 +6514,15 @@
     "scheme": "Eating Establishment",
     "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
     "postal": "310206"
+  },
+  {
+    "name": "Churros Factory",
+    "address": "67 BRIGHTON CRESCENT 559212",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB26060000032",
+    "scheme": "Eating Establishment",
+    "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
+    "postal": "559212"
   },
   {
     "name": "Churros Factory",
@@ -9262,15 +9280,6 @@
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
-    "address": "4 TAMPINES CENTRAL 5 #B1-K16 TAMPINES MALL 529510",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN19120010564",
-    "scheme": "Eating Establishment",
-    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
-    "postal": "529510"
-  },
-  {
-    "name": "DOUGH CULTURE PTE. LTD.",
     "address": "83 PUNGGOL CENTRAL #01-K5 WATERWAY POINT (EAST WING) 828761",
     "type": "Snack Bar / Bakery",
     "number": "EEBN19120010570",
@@ -9286,6 +9295,15 @@
     "scheme": "Eating Establishment",
     "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
     "postal": "678278"
+  },
+  {
+    "name": "DOUGH CULTURE PTE. LTD.",
+    "address": "4 TAMPINES CENTRAL 5 #B1-K16 TAMPINES MALL 529510",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBN19120010564",
+    "scheme": "Eating Establishment",
+    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
+    "postal": "529510"
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
@@ -12213,15 +12231,6 @@
     "postal": "129588"
   },
   {
-    "name": "HA-JUN KOREAN",
-    "address": "1 NORTH BUONA VISTA LINK #01-02 139691",
-    "type": "Restaurant",
-    "number": "EERT20250000298",
-    "scheme": "Eating Establishment",
-    "id": "58f3214a-f3a1-4632-bef7-22dda2c530a2",
-    "postal": "139691"
-  },
-  {
     "name": "Ha-Jun Korean",
     "address": "88 PUNGGOL WAY TOWER 7 #02-131 PUNGGOL COAST MALL 829913",
     "type": "Restaurant",
@@ -12265,6 +12274,15 @@
     "scheme": "Eating Establishment",
     "id": "dabbc0a8-0df4-448e-9faa-f69f855d7b55",
     "postal": "119315"
+  },
+  {
+    "name": "HA-JUN KOREAN",
+    "address": "1 NORTH BUONA VISTA LINK #01-02 139691",
+    "type": "Restaurant",
+    "number": "EERT20250000298",
+    "scheme": "Eating Establishment",
+    "id": "58f3214a-f3a1-4632-bef7-22dda2c530a2",
+    "postal": "139691"
   },
   {
     "name": "HA... JUN",
@@ -22141,6 +22159,15 @@
   },
   {
     "name": "Namtown",
+    "address": "678A WOODLANDS AVENUE 6 #01-03 ADMIRALTY WET MARKET & FOOD CENTRE 731678",
+    "type": "Restaurant",
+    "number": "EERT26060000017",
+    "scheme": "Eating Establishment",
+    "id": "bbbdedc5-bef4-4f58-968c-286a553ce4ba",
+    "postal": "731678"
+  },
+  {
+    "name": "Namtown",
     "address": "925 Yishun Central 1, (MR1) #01-211 Kedai Kopi Coffeeshop 760925",
     "type": "Hawker",
     "number": "EEHK25110000056",
@@ -26335,15 +26362,6 @@
   },
   {
     "name": "Poulet",
-    "address": "1 WOODLANDS SQUARE #B1-25 CAUSEWAY POINT 738099",
-    "type": "Restaurant",
-    "number": "EERT20220000865",
-    "scheme": "Eating Establishment",
-    "id": "7ff20024-e719-4938-b00e-547276bea89c",
-    "postal": "738099"
-  },
-  {
-    "name": "Poulet",
     "address": "252 NORTH BRIDGE ROAD #B1-65/66 RAFFLES CITY SHOPPING CENTRE, #B1-65/66 179103",
     "type": "Restaurant",
     "number": "EERN21110013061",
@@ -26359,6 +26377,15 @@
     "scheme": "Eating Establishment",
     "id": "7ff20024-e719-4938-b00e-547276bea89c",
     "postal": "188067"
+  },
+  {
+    "name": "Poulet",
+    "address": "1 WOODLANDS SQUARE #B1-25 CAUSEWAY POINT 738099",
+    "type": "Restaurant",
+    "number": "EERT20220000865",
+    "scheme": "Eating Establishment",
+    "id": "7ff20024-e719-4938-b00e-547276bea89c",
+    "postal": "738099"
   },
   {
     "name": "Poulet + Brasserie",

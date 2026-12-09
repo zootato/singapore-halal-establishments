@@ -1,5 +1,68 @@
 [
   {
+    "timestamp": "2026-12-09T06:42:35.316739",
+    "date": "2026-12-09",
+    "summary": {
+      "new": 3,
+      "removed": 0,
+      "updated": 1
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "Anbu & Spice",
+          "address": "55 LENGKOK BAHRU #01-387 777 Coffeshop, MR1 151055",
+          "type": "Hawker",
+          "number": "EEHK26120000016",
+          "scheme": "Eating Establishment",
+          "id": "902ad09a-973a-402a-b2ef-094cec83007d",
+          "postal": "151055"
+        },
+        {
+          "name": "Namtown",
+          "address": "678A WOODLANDS AVENUE 6 #01-03 ADMIRALTY WET MARKET & FOOD CENTRE 731678",
+          "type": "Restaurant",
+          "number": "EERT26060000017",
+          "scheme": "Eating Establishment",
+          "id": "bbbdedc5-bef4-4f58-968c-286a553ce4ba",
+          "postal": "731678"
+        },
+        {
+          "name": "Buhari Cafe & Restaurant Indian Muslim Food",
+          "address": "80 AIRPORT BOULEVARD Upper Basement Canteen S1 THE ORCHIS FOOD COURT@CHANGI AIRPORT TERMINAL 1 819642",
+          "type": "Hawker",
+          "number": "EEHK25110000009",
+          "scheme": "Eating Establishment",
+          "id": "2c63e59a-0254-4edb-8ccb-22ce5afd963a",
+          "postal": "819642"
+        }
+      ],
+      "removed": [],
+      "updated": [
+        {
+          "previous": {
+            "name": "CANADIAN 2 FOR 1 PIZZA",
+            "address": "67 BRIGHTON CRESCENT 559212",
+            "type": "Snack Bar / Bakery",
+            "number": "EESB26060000032",
+            "scheme": "Eating Establishment",
+            "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
+            "postal": "559212"
+          },
+          "current": {
+            "name": "Churros Factory",
+            "address": "67 BRIGHTON CRESCENT 559212",
+            "type": "Snack Bar / Bakery",
+            "number": "EESB26060000032",
+            "scheme": "Eating Establishment",
+            "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
+            "postal": "559212"
+          }
+        }
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-08T07:38:51.718183",
     "date": "2026-12-08",
     "summary": {
@@ -13433,78 +13496,6 @@
         }
       ],
       "updated": []
-    }
-  },
-  {
-    "timestamp": "2026-10-09T02:02:16.518529",
-    "date": "2026-10-09",
-    "summary": {
-      "new": 4,
-      "removed": 0,
-      "updated": 1
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "HUGABO",
-          "address": "1 JURONG EAST STREET 21 (PART OF) #02-08 NG TENG FONG GENERAL HOSPITAL (TOWER A) 609606",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26100000016",
-          "scheme": "Eating Establishment",
-          "id": "2e6b1f33-8843-4d1c-a0f4-c6e566b81a7d",
-          "postal": "609606"
-        },
-        {
-          "name": "Sarpino's",
-          "address": "314 DUNEARN ROAD SHELL SERVICE STATION 299551",
-          "type": "Food Kiosk",
-          "number": "EEFK20250000528",
-          "scheme": "Eating Establishment",
-          "id": "7b5b4a83-60c2-4579-8f5c-de4d5ddfe46d",
-          "postal": "299551"
-        },
-        {
-          "name": "Sarpino's",
-          "address": "1 TAMPINES STREET 92 #01-00B SAFRA CLUBHOUSE (TAMPINES) 528882",
-          "type": "Restaurant",
-          "number": "EERT26090000062",
-          "scheme": "Eating Establishment",
-          "id": "7b5b4a83-60c2-4579-8f5c-de4d5ddfe46d",
-          "postal": "528882"
-        },
-        {
-          "name": "Anas Bakery (S2) @ Padang House Yishun Mrt",
-          "address": "301 YISHUN AVENUE 2 #01-02/S2 YISHUN MRT STATION 769093",
-          "type": "Hawker",
-          "number": "EEHK20240000568",
-          "scheme": "Eating Establishment",
-          "id": "552f846e-924a-460d-94d8-ecbf0450347a",
-          "postal": "769093"
-        }
-      ],
-      "removed": [],
-      "updated": [
-        {
-          "previous": {
-            "name": "Full Bowl",
-            "address": "930 YISHUN AVENUE 2 #B1-112 769098",
-            "type": "Restaurant",
-            "number": "EERT20230001259",
-            "scheme": "Eating Establishment",
-            "id": "2dce1ae1-5e33-4749-952e-c14abd6ebf2b",
-            "postal": "769098"
-          },
-          "current": {
-            "name": "Tongue Tip Lanzhou Beef Noodles",
-            "address": "930 YISHUN AVENUE 2 #B1-112 769098",
-            "type": "Restaurant",
-            "number": "EERT20230001259",
-            "scheme": "Eating Establishment",
-            "id": "2dce1ae1-5e33-4749-952e-c14abd6ebf2b",
-            "postal": "769098"
-          }
-        }
-      ]
     }
   }
 ]
