@@ -189,6 +189,15 @@
     "postal": "228211"
   },
   {
+    "name": "2 Bro Nanyang Cafe",
+    "address": "42-3 PULAU UBIN 508293",
+    "type": "Restaurant",
+    "number": "EERT26120000010",
+    "scheme": "Eating Establishment",
+    "id": "939d249d-ae61-40f2-828b-242d1e9725fe",
+    "postal": "508293"
+  },
+  {
     "name": "2 IC CATERING PRIVATE LIMITED",
     "address": "15 JALAN TEPONG #06-10 JURONG FOOD HUB 619336",
     "type": "Catering Company",
@@ -421,15 +430,6 @@
     "scheme": "Eating Establishment",
     "id": "90b83324-363a-4406-9afa-08b19b67522d",
     "postal": "768893"
-  },
-  {
-    "name": "4FINGERS CRISPY CHICKEN",
-    "address": "225 JALAN KAYU 799449",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN21070012391",
-    "scheme": "Eating Establishment",
-    "id": "90b83324-363a-4406-9afa-08b19b67522d",
-    "postal": "799449"
   },
   {
     "name": "4FINGERS CRISPY CHICKEN",
@@ -5976,6 +5976,15 @@
     "postal": "759775"
   },
   {
+    "name": "Chicken Rice (MR2) @ Koufu Sun Plaza",
+    "address": "30 SEMBAWANG DRIVE #03-01B SUN PLAZA, (MR2) 757713",
+    "type": "Hawker",
+    "number": "EEHN22010013069",
+    "scheme": "Eating Establishment",
+    "id": "842447da-e887-44ac-923c-f5bfc749ad44",
+    "postal": "757713"
+  },
+  {
     "name": "Chicken Rice (S14) @ Kopitiam Changi General Hospital",
     "address": "2 SIMEI STREET 3 #01-20 CHANGI GENERAL HOSPITAL, Stall 14 529889",
     "type": "Hawker",
@@ -7912,15 +7921,6 @@
   },
   {
     "name": "DAPUR PENYET",
-    "address": "SINGAPORE COMIC CON, 10 BAYFRONT AVENUE SANDS EXPO AND CONVENTION CENTRE, 013 018956",
-    "type": "Short Term Stall(Bazaar/Road Shows)",
-    "number": "EEST26120000043",
-    "scheme": "Eating Establishment",
-    "id": "4bd8f8c1-67ec-4477-b6c1-389fa3d7526c",
-    "postal": "018956"
-  },
-  {
-    "name": "DAPUR PENYET",
     "address": "810 GEYLANG ROAD #01-43/44/60/61 CITY PLAZA 409286",
     "type": "Restaurant",
     "number": "EERN21030012205",
@@ -9271,21 +9271,21 @@
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
-    "address": "53 ANG MO KIO AVENUE 3 #B2-24 AMK HUB 569933",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN19110010549",
-    "scheme": "Eating Establishment",
-    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
-    "postal": "569933"
-  },
-  {
-    "name": "DOUGH CULTURE PTE. LTD.",
     "address": "83 PUNGGOL CENTRAL #01-K5 WATERWAY POINT (EAST WING) 828761",
     "type": "Snack Bar / Bakery",
     "number": "EEBN19120010570",
     "scheme": "Eating Establishment",
     "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
     "postal": "828761"
+  },
+  {
+    "name": "DOUGH CULTURE PTE. LTD.",
+    "address": "53 ANG MO KIO AVENUE 3 #B2-24 AMK HUB 569933",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBN19110010549",
+    "scheme": "Eating Establishment",
+    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
+    "postal": "569933"
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
@@ -12823,6 +12823,33 @@
     "scheme": "Food Preparation Area",
     "id": "0f08d6fd-64d9-46a7-ac98-375653ee153b",
     "postal": "758297"
+  },
+  {
+    "name": "Happiness Sunbo Chicken Rice",
+    "address": "53 ANG MO KIO AVENUE 3 #03-12 AMK HUB, STALL 5, KOPITIAM 569933",
+    "type": "Hawker",
+    "number": "EEHK26120000058",
+    "scheme": "Eating Establishment",
+    "id": "73e2c76b-d36e-4ad8-9418-40cd9baee473",
+    "postal": "569933"
+  },
+  {
+    "name": "Happiness Sunbo Chicken Rice",
+    "address": "51 YISHUN AVENUE 11 Stall 7 at Food Canopy #01-01-07 YISHUN PARK HAWKER CENTRE 768867",
+    "type": "Hawker",
+    "number": "EEHK26120000059",
+    "scheme": "Eating Establishment",
+    "id": "73e2c76b-d36e-4ad8-9418-40cd9baee473",
+    "postal": "768867"
+  },
+  {
+    "name": "Happiness Sunbo Chicken Rice (S7)@Kopitiam KTPH",
+    "address": "90 YISHUN CENTRAL #01-12 KHOO TECK PUAT HOSPITAL 768828",
+    "type": "Hawker",
+    "number": "EEHK20240001086",
+    "scheme": "Eating Establishment",
+    "id": "c4ec2f2b-9310-4761-a60a-958b86c40920",
+    "postal": "768828"
   },
   {
     "name": "HAPPY BITES",
@@ -24688,6 +24715,15 @@
   },
   {
     "name": "Pepper Lunch",
+    "address": "23 SERANGOON CENTRAL #B1-45 NEX 556083",
+    "type": "Restaurant",
+    "number": "EERT20240001173",
+    "scheme": "Eating Establishment",
+    "id": "213fca37-45af-445e-b285-ee6f9b583390",
+    "postal": "556083"
+  },
+  {
+    "name": "Pepper Lunch",
     "address": "63 JURONG WEST CENTRAL 3 #B1-62/63 JURONG POINT 648331",
     "type": "Restaurant",
     "number": "EERN22010013428",
@@ -26362,6 +26398,15 @@
   },
   {
     "name": "Poulet",
+    "address": "1 WOODLANDS SQUARE #B1-25 CAUSEWAY POINT 738099",
+    "type": "Restaurant",
+    "number": "EERT20220000865",
+    "scheme": "Eating Establishment",
+    "id": "7ff20024-e719-4938-b00e-547276bea89c",
+    "postal": "738099"
+  },
+  {
+    "name": "Poulet",
     "address": "252 NORTH BRIDGE ROAD #B1-65/66 RAFFLES CITY SHOPPING CENTRE, #B1-65/66 179103",
     "type": "Restaurant",
     "number": "EERN21110013061",
@@ -26377,15 +26422,6 @@
     "scheme": "Eating Establishment",
     "id": "7ff20024-e719-4938-b00e-547276bea89c",
     "postal": "188067"
-  },
-  {
-    "name": "Poulet",
-    "address": "1 WOODLANDS SQUARE #B1-25 CAUSEWAY POINT 738099",
-    "type": "Restaurant",
-    "number": "EERT20220000865",
-    "scheme": "Eating Establishment",
-    "id": "7ff20024-e719-4938-b00e-547276bea89c",
-    "postal": "738099"
   },
   {
     "name": "Poulet + Brasserie",
@@ -27424,15 +27460,6 @@
   },
   {
     "name": "RITZ APPLE STRUDEL",
-    "address": "150 SENGKANG WEST WAY, within Esso Petrol Station 797622",
-    "type": "Food Kiosk",
-    "number": "EEFK25100000093",
-    "scheme": "Eating Establishment",
-    "id": "dc7265a9-393f-4352-b7fc-643c969a5f01",
-    "postal": "797622"
-  },
-  {
-    "name": "RITZ APPLE STRUDEL",
     "address": "1 JURONG EAST STREET 21 #02-29 609606",
     "type": "Snack Bar / Bakery",
     "number": "EESB20240000535",
@@ -27477,6 +27504,15 @@
     "postal": "569933"
   },
   {
+    "name": "RITZ APPLE STRUDEL",
+    "address": "150 SENGKANG WEST WAY, within Esso Petrol Station 797622",
+    "type": "Food Kiosk",
+    "number": "EEFK25100000093",
+    "scheme": "Eating Establishment",
+    "id": "dc7265a9-393f-4352-b7fc-643c969a5f01",
+    "postal": "797622"
+  },
+  {
     "name": "Ritz's Kitchen (Kitchen 14) @ Supply Chain City",
     "address": "8 BULIM AVENUE #02-04 648166",
     "type": "Hawker",
@@ -27487,21 +27523,21 @@
   },
   {
     "name": "RIVE GAUCHE PATISSERIE",
-    "address": "2 ORCHARD TURN #B4-71 ION ORCHARD 238801",
-    "type": "Snack Bar / Bakery",
-    "number": "EESB25110000015",
-    "scheme": "Eating Establishment",
-    "id": "8bfe6517-83bd-4a52-b3a2-0be050fe21c3",
-    "postal": "238801"
-  },
-  {
-    "name": "RIVE GAUCHE PATISSERIE",
     "address": "1 VISTA EXCHANGE GREEN #B1-37C THE STAR VISTA 138617",
     "type": "Snack Bar / Bakery",
     "number": "EESB25110000020",
     "scheme": "Eating Establishment",
     "id": "8bfe6517-83bd-4a52-b3a2-0be050fe21c3",
     "postal": "138617"
+  },
+  {
+    "name": "RIVE GAUCHE PATISSERIE",
+    "address": "2 ORCHARD TURN #B4-71 ION ORCHARD 238801",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB25110000015",
+    "scheme": "Eating Establishment",
+    "id": "8bfe6517-83bd-4a52-b3a2-0be050fe21c3",
+    "postal": "238801"
   },
   {
     "name": "RIVE GAUCHE PATISSERIE",
@@ -29736,15 +29772,6 @@
     "postal": "169075"
   },
   {
-    "name": "Soyo-Soyo (Japanese Casual Dining)",
-    "address": "2 ANG MO KIO DRIVE CENTRAL DELIGHTS FOODCOURT, STALL 4 #04-11 ITE COLLEGE CENTRAL 567720",
-    "type": "Hawker",
-    "number": "EEHK20250000866",
-    "scheme": "Eating Establishment",
-    "id": "a610d000-8965-4351-8723-e13a36a506c0",
-    "postal": "567720"
-  },
-  {
     "name": "SOYO-SOYO (JAPANESE CASUAL DINING)",
     "address": "21 LOWER KENT RIDGE ROAD NATIONAL UNIVERSITY OF SINGAPORE, STALL 6, FRONTIER CANTEEN 119077",
     "type": "Hawker",
@@ -29752,6 +29779,15 @@
     "scheme": "Eating Establishment",
     "id": "788e57cb-554e-425d-92bd-d04bbe468b27",
     "postal": "119077"
+  },
+  {
+    "name": "Soyo-Soyo (Japanese Casual Dining)",
+    "address": "2 ANG MO KIO DRIVE CENTRAL DELIGHTS FOODCOURT, STALL 4 #04-11 ITE COLLEGE CENTRAL 567720",
+    "type": "Hawker",
+    "number": "EEHK20250000866",
+    "scheme": "Eating Establishment",
+    "id": "a610d000-8965-4351-8723-e13a36a506c0",
+    "postal": "567720"
   },
   {
     "name": "Soyo-Soyo (Japanese Casual Dining)",
@@ -30085,6 +30121,15 @@
     "scheme": "Eating Establishment",
     "id": "11e56b95-3b2d-479c-98ad-d0f5a26a94de",
     "postal": "639461"
+  },
+  {
+    "name": "Staff Canteen @ Collins Aerospace Changi (Mgd by Catering Corner)",
+    "address": "11 CHANGI NORTH RISE 498790",
+    "type": "Staff Canteen",
+    "number": "EESC26120000045",
+    "scheme": "Eating Establishment",
+    "id": "663a58c3-b309-4603-8f67-53d1dcc0d1af",
+    "postal": "498790"
   },
   {
     "name": "Staff Canteen @ DSV Greenwich (Managed by Catering Corner)",
@@ -31842,6 +31887,114 @@
     "postal": "189771"
   },
   {
+    "name": "Sunbo Chicken Rice & Ayam Penyet (S7) @ Koufu Wisteria Mall",
+    "address": "598 YISHUN RING ROAD #B1-01 WISTERIA MALL, stall 7 768698",
+    "type": "Hawker",
+    "number": "EEHK20250000046",
+    "scheme": "Eating Establishment",
+    "id": "d39ecc4a-8871-4d09-a761-294fc806cd31",
+    "postal": "768698"
+  },
+  {
+    "name": "Sunbo Chicken Rice (MR3)@Cookhouse Whitesands",
+    "address": "1 PASIR RIS CENTRAL STREET 3 #03-01/02/03-26 518457",
+    "type": "Hawker",
+    "number": "EEHK20240000245",
+    "scheme": "Eating Establishment",
+    "id": "0ee563ea-5d79-4566-8cd7-c11ff9b43081",
+    "postal": "518457"
+  },
+  {
+    "name": "Sunbo Chicken Rice (S11)@Koufu KKWCH",
+    "address": "100 BUKIT TIMAH ROAD #01-28 KK WOMEN's AND CHILDREN's HOSPITAL, Stall 11 229899",
+    "type": "Hawker",
+    "number": "EEHK20240000978",
+    "scheme": "Eating Establishment",
+    "id": "a456af07-c644-4947-90c0-804e5cae0493",
+    "postal": "229899"
+  },
+  {
+    "name": "Sunbo Chicken Rice (S6)@Koufu Woodlands Health",
+    "address": "17 WOODLANDS DRIVE 17 #B1-03/04, Stall 6 737628",
+    "type": "Hawker",
+    "number": "EEHK20240001043",
+    "scheme": "Eating Establishment",
+    "id": "6aa0197a-5a40-4f4c-81b5-4d05fe5602a9",
+    "postal": "737628"
+  },
+  {
+    "name": "Sunbo Express Chicken Rice",
+    "address": "1 PUNGGOL COAST ROAD MR3, Foodgle Hub #01-10 DIGIPEN INSTITUTE TECHNOLOGY OF SINGAPORE 828608",
+    "type": "Hawker",
+    "number": "EEHK26060000063",
+    "scheme": "Eating Establishment",
+    "id": "888d9fe5-c71c-4e38-9f0f-46e898639143",
+    "postal": "828608"
+  },
+  {
+    "name": "Sunbo Express Chicken Rice",
+    "address": "9 WOODLANDS AVENUE 9 STALL 05, FOODGLE HUB (BLK W4/W6 LAWN FOODCOURT) #03-01 REPUBLIC POLYTECHNIC (RP) 738964",
+    "type": "Hawker",
+    "number": "EEHK26010000103",
+    "scheme": "Eating Establishment",
+    "id": "1b9a634d-ef6b-42f7-9bb5-dd22f0c47f97",
+    "postal": "738964"
+  },
+  {
+    "name": "Sunbo Express Chicken Rice",
+    "address": "27 WOODLANDS AVENUE 9 MR2, North Food Court, Foodgle Hub #01-05 REPUBLIC POLYTECHNIC 737909",
+    "type": "Hawker",
+    "number": "EEHK26120000056",
+    "scheme": "Eating Establishment",
+    "id": "1b9a634d-ef6b-42f7-9bb5-dd22f0c47f97",
+    "postal": "737909"
+  },
+  {
+    "name": "Sunbo Express Chicken Rice & BBQ",
+    "address": "21/26 TAMPINES AVENUE 1 STALL 07 FOODGLE HUB (LEVEL 1 BUSINESS PARK CANTEEN) #01 TEMASEK POLYTECHNIC (TP) 529757",
+    "type": "Hawker",
+    "number": "EEHK26010000105",
+    "scheme": "Eating Establishment",
+    "id": "48d83d89-66bc-4b42-9ac1-c185ef17a1a0",
+    "postal": "529757"
+  },
+  {
+    "name": "Sunbo Express Chicken Rice + BBQ",
+    "address": "180 ANG MO KIO AVENUE 8 Blk E Stall 02 Foodgle Hub North Canteen #02 NANYANG POLYTECHNIC (NYP) 569830",
+    "type": "Hawker",
+    "number": "EEHK26010000065",
+    "scheme": "Eating Establishment",
+    "id": "a4c435f2-b282-4b26-af75-559cc09a6dba",
+    "postal": "569830"
+  },
+  {
+    "name": "Sunbo Express Chicken Rice + BBQ",
+    "address": "30 HOSPITAL BOULEVARD Stall 03 Foodgle Hub National Cancer Centre Singapore #02-06 Foodgle Hub National Cancer Centre Singapore, STALL 3 168583",
+    "type": "Hawker",
+    "number": "EEHK20250000614",
+    "scheme": "Eating Establishment",
+    "id": "34bbed7f-c497-4a75-88ce-e870d1614c51",
+    "postal": "168583"
+  },
+  {
+    "name": "Sunbo Express Chicken Rice + BBQ Chicken Rice & Ayam Penyet",
+    "address": "2 YISHUN CENTRAL 2 STALL 01, KOUFU #02-01 YISHUN COMMUNITY HOSPITAL 768024",
+    "type": "Hawker",
+    "number": "EEHK26040000060",
+    "scheme": "Eating Establishment",
+    "id": "d9e1ad80-750f-444a-8d88-93f798865360",
+    "postal": "768024"
+  },
+  {
+    "name": "Sunbo Express Penyet + BBQ",
+    "address": "70 COMPASSVALE BOW #02-K05 BUANGKOK HAWKER CENTRE 544692",
+    "type": "Hawker",
+    "number": "EEHK25110000036",
+    "scheme": "Eating Establishment",
+    "id": "83a017ba-c8a8-47d1-ad25-cef9b7f89a63",
+    "postal": "544692"
+  },
+  {
     "name": "SUNRISE CAFE",
     "address": "30 KALLANG PUDDING ROAD #06-08 VALIANT INDUSTRIAL BUILDING 349312",
     "type": "Restaurant",
@@ -32770,6 +32923,15 @@
   },
   {
     "name": "Swensen's Restaurant",
+    "address": "3155 COMMONWEALTH AVENUE WEST #05-31 THE CLEMENTI MALL 129588",
+    "type": "Restaurant",
+    "number": "EERN21060012443",
+    "scheme": "Eating Establishment",
+    "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
+    "postal": "129588"
+  },
+  {
+    "name": "Swensen's Restaurant",
     "address": "1 WOODLANDS SQUARE #02-08/09 CAUSEWAY POINT 738099",
     "type": "Restaurant",
     "number": "EERN21060012440",
@@ -32785,15 +32947,6 @@
     "scheme": "Eating Establishment",
     "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
     "postal": "769098"
-  },
-  {
-    "name": "Swensen's Restaurant",
-    "address": "3155 COMMONWEALTH AVENUE WEST #05-31 THE CLEMENTI MALL 129588",
-    "type": "Restaurant",
-    "number": "EERN21060012443",
-    "scheme": "Eating Establishment",
-    "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
-    "postal": "129588"
   },
   {
     "name": "Swensen's Restaurant",
@@ -33145,15 +33298,6 @@
     "scheme": "Eating Establishment",
     "id": "c0371ec6-358d-428b-ad8f-762c01f88af3",
     "postal": "409051"
-  },
-  {
-    "name": "TASTE OF INDONESIA EXPRESS",
-    "address": "1 TAMPINES WALK #B1-K4 OUR TAMPINES HUB 528523",
-    "type": "Restaurant",
-    "number": "EERT26060000025",
-    "scheme": "Eating Establishment",
-    "id": "2e83be17-2d14-440a-9f79-7847e26d9ec1",
-    "postal": "528523"
   },
   {
     "name": "Tasty Indian Cafe",
@@ -34129,7 +34273,7 @@
   },
   {
     "name": "THE COFFEE BEAN & TEA LEAF",
-    "address": "1 HOSPITAL DRIVE SINGAPORE GENERAL HOSPITAL,Block 4 Level 1 169608",
+    "address": "1 HOSPITAL DRIVE SINGAPORE GENERAL HOSPITAL, Block 4 Level 1 169608",
     "type": "Restaurant",
     "number": "EERN21120013272",
     "scheme": "Eating Establishment",
@@ -34291,7 +34435,7 @@
   },
   {
     "name": "THE COFFEE BEAN & TEA LEAF",
-    "address": "11 RESEARCH LINK #01-02,National University Singapore (NUS) COM 3 119391",
+    "address": "11 RESEARCH LINK #01-02, National University Singapore (NUS) COM 3 119391",
     "type": "Restaurant",
     "number": "EERT20220001074",
     "scheme": "Eating Establishment",
@@ -34435,7 +34579,7 @@
   },
   {
     "name": "THE COFFEE BEAN & TEA LEAF",
-    "address": "2 SIMEI STREET 3 #01 CHANGI GENERAL HOSPITAL,Main Atrium 529889",
+    "address": "2 SIMEI STREET 3 #01 CHANGI GENERAL HOSPITAL, Main Atrium 529889",
     "type": "Restaurant",
     "number": "EERT20240001272",
     "scheme": "Eating Establishment",
@@ -34504,6 +34648,15 @@
     "scheme": "Eating Establishment",
     "id": "fcb0eb8d-219a-407f-92d0-7da967795139",
     "postal": "328025"
+  },
+  {
+    "name": "THE DAILY FIESTA",
+    "address": "204 BEDOK NORTH STREET 1 chang sheng eating place #01-435 BEDOK TOWN CENTRE, Stall 8 460204",
+    "type": "Hawker",
+    "number": "EEHK26120000057",
+    "scheme": "Eating Establishment",
+    "id": "fcb0eb8d-219a-407f-92d0-7da967795139",
+    "postal": "460204"
   },
   {
     "name": "The Dajie Kitchen",
@@ -37054,15 +37207,6 @@
   },
   {
     "name": "WOK HEY",
-    "address": "80 MARINE PARADE ROAD (PART OF) #01-K39 PARKWAY PARADE 449269",
-    "type": "Snack Bar / Bakery",
-    "number": "EESB26070000090",
-    "scheme": "Eating Establishment",
-    "id": "6c547d55-e1e0-4721-af0a-143d95972a68",
-    "postal": "449269"
-  },
-  {
-    "name": "WOK HEY",
     "address": "30 SIMEI STREET 3 #01-03 SIMEI MRT STATION 529888",
     "type": "Snack Bar / Bakery",
     "number": "EESB20220000549",
@@ -37360,21 +37504,21 @@
   },
   {
     "name": "Yakiniku Shokudo",
-    "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #B1-32/33 CHANGI CITY POINT 486038",
-    "type": "Restaurant",
-    "number": "EERT20230000005",
-    "scheme": "Eating Establishment",
-    "id": "7febb99e-79f2-45a1-9f1b-a2fe974e405a",
-    "postal": "486038"
-  },
-  {
-    "name": "Yakiniku Shokudo",
     "address": "2 JURONG EAST STREET 21 #02-53 IMM BUILDING 609601",
     "type": "Restaurant",
     "number": "EERT20220000119",
     "scheme": "Eating Establishment",
     "id": "7febb99e-79f2-45a1-9f1b-a2fe974e405a",
     "postal": "609601"
+  },
+  {
+    "name": "Yakiniku Shokudo",
+    "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #B1-32/33 CHANGI CITY POINT 486038",
+    "type": "Restaurant",
+    "number": "EERT20230000005",
+    "scheme": "Eating Establishment",
+    "id": "7febb99e-79f2-45a1-9f1b-a2fe974e405a",
+    "postal": "486038"
   },
   {
     "name": "Yang Sayang Chicken Rice",
