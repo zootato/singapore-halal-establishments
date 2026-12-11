@@ -16470,6 +16470,15 @@
     "postal": "188067"
   },
   {
+    "name": "KINGS@THE ISTANA",
+    "address": "11 TANJONG KATONG ROAD THE ISTANA #03-38/39 KINEX 437157",
+    "type": "Restaurant",
+    "number": "EERT26010000147",
+    "scheme": "Eating Establishment",
+    "id": "3223fa72-1766-40a9-a55b-511a6c4cebd5",
+    "postal": "437157"
+  },
+  {
     "name": "Kitchen 1@Lentor Health NH WC(Mngd by the Lentor Residence PL)",
     "address": "151 WEST COAST CRESCENT, Level 10 Kitchen 1 129650",
     "type": "Central Kitchen",
@@ -22374,6 +22383,15 @@
     "postal": "169609"
   },
   {
+    "name": "NASI CAMPUR",
+    "address": "18 RAFFLES QUAY FORMER TELOK AYER MARKET (LAU PA SAT), 37 048582",
+    "type": "Hawker",
+    "number": "EEHK26120000028",
+    "scheme": "Eating Establishment",
+    "id": "c164c269-e3d9-4113-8693-e3d186c7ef5b",
+    "postal": "048582"
+  },
+  {
     "name": "Nasi Lada House of Pepper Rice",
     "address": "380 CLEMENTI AVENUE 5 Stall 5 #01-376 Kedai Kopi 120380",
     "type": "Hawker",
@@ -24712,15 +24730,6 @@
     "scheme": "Eating Establishment",
     "id": "213fca37-45af-445e-b285-ee6f9b583390",
     "postal": "367803"
-  },
-  {
-    "name": "Pepper Lunch",
-    "address": "23 SERANGOON CENTRAL #B1-45 NEX 556083",
-    "type": "Restaurant",
-    "number": "EERT20240001173",
-    "scheme": "Eating Establishment",
-    "id": "213fca37-45af-445e-b285-ee6f9b583390",
-    "postal": "556083"
   },
   {
     "name": "Pepper Lunch",
@@ -27799,6 +27808,15 @@
     "scheme": "Eating Establishment",
     "id": "ece00deb-1045-4725-bbb6-d4113eb075bc",
     "postal": "209630"
+  },
+  {
+    "name": "SA-TAY & Co. Pte. Ltd.",
+    "address": "5 BURN ROAD #05-02 TEE YIH JIA FOOD BUILDING 369972",
+    "type": "Catering Company",
+    "number": "FPCA26120000080",
+    "scheme": "Food Preparation Area",
+    "id": "22709256-2ece-4cee-8d52-b39675b0b873",
+    "postal": "369972"
   },
   {
     "name": "SAAP SAAP THAI",
@@ -34722,6 +34740,15 @@
     "postal": "048618"
   },
   {
+    "name": "THE ISTANA",
+    "address": "11 TANJONG KATONG ROAD #03-38/39 KINEX 437157",
+    "type": "Catering Company",
+    "number": "FPCA26010000146",
+    "scheme": "Food Preparation Area",
+    "id": "971bdeb7-66fa-4140-ba77-cdafe2320592",
+    "postal": "437157"
+  },
+  {
     "name": "The JellyHearts",
     "address": "1 PASIR RIS CLOSE #02-111 E!HUB@DOWNTOWN EAST 519599",
     "type": "Restaurant",
@@ -35890,6 +35917,15 @@
     "scheme": "Eating Establishment",
     "id": "960af10e-4963-4fa3-8a73-baff09fb38e4",
     "postal": "420002"
+  },
+  {
+    "name": "TOQUES & KNIVES",
+    "address": "5 BURN ROAD #05-02 TEE YIH JIA FOOD BUILDING 369972",
+    "type": "Catering Company",
+    "number": "FPCA26120000027",
+    "scheme": "Food Preparation Area",
+    "id": "ba7315a5-0eb7-4535-8e66-e66619f738eb",
+    "postal": "369972"
   },
   {
     "name": "Tornado Egg Curry Rice",
