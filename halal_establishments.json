@@ -1018,15 +1018,6 @@
   },
   {
     "name": "Al Madina Famous Prata Corner",
-    "address": "36 CHAI CHEE AVENUE #01-151 ANSAR GARDEN, stall 6 461036",
-    "type": "Hawker",
-    "number": "EEHK20240000730",
-    "scheme": "Eating Establishment",
-    "id": "0b14edbc-79ce-41c0-be19-0db857291c69",
-    "postal": "461036"
-  },
-  {
-    "name": "Al Madina Famous Prata Corner",
     "address": "449 CLEMENTI AVENUE 3 #01-211, STALL 1 120449",
     "type": "Hawker",
     "number": "EEHK20240001031",
@@ -9271,21 +9262,21 @@
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
-    "address": "83 PUNGGOL CENTRAL #01-K5 WATERWAY POINT (EAST WING) 828761",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN19120010570",
-    "scheme": "Eating Establishment",
-    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
-    "postal": "828761"
-  },
-  {
-    "name": "DOUGH CULTURE PTE. LTD.",
     "address": "53 ANG MO KIO AVENUE 3 #B2-24 AMK HUB 569933",
     "type": "Snack Bar / Bakery",
     "number": "EEBN19110010549",
     "scheme": "Eating Establishment",
     "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
     "postal": "569933"
+  },
+  {
+    "name": "DOUGH CULTURE PTE. LTD.",
+    "address": "83 PUNGGOL CENTRAL #01-K5 WATERWAY POINT (EAST WING) 828761",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBN19120010570",
+    "scheme": "Eating Establishment",
+    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
+    "postal": "828761"
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
@@ -32941,21 +32932,21 @@
   },
   {
     "name": "Swensen's Restaurant",
-    "address": "3155 COMMONWEALTH AVENUE WEST #05-31 THE CLEMENTI MALL 129588",
-    "type": "Restaurant",
-    "number": "EERN21060012443",
-    "scheme": "Eating Establishment",
-    "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
-    "postal": "129588"
-  },
-  {
-    "name": "Swensen's Restaurant",
     "address": "1 WOODLANDS SQUARE #02-08/09 CAUSEWAY POINT 738099",
     "type": "Restaurant",
     "number": "EERN21060012440",
     "scheme": "Eating Establishment",
     "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
     "postal": "738099"
+  },
+  {
+    "name": "Swensen's Restaurant",
+    "address": "3155 COMMONWEALTH AVENUE WEST #05-31 THE CLEMENTI MALL 129588",
+    "type": "Restaurant",
+    "number": "EERN21060012443",
+    "scheme": "Eating Establishment",
+    "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
+    "postal": "129588"
   },
   {
     "name": "Swensen's Restaurant",
