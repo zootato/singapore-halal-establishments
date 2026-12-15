@@ -1,5 +1,156 @@
 [
   {
+    "timestamp": "2026-12-15T16:08:16.625699",
+    "date": "2026-12-15",
+    "summary": {
+      "new": 12,
+      "removed": 3,
+      "updated": 0
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "Happiness Chicken Rice",
+          "address": "1 JURONG EAST STREET 21 Stall No 7 @ Fork & Spoon Ng Teng Fong General Hospital #02-01A, #02-01B NG TENG FONG GENERAL HOSPITAL (TOWER B) 609606",
+          "type": "Hawker",
+          "number": "EEHK25120000044",
+          "scheme": "Eating Establishment",
+          "id": "e9a33dc4-1c73-4279-a87b-3fdd6ed1d1b9",
+          "postal": "609606"
+        },
+        {
+          "name": "ZUS COFFEE",
+          "address": "90 HOUGANG AVENUE 10 #03-14A HOUGANG MALL 538766",
+          "type": "Restaurant",
+          "number": "EERT26110000067",
+          "scheme": "Eating Establishment",
+          "id": "5bc4848b-7a5e-4fd2-a546-51d24a555c65",
+          "postal": "538766"
+        },
+        {
+          "name": "HUI ORIENTAL PTE LTD",
+          "address": "171 KAMPONG AMPAT #05-06A KA FOODLINK 368330",
+          "type": "Central Kitchen",
+          "number": "FPCK26120000081",
+          "scheme": "Food Preparation Area",
+          "id": "728c6614-8154-4437-8709-217d78ea4ea0",
+          "postal": "368330"
+        },
+        {
+          "name": "CREME & CONE",
+          "address": "149 JOO CHIAT ROAD 427427",
+          "type": "Central Kitchen",
+          "number": "FPCK26120000065",
+          "scheme": "Food Preparation Area",
+          "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+          "postal": "427427"
+        },
+        {
+          "name": "Roasted Delights (S1) @ Foodgle ITE CentralAMK",
+          "address": "2 Ang Mo Kio Drive #01-14 ITE College Central, Stall 1 567720",
+          "type": "Hawker",
+          "number": "EEHN21080012650",
+          "scheme": "Eating Establishment",
+          "id": "72645ac7-05c5-450e-911e-64ed2ed7228c",
+          "postal": "567720"
+        },
+        {
+          "name": "KINGS CATERING PTE. LTD.",
+          "address": "3020 UBI AVENUE 2 #04-105 KAMPONG UBI INDUSTRIAL ESTATE 408896",
+          "type": "Catering Company",
+          "number": "FPCA20230001281",
+          "scheme": "Food Preparation Area",
+          "id": "3aebba9a-10df-4696-a991-541ce5afb408",
+          "postal": "408896"
+        },
+        {
+          "name": "Ah B Bakery",
+          "address": "151 LORONG CHUAN #01-19 NEW TECH PARK 556741",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26120000067",
+          "scheme": "Eating Establishment",
+          "id": "f74c56f1-9d32-4333-93ec-c7b939575e15",
+          "postal": "556741"
+        },
+        {
+          "name": "CREME & CONE",
+          "address": "18 RAFFLES QUAY #01-7987 FORMER TELOK AYER MARKET (LAU PA SAT) 048582",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB25100000027",
+          "scheme": "Eating Establishment",
+          "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+          "postal": "048582"
+        },
+        {
+          "name": "Happiness Roasted Delight",
+          "address": "2 ANG MO KIO DRIVE (S8) @ Central Delights ITE College Central #04-04 ITE COLLEGE CENTRAL 567720",
+          "type": "Hawker",
+          "number": "EEHK25120000043",
+          "scheme": "Eating Establishment",
+          "id": "afbb876d-8289-404f-b3ff-fb04b14b9fbb",
+          "postal": "567720"
+        },
+        {
+          "name": "Jiak Papa Ban Mian Fish Soup (S8) @ Koufu WoodlandsHealthHospital",
+          "address": "17 WOODLANDS DRIVE 17 #B1-03/04, Stall 8 737628",
+          "type": "Hawker",
+          "number": "EEHK20240000920",
+          "scheme": "Eating Establishment",
+          "id": "c29d3d79-be86-4e23-aadf-f0eb012d5ec1",
+          "postal": "737628"
+        },
+        {
+          "name": "Chicken Rice (S7)@Fork & Spoon Woodlands Mart",
+          "address": "768 WOODLANDS AVENUE 6 #01-30/32 WOODLANDS MART, Stall 7 730768",
+          "type": "Hawker",
+          "number": "EEHN22020013169",
+          "scheme": "Eating Establishment",
+          "id": "85dcaca4-83e8-4893-9baa-0800a5aa3623",
+          "postal": "730768"
+        },
+        {
+          "name": "CREME & CONE",
+          "address": "149 JOO CHIAT ROAD 427427",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB25100000026",
+          "scheme": "Eating Establishment",
+          "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+          "postal": "427427"
+        }
+      ],
+      "removed": [
+        {
+          "name": "Long John Silver's",
+          "address": "1 JURONG WEST CENTRAL 2 #03-09/10 /11, JURONG POINT 648886",
+          "type": "Restaurant",
+          "number": "EERN22020013516",
+          "scheme": "Eating Establishment",
+          "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
+          "postal": "648886"
+        },
+        {
+          "name": "Al Madina Famous Prata Corner",
+          "address": "59 NEW UPPER CHANGI ROAD #01-1248 461059",
+          "type": "Hawker",
+          "number": "EEHK26030000075",
+          "scheme": "Eating Establishment",
+          "id": "0b14edbc-79ce-41c0-be19-0db857291c69",
+          "postal": "461059"
+        },
+        {
+          "name": "Long John Silver's",
+          "address": "6 WOODLANDS SQUARE #B2-19 WOODS SQUARE 737737",
+          "type": "Restaurant",
+          "number": "EERN22020013531",
+          "scheme": "Eating Establishment",
+          "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
+          "postal": "737737"
+        }
+      ],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-14T10:05:41.515593",
     "date": "2026-12-14",
     "summary": {
@@ -13348,67 +13499,6 @@
           "scheme": "Eating Establishment",
           "id": "91835bbb-99ee-42bf-93e0-00d0c30d65fd",
           "postal": "529510"
-        }
-      ],
-      "updated": []
-    }
-  },
-  {
-    "timestamp": "2026-10-14T01:09:23.751638",
-    "date": "2026-10-14",
-    "summary": {
-      "new": 4,
-      "removed": 1,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "SHIOK BURGER",
-          "address": "17 PETIR ROAD #01-01 BUKIT PANJANG INTEGRATED TRANSPORT HUB 678278",
-          "type": "Restaurant",
-          "number": "EERT26100000022",
-          "scheme": "Eating Establishment",
-          "id": "08478e80-bba9-41b4-8404-144f2ec85bb8",
-          "postal": "678278"
-        },
-        {
-          "name": "My Nasi Ayam",
-          "address": "1 BEDOK ROAD Stall 22 #01-22 BEDOK FOOD CENTRE 469572",
-          "type": "Hawker",
-          "number": "EEHK20250000709",
-          "scheme": "Eating Establishment",
-          "id": "97136e58-b08c-46b7-bfb1-e4a688331ce1",
-          "postal": "469572"
-        },
-        {
-          "name": "TFF ENTERPRISE F&B PTE. LTD.",
-          "address": "109 DEFU LANE 10 #04-02 DEFU INDUSTRIAL ESTATE 539225",
-          "type": "Central Kitchen",
-          "number": "FPCK26100000025",
-          "scheme": "Food Preparation Area",
-          "id": "961290d2-ac10-42a7-8aaa-bea36fa67aba",
-          "postal": "539225"
-        },
-        {
-          "name": "My Nasi Ayam",
-          "address": "108 ANG MO KIO AVENUE 4 Stall 7 #01-74 KEBUN BARU HEIGHTS (KEDAI KOPI) 560108",
-          "type": "Hawker",
-          "number": "EEHK20250000710",
-          "scheme": "Eating Establishment",
-          "id": "97136e58-b08c-46b7-bfb1-e4a688331ce1",
-          "postal": "560108"
-        }
-      ],
-      "removed": [
-        {
-          "name": "Tim Hortons",
-          "address": "1 HARBOURFRONT WALK #01-207 VIVOCITY 098585",
-          "type": "Restaurant",
-          "number": "EERT26020000001",
-          "scheme": "Eating Establishment",
-          "id": "624c6a20-fbd9-43bd-b461-3ee4d21c0b46",
-          "postal": "098585"
         }
       ],
       "updated": []

@@ -900,6 +900,15 @@
     "postal": "229899"
   },
   {
+    "name": "Ah B Bakery",
+    "address": "151 LORONG CHUAN #01-19 NEW TECH PARK 556741",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB26120000067",
+    "scheme": "Eating Establishment",
+    "id": "f74c56f1-9d32-4333-93ec-c7b939575e15",
+    "postal": "556741"
+  },
+  {
     "name": "AH MAH COOKS PTE. LTD.",
     "address": "20 BUKIT BATOK CRESCENT #11-01 ENTERPRISE CENTRE 658080",
     "type": "Catering Company",
@@ -1051,15 +1060,6 @@
     "scheme": "Eating Establishment",
     "id": "0b14edbc-79ce-41c0-be19-0db857291c69",
     "postal": "520844"
-  },
-  {
-    "name": "Al Madina Famous Prata Corner",
-    "address": "59 NEW UPPER CHANGI ROAD #01-1248 461059",
-    "type": "Hawker",
-    "number": "EEHK26030000075",
-    "scheme": "Eating Establishment",
-    "id": "0b14edbc-79ce-41c0-be19-0db857291c69",
-    "postal": "461059"
   },
   {
     "name": "Al Madina Famous Prata Corner",
@@ -6057,6 +6057,15 @@
     "postal": "528523"
   },
   {
+    "name": "Chicken Rice (S7)@Fork & Spoon Woodlands Mart",
+    "address": "768 WOODLANDS AVENUE 6 #01-30/32 WOODLANDS MART, Stall 7 730768",
+    "type": "Hawker",
+    "number": "EEHN22020013169",
+    "scheme": "Eating Establishment",
+    "id": "85dcaca4-83e8-4893-9baa-0800a5aa3623",
+    "postal": "730768"
+  },
+  {
     "name": "Chicken, Duck Rice & Seafood @ Enak Enak",
     "address": "342 BEDOK ROAD BEDOK SHOPPING COMPLEX, stall 5 469520",
     "type": "Hawker",
@@ -7369,6 +7378,33 @@
     "scheme": "Eating Establishment",
     "id": "b03ab793-4fa5-43e4-a0c0-27eb9026a395",
     "postal": "524201"
+  },
+  {
+    "name": "CREME & CONE",
+    "address": "149 JOO CHIAT ROAD 427427",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB25100000026",
+    "scheme": "Eating Establishment",
+    "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+    "postal": "427427"
+  },
+  {
+    "name": "CREME & CONE",
+    "address": "149 JOO CHIAT ROAD 427427",
+    "type": "Central Kitchen",
+    "number": "FPCK26120000065",
+    "scheme": "Food Preparation Area",
+    "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+    "postal": "427427"
+  },
+  {
+    "name": "CREME & CONE",
+    "address": "18 RAFFLES QUAY #01-7987 FORMER TELOK AYER MARKET (LAU PA SAT) 048582",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB25100000027",
+    "scheme": "Eating Establishment",
+    "id": "4cc52548-1e19-4ba3-960a-317c01032865",
+    "postal": "048582"
   },
   {
     "name": "CROLO",
@@ -9271,6 +9307,15 @@
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
+    "address": "4 TAMPINES CENTRAL 5 #B1-K16 TAMPINES MALL 529510",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBN19120010564",
+    "scheme": "Eating Establishment",
+    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
+    "postal": "529510"
+  },
+  {
+    "name": "DOUGH CULTURE PTE. LTD.",
     "address": "83 PUNGGOL CENTRAL #01-K5 WATERWAY POINT (EAST WING) 828761",
     "type": "Snack Bar / Bakery",
     "number": "EEBN19120010570",
@@ -9286,15 +9331,6 @@
     "scheme": "Eating Establishment",
     "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
     "postal": "678278"
-  },
-  {
-    "name": "DOUGH CULTURE PTE. LTD.",
-    "address": "4 TAMPINES CENTRAL 5 #B1-K16 TAMPINES MALL 529510",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN19120010564",
-    "scheme": "Eating Establishment",
-    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
-    "postal": "529510"
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
@@ -12816,6 +12852,24 @@
     "postal": "758297"
   },
   {
+    "name": "Happiness Chicken Rice",
+    "address": "1 JURONG EAST STREET 21 Stall No 7 @ Fork & Spoon Ng Teng Fong General Hospital #02-01A, #02-01B NG TENG FONG GENERAL HOSPITAL (TOWER B) 609606",
+    "type": "Hawker",
+    "number": "EEHK25120000044",
+    "scheme": "Eating Establishment",
+    "id": "e9a33dc4-1c73-4279-a87b-3fdd6ed1d1b9",
+    "postal": "609606"
+  },
+  {
+    "name": "Happiness Roasted Delight",
+    "address": "2 ANG MO KIO DRIVE (S8) @ Central Delights ITE College Central #04-04 ITE COLLEGE CENTRAL 567720",
+    "type": "Hawker",
+    "number": "EEHK25120000043",
+    "scheme": "Eating Establishment",
+    "id": "afbb876d-8289-404f-b3ff-fb04b14b9fbb",
+    "postal": "567720"
+  },
+  {
     "name": "Happiness Sunbo Chicken Rice",
     "address": "53 ANG MO KIO AVENUE 3 #03-12 AMK HUB, STALL 5, KOPITIAM 569933",
     "type": "Hawker",
@@ -13950,6 +14004,15 @@
     "postal": "518457"
   },
   {
+    "name": "HUI ORIENTAL PTE LTD",
+    "address": "171 KAMPONG AMPAT #05-06A KA FOODLINK 368330",
+    "type": "Central Kitchen",
+    "number": "FPCK26120000081",
+    "scheme": "Food Preparation Area",
+    "id": "728c6614-8154-4437-8709-217d78ea4ea0",
+    "postal": "368330"
+  },
+  {
     "name": "Hungry BBQ Private Limited",
     "address": "1012 ALJUNIED AVENUE 3 #01-31 ALJUNIED INDUSTRIAL ESTATE 389935",
     "type": "Central Kitchen",
@@ -14596,6 +14659,15 @@
     "scheme": "Eating Establishment",
     "id": "3c079cf3-d658-43fb-a2cb-84bf022670c8",
     "postal": "667979"
+  },
+  {
+    "name": "Jiak Papa Ban Mian Fish Soup (S8) @ Koufu WoodlandsHealthHospital",
+    "address": "17 WOODLANDS DRIVE 17 #B1-03/04, Stall 8 737628",
+    "type": "Hawker",
+    "number": "EEHK20240000920",
+    "scheme": "Eating Establishment",
+    "id": "c29d3d79-be86-4e23-aadf-f0eb012d5ec1",
+    "postal": "737628"
   },
   {
     "name": "Jiak Papa Ban Mian.Fish Soup",
@@ -16461,6 +16533,15 @@
     "postal": "188067"
   },
   {
+    "name": "KINGS CATERING PTE. LTD.",
+    "address": "3020 UBI AVENUE 2 #04-105 KAMPONG UBI INDUSTRIAL ESTATE 408896",
+    "type": "Catering Company",
+    "number": "FPCA20230001281",
+    "scheme": "Food Preparation Area",
+    "id": "3aebba9a-10df-4696-a991-541ce5afb408",
+    "postal": "408896"
+  },
+  {
     "name": "KINGS@THE ISTANA",
     "address": "11 TANJONG KATONG ROAD THE ISTANA #03-38/39 KINEX 437157",
     "type": "Restaurant",
@@ -17866,15 +17947,6 @@
   },
   {
     "name": "Long John Silver's",
-    "address": "6 WOODLANDS SQUARE #B2-19 WOODS SQUARE 737737",
-    "type": "Restaurant",
-    "number": "EERN22020013531",
-    "scheme": "Eating Establishment",
-    "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
-    "postal": "737737"
-  },
-  {
-    "name": "Long John Silver's",
     "address": "60 PAYA LEBAR ROAD #01-72/73/K4/K5 PAYA LEBAR SQUARE 409051",
     "type": "Restaurant",
     "number": "EERT20240000195",
@@ -17917,15 +17989,6 @@
     "scheme": "Eating Establishment",
     "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
     "postal": "678278"
-  },
-  {
-    "name": "Long John Silver's",
-    "address": "1 JURONG WEST CENTRAL 2 #03-09/10 /11, JURONG POINT 648886",
-    "type": "Restaurant",
-    "number": "EERN22020013516",
-    "scheme": "Eating Establishment",
-    "id": "04a22cc8-410f-41ad-977c-224cb8a85e4c",
-    "postal": "648886"
   },
   {
     "name": "Long John Silver's",
@@ -23095,24 +23158,6 @@
   },
   {
     "name": "OLD CHANG KEE",
-    "address": "14 SCOTTS ROAD FAR EAST PLAZA,KIOSK 3 228213",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN20090011401",
-    "scheme": "Eating Establishment",
-    "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
-    "postal": "228213"
-  },
-  {
-    "name": "OLD CHANG KEE",
-    "address": "50 BEACH VIEW #01-K7 SENTOSA 098604",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN20090011446",
-    "scheme": "Eating Establishment",
-    "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
-    "postal": "098604"
-  },
-  {
-    "name": "OLD CHANG KEE",
     "address": "313 ORCHARD ROAD #B3-24 313@somerset 238895",
     "type": "Snack Bar / Bakery",
     "number": "EEBN20090011462",
@@ -23155,6 +23200,15 @@
     "scheme": "Eating Establishment",
     "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
     "postal": "797653"
+  },
+  {
+    "name": "OLD CHANG KEE",
+    "address": "14 SCOTTS ROAD FAR EAST PLAZA,KIOSK 3 228213",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBN20090011401",
+    "scheme": "Eating Establishment",
+    "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+    "postal": "228213"
   },
   {
     "name": "OLD CHANG KEE",
@@ -23326,6 +23380,15 @@
     "scheme": "Eating Establishment",
     "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
     "postal": "609601"
+  },
+  {
+    "name": "OLD CHANG KEE",
+    "address": "50 BEACH VIEW #01-K7 SENTOSA 098604",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBN20090011446",
+    "scheme": "Eating Establishment",
+    "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+    "postal": "098604"
   },
   {
     "name": "OLD CHANG KEE",
@@ -26398,15 +26461,6 @@
   },
   {
     "name": "Poulet",
-    "address": "1 WOODLANDS SQUARE #B1-25 CAUSEWAY POINT 738099",
-    "type": "Restaurant",
-    "number": "EERT20220000865",
-    "scheme": "Eating Establishment",
-    "id": "7ff20024-e719-4938-b00e-547276bea89c",
-    "postal": "738099"
-  },
-  {
-    "name": "Poulet",
     "address": "252 NORTH BRIDGE ROAD #B1-65/66 RAFFLES CITY SHOPPING CENTRE, #B1-65/66 179103",
     "type": "Restaurant",
     "number": "EERN21110013061",
@@ -26422,6 +26476,15 @@
     "scheme": "Eating Establishment",
     "id": "7ff20024-e719-4938-b00e-547276bea89c",
     "postal": "188067"
+  },
+  {
+    "name": "Poulet",
+    "address": "1 WOODLANDS SQUARE #B1-25 CAUSEWAY POINT 738099",
+    "type": "Restaurant",
+    "number": "EERT20220000865",
+    "scheme": "Eating Establishment",
+    "id": "7ff20024-e719-4938-b00e-547276bea89c",
+    "postal": "738099"
   },
   {
     "name": "Poulet + Brasserie",
@@ -27451,15 +27514,6 @@
   },
   {
     "name": "RITZ APPLE STRUDEL",
-    "address": "255 EAST COAST ROAD ESSO EAST COAST 428932",
-    "type": "Food Kiosk",
-    "number": "EEFK25100000091",
-    "scheme": "Eating Establishment",
-    "id": "dc7265a9-393f-4352-b7fc-643c969a5f01",
-    "postal": "428932"
-  },
-  {
-    "name": "RITZ APPLE STRUDEL",
     "address": "1 JURONG EAST STREET 21 #02-29 609606",
     "type": "Snack Bar / Bakery",
     "number": "EESB20240000535",
@@ -27502,6 +27556,15 @@
     "scheme": "Eating Establishment",
     "id": "dc7265a9-393f-4352-b7fc-643c969a5f01",
     "postal": "569933"
+  },
+  {
+    "name": "RITZ APPLE STRUDEL",
+    "address": "255 EAST COAST ROAD ESSO EAST COAST 428932",
+    "type": "Food Kiosk",
+    "number": "EEFK25100000091",
+    "scheme": "Eating Establishment",
+    "id": "dc7265a9-393f-4352-b7fc-643c969a5f01",
+    "postal": "428932"
   },
   {
     "name": "RITZ APPLE STRUDEL",
@@ -27592,6 +27655,15 @@
     "scheme": "Food Preparation Area",
     "id": "f97455c4-c46f-4dee-8575-1343afb4665b",
     "postal": "758099"
+  },
+  {
+    "name": "Roasted Delights (S1) @ Foodgle ITE CentralAMK",
+    "address": "2 Ang Mo Kio Drive #01-14 ITE College Central, Stall 1 567720",
+    "type": "Hawker",
+    "number": "EEHN21080012650",
+    "scheme": "Eating Establishment",
+    "id": "72645ac7-05c5-450e-911e-64ed2ed7228c",
+    "postal": "567720"
   },
   {
     "name": "ROCKY MASTER",
@@ -35973,13 +36045,13 @@
     "postal": "768828"
   },
   {
-    "name": "Triplets",
-    "address": "9 WOODLANDS AVENUE 9 #01-06 REPUBLIC POLYTECHNIC (RP) 738964",
+    "name": "TripletS",
+    "address": "1 PUNGGOL COAST ROAD 01-01 DIGIPEN INSTITUTE TECHNOLOGY OF SINGAPORE 828608",
     "type": "Snack Bar / Bakery",
-    "number": "EESB26100000151",
+    "number": "EESB26010000121",
     "scheme": "Eating Establishment",
-    "id": "dab0805f-9331-4888-a1cd-a03c1fe02399",
-    "postal": "738964"
+    "id": "93a5a81c-1ecf-48e6-9206-cad8e5504ada",
+    "postal": "828608"
   },
   {
     "name": "TripletS",
@@ -35991,13 +36063,13 @@
     "postal": "178901"
   },
   {
-    "name": "TripletS",
-    "address": "1 PUNGGOL COAST ROAD 01-01 DIGIPEN INSTITUTE TECHNOLOGY OF SINGAPORE 828608",
+    "name": "Triplets",
+    "address": "9 WOODLANDS AVENUE 9 #01-06 REPUBLIC POLYTECHNIC (RP) 738964",
     "type": "Snack Bar / Bakery",
-    "number": "EESB26010000121",
+    "number": "EESB26100000151",
     "scheme": "Eating Establishment",
-    "id": "93a5a81c-1ecf-48e6-9206-cad8e5504ada",
-    "postal": "828608"
+    "id": "dab0805f-9331-4888-a1cd-a03c1fe02399",
+    "postal": "738964"
   },
   {
     "name": "TripletS",
@@ -37942,6 +38014,15 @@
     "scheme": "Eating Establishment",
     "id": "5bc4848b-7a5e-4fd2-a546-51d24a555c65",
     "postal": "608532"
+  },
+  {
+    "name": "ZUS COFFEE",
+    "address": "90 HOUGANG AVENUE 10 #03-14A HOUGANG MALL 538766",
+    "type": "Restaurant",
+    "number": "EERT26110000067",
+    "scheme": "Eating Establishment",
+    "id": "5bc4848b-7a5e-4fd2-a546-51d24a555c65",
+    "postal": "538766"
   },
   {
     "name": "ZUS COFFEE",
