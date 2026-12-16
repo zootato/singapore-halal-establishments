@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-15T16:08:16.686176",
-  "total_establishments": 4227,
+  "last_updated": "2026-12-16T09:56:24.016742",
+  "total_establishments": 4225,
   "types": {
-    "Hawker": 996,
+    "Hawker": 997,
     "Catering Company": 195,
-    "Restaurant": 1723,
-    "Staff Canteen": 102,
+    "Restaurant": 1720,
+    "Staff Canteen": 103,
     "Central Kitchen": 238,
-    "Snack Bar / Bakery": 845,
+    "Snack Bar / Bakery": 844,
     "Canteen": 18,
     "Food Station": 42,
     "Food Kiosk": 44,
     "Halal Section": 24
   },
   "schemes": {
-    "Eating Establishment": 3794,
+    "Eating Establishment": 3792,
     "Food Preparation Area": 433
   }
 }

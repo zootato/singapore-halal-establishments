@@ -1,5 +1,75 @@
 [
   {
+    "timestamp": "2026-12-16T09:56:23.969698",
+    "date": "2026-12-16",
+    "summary": {
+      "new": 2,
+      "removed": 4,
+      "updated": 0
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "Malay Kitchen @ Collins Aerospace Bedok (Mgd by Catering Corner)",
+          "address": "18 BEDOK SOUTH ROAD, STALL 3 469276",
+          "type": "Staff Canteen",
+          "number": "EESC26120000076",
+          "scheme": "Eating Establishment",
+          "id": "c5b38fac-a733-4598-bc05-c629fef059d1",
+          "postal": "469276"
+        },
+        {
+          "name": "HONG LE JAPAN & KOREAN CUISINE",
+          "address": "418 NORTHSHORE DRIVE #02-07 NORTHSHORE PLAZA II, BAGUS BY KOPITIAM (STALL 03) 820418",
+          "type": "Hawker",
+          "number": "EEHK26120000086",
+          "scheme": "Eating Establishment",
+          "id": "26e73b76-d651-47c4-a693-7cbc5e378499",
+          "postal": "820418"
+        }
+      ],
+      "removed": [
+        {
+          "name": "Sanook Kitchen",
+          "address": "1 BUKIT BATOK CENTRAL LINK #03-03 WEST MALL 658713",
+          "type": "Restaurant",
+          "number": "EERN21040012314",
+          "scheme": "Eating Establishment",
+          "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
+          "postal": "658713"
+        },
+        {
+          "name": "TUK TUK CHA",
+          "address": "10 PAYA LEBAR ROAD #01-K4 PLQ MALL 409057",
+          "type": "Restaurant",
+          "number": "EERT20230001172",
+          "scheme": "Eating Establishment",
+          "id": "26419664-614b-4de2-ae02-a63d585f062f",
+          "postal": "409057"
+        },
+        {
+          "name": "DOMINO'S PIZZA SINGAPORE PTE. LTD.",
+          "address": "505 WEST COAST DRIVE #01-210 120505",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21060012379",
+          "scheme": "Eating Establishment",
+          "id": "ab0aa252-0db8-47bc-aaf9-8af49544ceec",
+          "postal": "120505"
+        },
+        {
+          "name": "FLIPPER'S",
+          "address": "3 GATEWAY DRIVE #01-42 WESTGATE 608532",
+          "type": "Restaurant",
+          "number": "EERT20240000133",
+          "scheme": "Eating Establishment",
+          "id": "606d294c-88b9-43ef-88f9-4e099b71c39b",
+          "postal": "608532"
+        }
+      ],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-15T16:08:16.625699",
     "date": "2026-12-15",
     "summary": {
@@ -13447,58 +13517,6 @@
           "scheme": "Eating Establishment",
           "id": "2e83be17-2d14-440a-9f79-7847e26d9ec1",
           "postal": "528523"
-        }
-      ],
-      "updated": []
-    }
-  },
-  {
-    "timestamp": "2026-10-15T00:31:17.542030",
-    "date": "2026-10-15",
-    "summary": {
-      "new": 3,
-      "removed": 1,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "INDOCREATION FOODS PTE LTD",
-          "address": "2 MANDAI LINK #04-06 728664",
-          "type": "Central Kitchen",
-          "number": "FPCK20250000315",
-          "scheme": "Food Preparation Area",
-          "id": "888d6463-c4ef-43f5-84ab-8f4ab0ae75ed",
-          "postal": "728664"
-        },
-        {
-          "name": "Papa Ayam",
-          "address": "180 KITCHENER ROAD #B1-26 CITY SQUARE MALL 208539",
-          "type": "Restaurant",
-          "number": "EERT26090000005",
-          "scheme": "Eating Establishment",
-          "id": "a9ca514c-19f9-481a-9c04-c59531b847e7",
-          "postal": "208539"
-        },
-        {
-          "name": "Ban Mian & Fish Soup",
-          "address": "21 TAMPINES AVENUE 1 #02-01 TEMASEK POLYTECHNIC, STALL 1, Short Circuit 529757",
-          "type": "Hawker",
-          "number": "EEHK26100000006",
-          "scheme": "Eating Establishment",
-          "id": "147f1327-89ca-4b3d-ac89-91ba4e316751",
-          "postal": "529757"
-        }
-      ],
-      "removed": [
-        {
-          "name": "Sushi Sedap",
-          "address": "4 Tampines central 5 #B1-12 tampines mall 529510",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26040000038",
-          "scheme": "Eating Establishment",
-          "id": "91835bbb-99ee-42bf-93e0-00d0c30d65fd",
-          "postal": "529510"
         }
       ],
       "updated": []

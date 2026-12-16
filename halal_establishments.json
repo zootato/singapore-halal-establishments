@@ -8902,15 +8902,6 @@
   },
   {
     "name": "DOMINO'S PIZZA SINGAPORE PTE. LTD.",
-    "address": "505 WEST COAST DRIVE #01-210 120505",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN21060012379",
-    "scheme": "Eating Establishment",
-    "id": "ab0aa252-0db8-47bc-aaf9-8af49544ceec",
-    "postal": "120505"
-  },
-  {
-    "name": "DOMINO'S PIZZA SINGAPORE PTE. LTD.",
     "address": "218 BEDOK NORTH STREET 1 #01-15 460218",
     "type": "Snack Bar / Bakery",
     "number": "EEBN21060012380",
@@ -11176,15 +11167,6 @@
     "scheme": "Eating Establishment",
     "id": "606d294c-88b9-43ef-88f9-4e099b71c39b",
     "postal": "188021"
-  },
-  {
-    "name": "FLIPPER'S",
-    "address": "3 GATEWAY DRIVE #01-42 WESTGATE 608532",
-    "type": "Restaurant",
-    "number": "EERT20240000133",
-    "scheme": "Eating Establishment",
-    "id": "606d294c-88b9-43ef-88f9-4e099b71c39b",
-    "postal": "608532"
   },
   {
     "name": "Flippin' Good",
@@ -13705,6 +13687,15 @@
     "scheme": "Eating Establishment",
     "id": "08c48d54-e997-448b-b150-3e60db917993",
     "postal": "199593"
+  },
+  {
+    "name": "HONG LE JAPAN & KOREAN CUISINE",
+    "address": "418 NORTHSHORE DRIVE #02-07 NORTHSHORE PLAZA II, BAGUS BY KOPITIAM (STALL 03) 820418",
+    "type": "Hawker",
+    "number": "EEHK26120000086",
+    "scheme": "Eating Establishment",
+    "id": "26e73b76-d651-47c4-a693-7cbc5e378499",
+    "postal": "820418"
   },
   {
     "name": "Hong Le Korean & Japanese (S10)@ One Two Eat Heartbeat Bedok",
@@ -18846,6 +18837,15 @@
     "postal": "499612"
   },
   {
+    "name": "Malay Kitchen @ Collins Aerospace Bedok (Mgd by Catering Corner)",
+    "address": "18 BEDOK SOUTH ROAD, STALL 3 469276",
+    "type": "Staff Canteen",
+    "number": "EESC26120000076",
+    "scheme": "Eating Establishment",
+    "id": "c5b38fac-a733-4598-bc05-c629fef059d1",
+    "postal": "469276"
+  },
+  {
     "name": "MALAY KITCHEN @ FAIRMONT HOTEL SINGAPORE",
     "address": "2 STAMFORD ROAD #04-00 178882",
     "type": "Central Kitchen",
@@ -23149,15 +23149,6 @@
   },
   {
     "name": "OLD CHANG KEE",
-    "address": "585 NORTH BRIDGE ROAD #02-01 RAFFLES HOSPITAL 188770",
-    "type": "Restaurant",
-    "number": "EERT26080000143",
-    "scheme": "Eating Establishment",
-    "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
-    "postal": "188770"
-  },
-  {
-    "name": "OLD CHANG KEE",
     "address": "313 ORCHARD ROAD #B3-24 313@somerset 238895",
     "type": "Snack Bar / Bakery",
     "number": "EEBN20090011462",
@@ -23389,6 +23380,15 @@
     "scheme": "Eating Establishment",
     "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
     "postal": "098604"
+  },
+  {
+    "name": "OLD CHANG KEE",
+    "address": "585 NORTH BRIDGE ROAD #02-01 RAFFLES HOSPITAL 188770",
+    "type": "Restaurant",
+    "number": "EERT26080000143",
+    "scheme": "Eating Establishment",
+    "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+    "postal": "188770"
   },
   {
     "name": "OLD CHANG KEE",
@@ -28486,15 +28486,6 @@
   },
   {
     "name": "Sanook Kitchen",
-    "address": "1 BUKIT BATOK CENTRAL LINK #03-03 WEST MALL 658713",
-    "type": "Restaurant",
-    "number": "EERN21040012314",
-    "scheme": "Eating Establishment",
-    "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
-    "postal": "658713"
-  },
-  {
-    "name": "Sanook Kitchen",
     "address": "63 JURONG WEST CENTRAL 3 #B1-65-67 JURONG POINT SHOPPING CENTRE 648331",
     "type": "Restaurant",
     "number": "EERN21040012315",
@@ -33004,21 +32995,21 @@
   },
   {
     "name": "Swensen's Restaurant",
-    "address": "1 WOODLANDS SQUARE #02-08/09 CAUSEWAY POINT 738099",
-    "type": "Restaurant",
-    "number": "EERN21060012440",
-    "scheme": "Eating Establishment",
-    "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
-    "postal": "738099"
-  },
-  {
-    "name": "Swensen's Restaurant",
     "address": "3155 COMMONWEALTH AVENUE WEST #05-31 THE CLEMENTI MALL 129588",
     "type": "Restaurant",
     "number": "EERN21060012443",
     "scheme": "Eating Establishment",
     "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
     "postal": "129588"
+  },
+  {
+    "name": "Swensen's Restaurant",
+    "address": "1 WOODLANDS SQUARE #02-08/09 CAUSEWAY POINT 738099",
+    "type": "Restaurant",
+    "number": "EERN21060012440",
+    "scheme": "Eating Establishment",
+    "id": "1571d7c4-e2ef-46c1-9a11-5c8ad2e5702d",
+    "postal": "738099"
   },
   {
     "name": "Swensen's Restaurant",
@@ -36115,15 +36106,6 @@
     "scheme": "Eating Establishment",
     "id": "93a5a81c-1ecf-48e6-9206-cad8e5504ada",
     "postal": "544886"
-  },
-  {
-    "name": "TUK TUK CHA",
-    "address": "10 PAYA LEBAR ROAD #01-K4 PLQ MALL 409057",
-    "type": "Restaurant",
-    "number": "EERT20230001172",
-    "scheme": "Eating Establishment",
-    "id": "26419664-614b-4de2-ae02-a63d585f062f",
-    "postal": "409057"
   },
   {
     "name": "TUK TUK CHA TREASURES",
