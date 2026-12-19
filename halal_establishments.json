@@ -3717,6 +3717,15 @@
     "postal": "540339"
   },
   {
+    "name": "Bibimbap / Dosirak",
+    "address": "11 TANJONG KATONG ROAD #B1-K5 KINEX 437157",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB26100000094",
+    "scheme": "Eating Establishment",
+    "id": "1eed1f4f-ce5c-431d-a4e7-e4f75c9602d9",
+    "postal": "437157"
+  },
+  {
     "name": "BIG FISH SMALL FISH CAFE",
     "address": "3 TEMASEK BOULEVARD #02-606/607 SUNTEC CITY MALL 038983",
     "type": "Restaurant",
@@ -9646,6 +9655,15 @@
     "scheme": "Eating Establishment",
     "id": "83555d54-74f6-478d-9393-666f698a1c48",
     "postal": "828761"
+  },
+  {
+    "name": "DYNAMIC DINING HOUSE",
+    "address": "5 CHANGI VILLAGE ROAD #01-2041 500005",
+    "type": "Restaurant",
+    "number": "EERT20250000530",
+    "scheme": "Eating Establishment",
+    "id": "54f70f82-8f91-4abd-b2d4-70a6cb9cec1f",
+    "postal": "500005"
   },
   {
     "name": "DYNAMIC DINING HOUSE",
@@ -21337,6 +21355,15 @@
     "scheme": "Eating Establishment",
     "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
     "postal": "769098"
+  },
+  {
+    "name": "MR BEAN",
+    "address": "103 YISHUN RING ROAD #01-53 760103",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB26110000077",
+    "scheme": "Eating Establishment",
+    "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
+    "postal": "760103"
   },
   {
     "name": "MR BEAN",
