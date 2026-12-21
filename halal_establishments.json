@@ -27369,6 +27369,15 @@
     "postal": "469335"
   },
   {
+    "name": "READY TO EAT CORNER",
+    "address": "10 YISHUN AVENUE 9 ESSO YISHUN 768888",
+    "type": "Food Kiosk",
+    "number": "EEFK26120000073",
+    "scheme": "Eating Establishment",
+    "id": "fb3f761e-6c41-44bc-b72e-028c75a57a71",
+    "postal": "768888"
+  },
+  {
     "name": "ReadyMeals@Sheng Siong ITE College Central",
     "address": "2 Ang Mo Kio Drive #01-12 ITE College Central, (Kiosk 1) 567720",
     "type": "Snack Bar / Bakery",
