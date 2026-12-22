@@ -3312,6 +3312,24 @@
     "postal": "238896"
   },
   {
+    "name": "BAZIL KITCHEN",
+    "address": "46 RACE COURSE ROAD 218559",
+    "type": "Restaurant",
+    "number": "EERT26110000073",
+    "scheme": "Eating Establishment",
+    "id": "a50355ad-d693-4f58-b2b6-905f11bb99dd",
+    "postal": "218559"
+  },
+  {
+    "name": "BAZIL KITCHEN",
+    "address": "46 RACE COURSE ROAD 218559",
+    "type": "Catering Company",
+    "number": "FPCA26110000074",
+    "scheme": "Food Preparation Area",
+    "id": "a50355ad-d693-4f58-b2b6-905f11bb99dd",
+    "postal": "218559"
+  },
+  {
     "name": "BBQ Chicken Wing & Western Cuisine (S69)@Kopitiam Lau Pa Sat",
     "address": "18 RAFFLES QUAY TELOK AYER FESTIVAL MARKET (LAU PA SAT FESTIVAL MARKET), Stall 69 048582",
     "type": "Hawker",
@@ -5112,6 +5130,15 @@
     "postal": "828819"
   },
   {
+    "name": "Cafe Fusion @ DHL Air Express Centre",
+    "address": "1 TAI SENG DRIVE #06 DHL AIR EXPRESS CENTRE 535215",
+    "type": "Staff Canteen",
+    "number": "EESC20220000674",
+    "scheme": "Eating Establishment",
+    "id": "0a15cd91-18e7-4d93-908f-4355228ea2eb",
+    "postal": "535215"
+  },
+  {
     "name": "CAFE KOOK",
     "address": "191 ROCHOR ROAD #B2-08 BUGIS MRT STATION 188476",
     "type": "Restaurant",
@@ -5317,15 +5344,6 @@
     "scheme": "Eating Establishment",
     "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
     "postal": "640557"
-  },
-  {
-    "name": "CANADIAN 2 FOR 1 PIZZA",
-    "address": "445 TAMPINES STREET 42 #01-10 520445",
-    "type": "Snack Bar / Bakery",
-    "number": "EESB20230000433",
-    "scheme": "Eating Establishment",
-    "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
-    "postal": "520445"
   },
   {
     "name": "CANADIAN 2 FOR 1 PIZZA",
@@ -6057,15 +6075,6 @@
     "postal": "389731"
   },
   {
-    "name": "Chicken Rice (S52) @ Hawker OTH",
-    "address": "1 Tampines Walk #01-52 Our Tampines Hub 528523",
-    "type": "Hawker",
-    "number": "EEHK20220000727",
-    "scheme": "Eating Establishment",
-    "id": "3b828e2b-d629-4f3b-a670-670a1f446735",
-    "postal": "528523"
-  },
-  {
     "name": "Chicken Rice (S7)@Fork & Spoon Woodlands Mart",
     "address": "768 WOODLANDS AVENUE 6 #01-30/32 WOODLANDS MART, Stall 7 730768",
     "type": "Hawker",
@@ -6271,6 +6280,15 @@
     "scheme": "Eating Establishment",
     "id": "ad27eda0-2724-4574-92b5-b234959d8d90",
     "postal": "650265"
+  },
+  {
+    "name": "Chops & Sear",
+    "address": "126 CANBERRA STREET MR1, De Tian #01-01 EASTDELTA @ CANBERRA 750126",
+    "type": "Hawker",
+    "number": "EEHK26120000014",
+    "scheme": "Eating Establishment",
+    "id": "ad27eda0-2724-4574-92b5-b234959d8d90",
+    "postal": "750126"
   },
   {
     "name": "Chops & Sear",
@@ -6505,6 +6523,15 @@
     "scheme": "Eating Establishment",
     "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
     "postal": "328844"
+  },
+  {
+    "name": "Churros Factory",
+    "address": "445 TAMPINES STREET 42 #01-10 520445",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB20230000433",
+    "scheme": "Eating Establishment",
+    "id": "17acabf1-3ad4-45d1-8ba3-9bd7a7dadeb5",
+    "postal": "520445"
   },
   {
     "name": "Churros Factory",
@@ -7144,15 +7171,6 @@
     "scheme": "Eating Establishment",
     "id": "7253e58b-8a56-49a4-ac1a-7ab6232d8b2b",
     "postal": "579837"
-  },
-  {
-    "name": "CRAVE",
-    "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #B1-04 CHANGI CITY POINT 486038",
-    "type": "Restaurant",
-    "number": "EERT20250000550",
-    "scheme": "Eating Establishment",
-    "id": "7253e58b-8a56-49a4-ac1a-7ab6232d8b2b",
-    "postal": "486038"
   },
   {
     "name": "CRAVE",
@@ -8146,15 +8164,6 @@
   },
   {
     "name": "DELIFRANCE",
-    "address": "110 SENGKANG EAST WAY #01-01 SENGKANG GENERAL HOSPITAL 544886",
-    "type": "Restaurant",
-    "number": "EERT20230001105",
-    "scheme": "Eating Establishment",
-    "id": "94f707c0-d13d-48f6-81d0-015c2d3647f8",
-    "postal": "544886"
-  },
-  {
-    "name": "DELIFRANCE",
     "address": "1 PASIR RIS CLOSE #02-321 E!HUB@DOWNTOWN EAST 519599",
     "type": "Restaurant",
     "number": "EERT20240000575",
@@ -8170,6 +8179,15 @@
     "scheme": "Eating Establishment",
     "id": "94f707c0-d13d-48f6-81d0-015c2d3647f8",
     "postal": "229835"
+  },
+  {
+    "name": "DELIFRANCE",
+    "address": "110 SENGKANG EAST WAY #01-01 SENGKANG GENERAL HOSPITAL 544886",
+    "type": "Restaurant",
+    "number": "EERT20230001105",
+    "scheme": "Eating Establishment",
+    "id": "94f707c0-d13d-48f6-81d0-015c2d3647f8",
+    "postal": "544886"
   },
   {
     "name": "DELIFRANCE",
@@ -9307,15 +9325,6 @@
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
-    "address": "4 TAMPINES CENTRAL 5 #B1-K16 TAMPINES MALL 529510",
-    "type": "Snack Bar / Bakery",
-    "number": "EEBN19120010564",
-    "scheme": "Eating Establishment",
-    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
-    "postal": "529510"
-  },
-  {
-    "name": "DOUGH CULTURE PTE. LTD.",
     "address": "83 PUNGGOL CENTRAL #01-K5 WATERWAY POINT (EAST WING) 828761",
     "type": "Snack Bar / Bakery",
     "number": "EEBN19120010570",
@@ -9331,6 +9340,15 @@
     "scheme": "Eating Establishment",
     "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
     "postal": "678278"
+  },
+  {
+    "name": "DOUGH CULTURE PTE. LTD.",
+    "address": "4 TAMPINES CENTRAL 5 #B1-K16 TAMPINES MALL 529510",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBN19120010564",
+    "scheme": "Eating Establishment",
+    "id": "d54efa73-ca47-4771-ad30-b27fc4dae026",
+    "postal": "529510"
   },
   {
     "name": "DOUGH CULTURE PTE. LTD.",
@@ -12258,6 +12276,15 @@
     "postal": "129588"
   },
   {
+    "name": "HA-JUN KOREAN",
+    "address": "1 NORTH BUONA VISTA LINK #01-02 139691",
+    "type": "Restaurant",
+    "number": "EERT20250000298",
+    "scheme": "Eating Establishment",
+    "id": "58f3214a-f3a1-4632-bef7-22dda2c530a2",
+    "postal": "139691"
+  },
+  {
     "name": "Ha-Jun Korean",
     "address": "88 PUNGGOL WAY TOWER 7 #02-131 PUNGGOL COAST MALL 829913",
     "type": "Restaurant",
@@ -12301,15 +12328,6 @@
     "scheme": "Eating Establishment",
     "id": "dabbc0a8-0df4-448e-9faa-f69f855d7b55",
     "postal": "119315"
-  },
-  {
-    "name": "HA-JUN KOREAN",
-    "address": "1 NORTH BUONA VISTA LINK #01-02 139691",
-    "type": "Restaurant",
-    "number": "EERT20250000298",
-    "scheme": "Eating Establishment",
-    "id": "58f3214a-f3a1-4632-bef7-22dda2c530a2",
-    "postal": "139691"
   },
   {
     "name": "HA... JUN",
@@ -12556,15 +12574,6 @@
   },
   {
     "name": "Halal Section @ NTUC FAIRPRICE",
-    "address": "192 LORONG 4 TOA PAYOH #01-672 310192",
-    "type": "Central Kitchen",
-    "number": "FPCK20220000494",
-    "scheme": "Food Preparation Area",
-    "id": "a1a69f2c-1926-475b-afa9-73efa6b685e1",
-    "postal": "310192"
-  },
-  {
-    "name": "Halal Section @ NTUC FAIRPRICE",
     "address": "500 LORONG 6 TOA PAYOH HDB HUB 310500",
     "type": "Central Kitchen",
     "number": "FPCK20220000726",
@@ -12751,15 +12760,6 @@
     "scheme": "Food Preparation Area",
     "id": "a1a69f2c-1926-475b-afa9-73efa6b685e1",
     "postal": "540339"
-  },
-  {
-    "name": "Halal Section @ NTUC FAIRPRICE",
-    "address": "21 CHOA CHU KANG NORTH 6 #B1-01-07 YEWTEE POINT 689578",
-    "type": "Central Kitchen",
-    "number": "FPCK20240001060",
-    "scheme": "Food Preparation Area",
-    "id": "a1a69f2c-1926-475b-afa9-73efa6b685e1",
-    "postal": "689578"
   },
   {
     "name": "Halal Section @ NTUC FAIRPRICE",
@@ -13705,6 +13705,15 @@
     "scheme": "Eating Establishment",
     "id": "08c48d54-e997-448b-b150-3e60db917993",
     "postal": "199593"
+  },
+  {
+    "name": "Hong Kong Street Live BBQ Seafood (MR6)@Kopitiam Lau Pa Sat",
+    "address": "18 RAFFLES QUAY TELOK AYER FESTIVAL MARKET, Stall 51 to 53 048582",
+    "type": "Hawker",
+    "number": "EEHK20240000548",
+    "scheme": "Eating Establishment",
+    "id": "d7b5f38f-ab08-4f2e-a113-dce2f59b8bd4",
+    "postal": "048582"
   },
   {
     "name": "HONG LE JAPAN & KOREAN CUISINE",
@@ -19618,15 +19627,6 @@
     "scheme": "Eating Establishment",
     "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
     "postal": "409051"
-  },
-  {
-    "name": "McDonald's",
-    "address": "4 BUKIT BATOK STREET 41 #01-42/43/44/45/50/51/52/53/54 LE QUEST 657991",
-    "type": "Restaurant",
-    "number": "EERN21010011971",
-    "scheme": "Eating Establishment",
-    "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
-    "postal": "657991"
   },
   {
     "name": "McDonald's",
@@ -28504,24 +28504,6 @@
   },
   {
     "name": "Sanook Kitchen",
-    "address": "3 TEMASEK BOULEVARD #B1-134 SUNTEC CITY MALL 038983",
-    "type": "Restaurant",
-    "number": "EERN21040012312",
-    "scheme": "Eating Establishment",
-    "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
-    "postal": "038983"
-  },
-  {
-    "name": "Sanook Kitchen",
-    "address": "107 NORTH BRIDGE ROAD #B2-26 FUNAN MALL 179105",
-    "type": "Restaurant",
-    "number": "EERN21040012313",
-    "scheme": "Eating Establishment",
-    "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
-    "postal": "179105"
-  },
-  {
-    "name": "Sanook Kitchen",
     "address": "63 JURONG WEST CENTRAL 3 #B1-65-67 JURONG POINT SHOPPING CENTRE 648331",
     "type": "Restaurant",
     "number": "EERN21040012315",
@@ -29880,15 +29862,6 @@
     "postal": "169075"
   },
   {
-    "name": "SOYO-SOYO (JAPANESE CASUAL DINING)",
-    "address": "21 LOWER KENT RIDGE ROAD NATIONAL UNIVERSITY OF SINGAPORE, STALL 6, FRONTIER CANTEEN 119077",
-    "type": "Hawker",
-    "number": "EEHK25120000079",
-    "scheme": "Eating Establishment",
-    "id": "788e57cb-554e-425d-92bd-d04bbe468b27",
-    "postal": "119077"
-  },
-  {
     "name": "Soyo-Soyo (Japanese Casual Dining)",
     "address": "2 ANG MO KIO DRIVE CENTRAL DELIGHTS FOODCOURT, STALL 4 #04-11 ITE COLLEGE CENTRAL 567720",
     "type": "Hawker",
@@ -29896,6 +29869,15 @@
     "scheme": "Eating Establishment",
     "id": "a610d000-8965-4351-8723-e13a36a506c0",
     "postal": "567720"
+  },
+  {
+    "name": "SOYO-SOYO (JAPANESE CASUAL DINING)",
+    "address": "21 LOWER KENT RIDGE ROAD NATIONAL UNIVERSITY OF SINGAPORE, STALL 6, FRONTIER CANTEEN 119077",
+    "type": "Hawker",
+    "number": "EEHK25120000079",
+    "scheme": "Eating Establishment",
+    "id": "788e57cb-554e-425d-92bd-d04bbe468b27",
+    "postal": "119077"
   },
   {
     "name": "Soyo-Soyo (Japanese Casual Dining)",
@@ -30850,6 +30832,15 @@
     "scheme": "Eating Establishment",
     "id": "a8427a3e-4663-45c2-ac3b-4a8d0f946d26",
     "postal": "528523"
+  },
+  {
+    "name": "STUFF'D",
+    "address": "4 TAMPINES CENTRAL 5 #B1-K13 TAMPINES MALL 529510",
+    "type": "Snack Bar / Bakery",
+    "number": "EEBX21110012938",
+    "scheme": "Eating Establishment",
+    "id": "a8427a3e-4663-45c2-ac3b-4a8d0f946d26",
+    "postal": "529510"
   },
   {
     "name": "STUFF'D",
@@ -32074,6 +32065,15 @@
     "scheme": "Eating Establishment",
     "id": "48d83d89-66bc-4b42-9ac1-c185ef17a1a0",
     "postal": "529757"
+  },
+  {
+    "name": "Sunbo Express Chicken Rice & BBQ Central Kitchen",
+    "address": "10 TAMPINES NORTH DRIVE 4 #01-05/K6 JTC SPACE @ TAMPINES NORTH 528553",
+    "type": "Central Kitchen",
+    "number": "FPCK25110000037",
+    "scheme": "Food Preparation Area",
+    "id": "9fa9e5c6-5648-4bfa-84a3-a739e96b331e",
+    "postal": "528553"
   },
   {
     "name": "Sunbo Express Chicken Rice + BBQ",
