@@ -34651,15 +34651,6 @@
   },
   {
     "name": "THE COFFEE BEAN & TEA LEAF",
-    "address": "963C UPPER CHANGI ROAD NORTH #01-08 506790",
-    "type": "Restaurant",
-    "number": "EERT20240000030",
-    "scheme": "Eating Establishment",
-    "id": "4d57bbd4-9bf2-4ab8-9791-05213305f92b",
-    "postal": "506790"
-  },
-  {
-    "name": "THE COFFEE BEAN & TEA LEAF",
     "address": "30 WOODLANDS AVENUE 1 #01-20 THE WOODGROVE 739065",
     "type": "Restaurant",
     "number": "EERT20240000089",
@@ -34738,6 +34729,15 @@
     "scheme": "Eating Establishment",
     "id": "4d57bbd4-9bf2-4ab8-9791-05213305f92b",
     "postal": "677743"
+  },
+  {
+    "name": "THE COFFEE BEAN & TEA LEAF",
+    "address": "38 IRRAWADDY ROAD #01-14 329563",
+    "type": "Restaurant",
+    "number": "EERT26120000068",
+    "scheme": "Eating Establishment",
+    "id": "4d57bbd4-9bf2-4ab8-9791-05213305f92b",
+    "postal": "329563"
   },
   {
     "name": "THE COFFEE BEAN & TEA LEAF",
