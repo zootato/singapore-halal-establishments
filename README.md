@@ -119,7 +119,8 @@ The GitHub Action will handle daily updates automatically.
 
 ## ⚖️ Legal
 
-- **Data Source**: MUIS public halal directory
+- **Code**: [MIT License](LICENSE)
+- **Data Source**: MUIS public halal directory. The license covers the code, not the MUIS listings
 - **Purpose**: Educational and research use
 - **Updates**: Automated, respectful of source servers
 - **Contact MUIS**: For certification questions, contact [MUIS directly](https://www.muis.gov.sg/)
