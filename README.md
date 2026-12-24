@@ -16,12 +16,13 @@ Automated daily-updated database of halal-certified establishments in Singapore 
 
 ## 🔄 Automated Updates
 
-This repository updates daily at 6 AM Singapore Time using GitHub Actions:
+This repository updates every morning (Singapore Time) using GitHub Actions:
 
-1. **Comprehensive Search**: Uses 70+ search terms to capture all establishments
-2. **Deduplication**: Ensures unique establishments only
-3. **Multi-format Export**: CSV, JSON, and web interface
-4. **Statistics Tracking**: Metadata about types and schemes
+1. **Search by postal code**: MUIS returns at most 200 results per search, so the scraper goes through every postal code prefix and narrows it when it hits that limit
+2. **Deduplication**: One entry per certificate number
+3. **Safety check**: Nothing is saved when a search keeps failing or more than 5% of the list disappears at once
+4. **Multi-format Export**: CSV, JSON, and web interface
+5. **Statistics Tracking**: Metadata about types and schemes
 
 ## 📋 Data Schema
 
@@ -29,9 +30,10 @@ This repository updates daily at 6 AM Singapore Time using GitHub Actions:
 {
   "name": "Restaurant Name",
   "address": "Full address with postal code",
-  "type": "Restaurant/Hawker/Bakery/etc",
+  "type": "Restaurant/Hawker/Snack Bar / Bakery/etc",
   "number": "MUIS certification number",
   "scheme": "Certification scheme type",
+  "id": "MUIS id, not unique: use number to identify an entry",
   "postal": "Postal code"
 }
 ```
@@ -71,7 +73,7 @@ const response = await fetch('https://raw.githubusercontent.com/zootato/singapor
 const establishments = await response.json();
 
 // Filter by type
-const bakeries = establishments.filter(est => est.type === 'Bakery');
+const bakeries = establishments.filter(est => est.type === 'Snack Bar / Bakery');
 
 // Search by name
 const searchTerm = 'chicken';
@@ -104,12 +106,12 @@ The GitHub Action will handle daily updates automatically.
 
 - **Issues**: Report problems or suggestions via [GitHub Issues](../../issues)
 - **Manual Updates**: Trigger workflow manually if needed
+- **Tests**: `python -m unittest discover tests`
 - **Improvements**: Submit pull requests for enhancements
 
 ## ⚡ Performance
 
-- **Daily Updates**: 6 AM SGT via GitHub Actions
-- **Comprehensive Coverage**: 70+ search terms ensure complete data
+- **Daily Updates**: Every morning via GitHub Actions
 - **Fast Loading**: Optimized JSON/CSV formats
 - **CDN Delivery**: Fast global access via GitHub Pages
 
@@ -122,4 +124,4 @@ The GitHub Action will handle daily updates automatically.
 
 ---
 
-*🤖 Automated by GitHub Actions • Updated daily at 6 AM SGT*
+*🤖 Automated by GitHub Actions • Updated every morning*

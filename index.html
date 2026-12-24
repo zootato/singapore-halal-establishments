@@ -356,6 +356,13 @@
         let currentPage = 1;
         const itemsPerPage = 50;
 
+        // The data comes from another site: show it as text, never as HTML
+        function escapeHtml(value) {
+            const div = document.createElement('div');
+            div.textContent = value ?? '';
+            return div.innerHTML;
+        }
+
         // Load data
         async function loadData() {
             try {
@@ -450,11 +457,11 @@
             pageData.forEach(establishment => {
                 const row = document.createElement('tr');
                 row.innerHTML = `
-                    <td><strong>${establishment.name}</strong></td>
-                    <td>${establishment.address}</td>
-                    <td><span class="type-badge">${establishment.type}</span></td>
-                    <td>${establishment.number}</td>
-                    <td>${establishment.scheme}</td>
+                    <td><strong>${escapeHtml(establishment.name)}</strong></td>
+                    <td>${escapeHtml(establishment.address)}</td>
+                    <td><span class="type-badge">${escapeHtml(establishment.type)}</span></td>
+                    <td>${escapeHtml(establishment.number)}</td>
+                    <td>${escapeHtml(establishment.scheme)}</td>
                 `;
                 tbody.appendChild(row);
             });
@@ -467,22 +474,22 @@
                 const card = document.createElement('div');
                 card.className = 'mobile-card';
                 card.innerHTML = `
-                    <div class="mobile-card-header">${establishment.name}</div>
+                    <div class="mobile-card-header">${escapeHtml(establishment.name)}</div>
                     <div class="mobile-card-row">
                         <span class="mobile-card-label">Address:</span>
-                        <span class="mobile-card-value">${establishment.address}</span>
+                        <span class="mobile-card-value">${escapeHtml(establishment.address)}</span>
                     </div>
                     <div class="mobile-card-row">
                         <span class="mobile-card-label">Type:</span>
-                        <span class="mobile-card-value"><span class="type-badge">${establishment.type}</span></span>
+                        <span class="mobile-card-value"><span class="type-badge">${escapeHtml(establishment.type)}</span></span>
                     </div>
                     <div class="mobile-card-row">
                         <span class="mobile-card-label">Cert #:</span>
-                        <span class="mobile-card-value">${establishment.number}</span>
+                        <span class="mobile-card-value">${escapeHtml(establishment.number)}</span>
                     </div>
                     <div class="mobile-card-row">
                         <span class="mobile-card-label">Scheme:</span>
-                        <span class="mobile-card-value">${establishment.scheme}</span>
+                        <span class="mobile-card-value">${escapeHtml(establishment.scheme)}</span>
                     </div>
                 `;
                 mobileCards.appendChild(card);
@@ -493,7 +500,7 @@
 
         // Update pagination
         function updatePagination() {
-            const totalPages = Math.ceil(filteredEstablishments.length / itemsPerPage);
+            const totalPages = Math.max(1, Math.ceil(filteredEstablishments.length / itemsPerPage));
             const pagination = document.getElementById('pagination');
             pagination.innerHTML = '';
 

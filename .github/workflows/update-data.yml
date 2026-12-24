@@ -2,63 +2,66 @@ name: Update Halal Establishments Data
 
 on:
   schedule:
-    # Run daily at 6 AM Singapore Time (10 PM UTC previous day)
+    # 6 AM Singapore Time (10 PM UTC previous day). GitHub often starts it a few hours late.
     - cron: '0 22 * * *'
   workflow_dispatch: # Allow manual trigger
+    inputs:
+      allow_drop:
+        description: Save even when many establishments disappeared
+        type: boolean
+        default: false
+      note:
+        description: Text to show with this update in the changelog
+        type: string
+        default: ''
+
+concurrency: update-data
 
 jobs:
   scrape-and-update:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: write
+    env:
+      TZ: Asia/Singapore
 
     steps:
     - name: Checkout repository
       uses: actions/checkout@v4
 
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v5
       with:
         python-version: '3.11'
 
     - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install beautifulsoup4
-        pip install requests
+      run: pip install -r requirements.txt
+
+    - name: Run tests
+      run: python -m unittest discover tests
 
     - name: Run scraper
-      run: python scrape_halal.py
-
-    - name: Check for changes
-      id: verify-changed-files
+      env:
+        ALLOW_DROP: ${{ inputs.allow_drop }}
+        NOTE: ${{ inputs.note }}
       run: |
-        if [ -n "$(git status --porcelain)" ]; then
-          echo "changed=true" >> $GITHUB_OUTPUT
-        else
-          echo "changed=false" >> $GITHUB_OUTPUT
-        fi
-
-    - name: Commit and push changes
-      if: steps.verify-changed-files.outputs.changed == 'true'
-      run: |
-        git config --local user.email "action@github.com"
-        git config --local user.name "GitHub Action"
-        git add halal_establishments.csv halal_establishments.json metadata.json changelog.json
-        git commit -m "Update halal establishments data - $(date '+%Y-%m-%d %H:%M:%S SGT')"
-        git push
+        args=(--note "$NOTE")
+        if [ "$ALLOW_DROP" = "true" ]; then args+=(--allow-drop); fi
+        python scrape_halal.py "${args[@]}"
 
     - name: Update README with stats
-      if: steps.verify-changed-files.outputs.changed == 'true'
       run: |
-        # Extract count from metadata
         TOTAL=$(python -c "import json; print(json.load(open('metadata.json'))['total_establishments'])")
         LAST_UPDATED=$(python -c "import json; print(json.load(open('metadata.json'))['last_updated'][:10])")
-
-        # Update README
         sed -i "s/\*\*Total Establishments\*\*:.*/\*\*Total Establishments\*\*: $TOTAL/" README.md
         sed -i "s/\*\*Last Updated\*\*:.*/\*\*Last Updated\*\*: $LAST_UPDATED/" README.md
 
-        git add README.md
-        git commit -m "Update README stats - $(date '+%Y-%m-%d %H:%M:%S SGT')"
+    - name: Commit and push changes
+      run: |
+        git config --local user.email "action@github.com"
+        git config --local user.name "GitHub Action"
+        git add halal_establishments.csv halal_establishments.json metadata.json changelog.json README.md
+        git diff --cached --quiet && exit 0
+        git commit -m "Update halal establishments data - $(date '+%Y-%m-%d %H:%M:%S SGT')"
         git push

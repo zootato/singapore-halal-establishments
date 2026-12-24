@@ -1,444 +1,241 @@
 #!/usr/bin/env python3
 """
-Improved scraper for MUIS Halal Establishments with CSRF token handling
+Scraper for the MUIS halal establishments directory.
+
+The MUIS search returns at most 200 results and does not say when it left some out, so the
+scraper goes through every postal code prefix and narrows a prefix whenever it hits that limit.
 """
 
-import requests
-import json
+import argparse
 import csv
-import time
-import re
-import os
-from datetime import datetime
-from typing import List, Dict, Set, Tuple
+import json
 import logging
-from bs4 import BeautifulSoup
-import urllib3
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+import os
+import re
+import string
+import time
+from datetime import datetime, timedelta, timezone
+from typing import Dict, List, Optional, Tuple
 
-# Configure logging
+import requests
+from bs4 import BeautifulSoup
+
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
+
+SGT = timezone(timedelta(hours=8))
+
+RESULT_LIMIT = 200       # the most results MUIS returns for one search
+POSTAL_LENGTH = 6
+MAX_ATTEMPTS = 4
+REQUEST_DELAY = 0.25     # seconds between requests, to be nice to the server
+MAX_DROP = 0.05          # refuse to save when more than this share of the list disappeared
+
+
+class ScrapeError(Exception):
+    """The scrape is incomplete, so its result must not replace the saved data."""
+
 
 class HalalScraper:
     def __init__(self):
         self.base_url = "https://halal.muis.gov.sg/api/halal/establishments"
         self.main_url = "https://halal.muis.gov.sg/halal/establishments"
         self.session = requests.Session()
-        self.session.verify = False  # Disable SSL verification
         self.session.headers.update({
             'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
             'Accept-Language': 'en-US,en;q=0.9',
-            'Accept-Encoding': 'gzip, deflate, br',
-            'DNT': '1',
-            'Connection': 'keep-alive',
-            'Sec-Fetch-Dest': 'document',
-            'Sec-Fetch-Mode': 'navigate',
-            'Sec-Fetch-Site': 'none',
-            'Sec-Fetch-User': '?1',
-            'Upgrade-Insecure-Requests': '1',
-            'sec-ch-ua': '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"',
-            'sec-ch-ua-mobile': '?0',
-            'sec-ch-ua-platform': '"macOS"'
         })
-        self.csrf_token = None
-        self.establishments: Set[str] = set()
+        self.csrf_token: Optional[str] = None
 
     def get_csrf_token(self) -> bool:
         """Get CSRF token from the main page"""
-        try:
-            logger.info("Getting CSRF token from main page...")
-            response = self.session.get(self.main_url, timeout=10)
+        response = self.session.get(self.main_url, timeout=20)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, 'html.parser')
 
-            if response.status_code != 200:
-                logger.error(f"Failed to load main page: {response.status_code}")
-                return False
+        token_input = soup.find('input', {'name': '__RequestVerificationToken'})
+        if token_input and token_input.get('value'):
+            self.csrf_token = token_input['value']
+            return True
 
-            # Try to find CSRF token in the HTML
-            soup = BeautifulSoup(response.text, 'html.parser')
+        token_meta = soup.find('meta', {'name': 'csrf-token'})
+        if token_meta and token_meta.get('content'):
+            self.csrf_token = token_meta['content']
+            return True
 
-            # Look for CSRF token in various places
-            csrf_input = soup.find('input', {'name': '__RequestVerificationToken'})
-            if csrf_input:
-                self.csrf_token = csrf_input.get('value')
-                logger.info("Found CSRF token in input field")
+        for script in soup.find_all('script'):
+            match = re.search(r'csrf[_-]?token[\'"]\s*:\s*[\'"](.*?)[\'"]', script.string or '', re.IGNORECASE)
+            if match:
+                self.csrf_token = match.group(1)
                 return True
 
-            # Look for token in meta tag
-            csrf_meta = soup.find('meta', {'name': 'csrf-token'})
-            if csrf_meta:
-                self.csrf_token = csrf_meta.get('content')
-                logger.info("Found CSRF token in meta tag")
-                return True
-
-            # Look for token in script tags
-            scripts = soup.find_all('script')
-            for script in scripts:
-                if script.string:
-                    # Look for common CSRF token patterns
-                    token_match = re.search(r'csrf[_-]?token[\'\"]\s*:\s*[\'\"](.*?)[\'\"]', script.string, re.IGNORECASE)
-                    if token_match:
-                        self.csrf_token = token_match.group(1)
-                        logger.info("Found CSRF token in script")
-                        return True
-
-            logger.warning("Could not find CSRF token")
-            return False
-
-        except Exception as e:
-            logger.error(f"Error getting CSRF token: {e}")
-            return False
-
-    def get_search_terms(self) -> List[str]:
-        """Generate comprehensive list of search terms to ensure complete coverage"""
-        terms = []
-
-        # Start with wildcard and most productive terms
-        priority_terms = ['*', 'a', 'e', 'i', 'o', 'u', 'r', 's', 't', 'n']
-        terms.extend(priority_terms)
-
-        # All single characters (letters and numbers)
-        terms.extend([chr(i) for i in range(ord('a'), ord('z') + 1)])
-        terms.extend([str(i) for i in range(10)])
-
-        # Two-letter combinations (most common ones)
-        common_2letter = [
-            'th', 'he', 'in', 'er', 'an', 're', 'ed', 'nd', 'ha', 'et',
-            'ou', 'ea', 'ti', 'to', 'it', 'st', 'io', 'le', 'is', 'ul',
-            'ar', 'as', 'de', 'rt', 've', 'ss', 'ee', 'tt', 'ff', 'al'
-        ]
-        terms.extend(common_2letter)
-
-        # Food and restaurant terms
-        food_terms = [
-            'restaurant', 'cafe', 'food', 'kitchen', 'stall', 'court', 'centre',
-            'mall', 'market', 'hawker', 'canteen', 'bakery', 'shop', 'bar',
-            'muslim', 'halal', 'malay', 'indian', 'chinese', 'western', 'asian',
-            'chicken', 'rice', 'noodle', 'beef', 'fish', 'seafood', 'pizza',
-            'burger', 'sandwich', 'curry', 'soup', 'dessert', 'cake', 'bread',
-            'coffee', 'tea', 'juice', 'grill', 'fried', 'roast', 'steam'
-        ]
-        terms.extend(food_terms)
-
-        # Singapore locations and common words
-        sg_terms = [
-            'singapore', 'jurong', 'tampines', 'orchard', 'marina', 'bugis',
-            'toa', 'ang', 'bedok', 'woodlands', 'yishun', 'sembawang',
-            'changi', 'plaza', 'junction', 'hub', 'point', 'park', 'central',
-            'north', 'south', 'east', 'west', 'avenue', 'road', 'street',
-            'mrt', 'station', 'shopping', 'center', 'building', 'tower',
-            'hotel', 'hospital', 'school', 'university', 'airport'
-        ]
-        terms.extend(sg_terms)
-
-        # Common business words and prefixes
-        business_terms = [
-            'the', 'and', 'ltd', 'pte', 'co', 'group', 'international',
-            'services', 'trading', 'holdings', 'corporation', 'company',
-            'enterprise', 'business', 'outlet', 'branch', 'main', 'new'
-        ]
-        terms.extend(business_terms)
-
-        # Special characters that might be in names
-        special_terms = ['&', '@', '-', '+', '#', '(', ')', '[', ']']
-        terms.extend(special_terms)
-
-        return terms
+        logger.warning("Could not find CSRF token")
+        return False
 
     def search_establishments(self, search_term: str) -> List[Dict]:
-        """Search for establishments with given term"""
-        try:
-            # Update headers for API call
-            api_headers = {
-                'Accept': 'application/json',
-                'Content-Type': 'application/json',
-                'Referer': self.main_url,
-                'X-Requested-With': 'XMLHttpRequest',
-                'Sec-Fetch-Dest': 'empty',
-                'Sec-Fetch-Mode': 'cors',
-                'Sec-Fetch-Site': 'same-origin'
-            }
+        """Search MUIS for a term. Raises ScrapeError when MUIS gives no valid answer."""
+        error = None
+        for attempt in range(MAX_ATTEMPTS):
+            if attempt:
+                time.sleep(2 ** attempt)
+            try:
+                if attempt or self.csrf_token is None:
+                    self.get_csrf_token()
+                headers = {
+                    'Accept': 'application/json',
+                    'Referer': self.main_url,
+                    'X-Requested-With': 'XMLHttpRequest',
+                }
+                if self.csrf_token:
+                    headers['X-CSRF-Token'] = self.csrf_token
+                response = self.session.post(
+                    self.base_url, headers=headers, json={"text": search_term}, timeout=20)
+                response.raise_for_status()
+                results = response.json()['data']
+                if not isinstance(results, list):
+                    raise ValueError("'data' is not a list")
+                time.sleep(REQUEST_DELAY)
+                return results
+            except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+                error = e
+                logger.warning(f"'{search_term}': attempt {attempt + 1}/{MAX_ATTEMPTS} failed: {e}")
+        raise ScrapeError(f"Search for '{search_term}' failed {MAX_ATTEMPTS} times: {error}")
 
-            if self.csrf_token:
-                api_headers['X-CSRF-Token'] = self.csrf_token
-
-            payload = {"text": search_term}
-
-            response = self.session.post(
-                self.base_url,
-                headers=api_headers,
-                json=payload,
-                timeout=10
-            )
-
-            if response.status_code == 200:
-                data = response.json()
-                if data.get('data'):
-                    logger.info(f"'{search_term}': {len(data['data'])} results ({data.get('totalRecords', 0)} total)")
-                    return data['data']
-                else:
-                    logger.debug(f"'{search_term}': No results")
-            else:
-                logger.warning(f"'{search_term}': HTTP {response.status_code}")
-                if response.status_code == 400:
-                    logger.debug(f"Response: {response.text[:200]}")
-
-        except Exception as e:
-            logger.error(f"Error searching '{search_term}': {e}")
-
-        return []
+    def search_prefix(self, prefix: str, found: Dict[str, Dict]):
+        """Add every establishment whose postal code starts with prefix to found"""
+        results = self.search_establishments(prefix)
+        for item in results:
+            found.setdefault(establishment_key(item), item)
+        if len(results) < RESULT_LIMIT:
+            return
+        if len(prefix) == POSTAL_LENGTH:
+            logger.warning(f"Postal code {prefix} has {RESULT_LIMIT} or more results, some may be missing")
+            return
+        for digit in string.digits:
+            self.search_prefix(prefix + digit, found)
 
     def scrape_all(self) -> List[Dict]:
-        """Scrape all establishments using various search terms"""
-        logger.info("Starting comprehensive scrape of halal establishments...")
+        """Scrape all establishments, one postal code prefix after another"""
+        found: Dict[str, Dict] = {}
+        for sector in range(100):  # official sectors end at 82, but MUIS also lists a few higher ones
+            for digit in string.digits:
+                self.search_prefix(f"{sector:02d}{digit}", found)
+            if sector % 10 == 9:
+                logger.info(f"Postal sectors 00-{sector:02d} done, {len(found)} establishments so far")
 
-        # First, get CSRF token
-        if not self.get_csrf_token():
-            logger.warning("Proceeding without CSRF token")
-
-        search_terms = self.get_search_terms()
-        unique_establishments = {}  # Use dict to track by unique key
-
-        for i, term in enumerate(search_terms, 1):
-            logger.info(f"[{i}/{len(search_terms)}] Searching: '{term}'")
-
-            results = self.search_establishments(term)
-
-            if results:  # If we got results, this term works
-                for establishment in results:
-                    # Create unique key from ID and number
-                    unique_key = f"{establishment.get('id', '')}-{establishment.get('number', '')}"
-
-                    if unique_key not in unique_establishments:
-                        unique_establishments[unique_key] = establishment
-
-                # If we found a working search term, try variations
-                if len(results) > 0:
-                    logger.info(f"Found working term '{term}' - trying similar variations")
-
-                    # Try with spaces and common prefixes/suffixes
-                    variations = [
-                        f" {term}",
-                        f"{term} ",
-                        f"*{term}",
-                        f"{term}*",
-                        f"{term}s",
-                        f"the {term}"
-                    ]
-
-                    for var in variations:
-                        var_results = self.search_establishments(var)
-                        for establishment in var_results:
-                            unique_key = f"{establishment.get('id', '')}-{establishment.get('number', '')}"
-                            if unique_key not in unique_establishments:
-                                unique_establishments[unique_key] = establishment
-
-            # Rate limiting - be nice to the server
-            time.sleep(0.3)
-
-            # Progress update every 20 searches
-            if i % 20 == 0:
-                logger.info(f"Progress: {i}/{len(search_terms)} searches complete. "
-                           f"Found {len(unique_establishments)} unique establishments so far.")
-
-            # Continue until we've tried all terms to ensure complete coverage
-
-        final_results = list(unique_establishments.values())
-        logger.info(f"Scraping complete! Found {len(final_results)} unique establishments")
-
-        return final_results
+        # Catches entries with a missing or unusual postal code. Normally this adds nothing.
+        by_postal = len(found)
+        for letter in string.ascii_lowercase:
+            for item in self.search_establishments(letter):
+                found.setdefault(establishment_key(item), item)
+        logger.info(f"Found {len(found)} establishments, {len(found) - by_postal} of them not by postal code")
+        return list(found.values())
 
     def clean_data(self, data: List[Dict]) -> List[Dict]:
-        """Clean and format the establishment data"""
-        cleaned = []
-
-        for item in data:
-            cleaned_item = {
-                'name': item.get('name', '').strip(),
-                'address': item.get('address', '').strip(),
-                'type': item.get('subSchemeText', '').strip(),
-                'number': item.get('number', '').strip(),
-                'scheme': item.get('schemeText', '').strip(),
-                'id': item.get('id', '').strip(),
-                'postal': item.get('postal', '').strip()
-            }
-            cleaned.append(cleaned_item)
-
-        # Sort by name
-        cleaned.sort(key=lambda x: x['name'].lower())
-
+        """Clean, format and sort the establishment data"""
+        fields = {'name': 'name', 'address': 'address', 'type': 'subSchemeText', 'number': 'number',
+                  'scheme': 'schemeText', 'id': 'id', 'postal': 'postal'}
+        cleaned = [{key: str(item.get(source) or '').strip() for key, source in fields.items()} for item in data]
+        cleaned.sort(key=lambda x: (x['name'].lower(), x['address'].lower(), x['number']))
         return cleaned
 
-    def save_to_json(self, data: List[Dict], filename: str = 'halal_establishments.json'):
-        """Save data to JSON file"""
-        with open(filename, 'w', encoding='utf-8') as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
-        logger.info(f"Saved {len(data)} establishments to {filename}")
 
-    def save_to_csv(self, data: List[Dict], filename: str = 'halal_establishments.csv'):
-        """Save data to CSV file"""
-        if not data:
-            return
+def establishment_key(item: Dict) -> str:
+    """The certificate number, which is unique, or the id for an entry without one"""
+    return (item.get('number') or '').strip() or f"id:{item.get('id')}"
 
-        with open(filename, 'w', newline='', encoding='utf-8') as f:
-            writer = csv.DictWriter(f, fieldnames=data[0].keys())
-            writer.writeheader()
-            writer.writerows(data)
-        logger.info(f"Saved {len(data)} establishments to {filename}")
 
-    def create_metadata(self, data: List[Dict]) -> Dict:
-        """Create metadata about the scraped data"""
-        metadata = {
-            'last_updated': datetime.now().isoformat(),
-            'total_establishments': len(data),
-            'types': {},
-            'schemes': {}
-        }
+def load_json(filename: str) -> List[Dict]:
+    """Read a saved list, empty when the file does not exist yet"""
+    if not os.path.exists(filename):
+        return []
+    with open(filename, encoding='utf-8') as f:
+        return json.load(f)
 
-        # Count by type and scheme
-        for item in data:
-            item_type = item.get('type', 'Unknown')
-            scheme = item.get('scheme', 'Unknown')
 
-            metadata['types'][item_type] = metadata['types'].get(item_type, 0) + 1
-            metadata['schemes'][scheme] = metadata['schemes'].get(scheme, 0) + 1
+def save_json(data, filename: str):
+    with open(filename, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
 
-        return metadata
 
-    def compare_with_previous(self, current_data: List[Dict]) -> Tuple[List[Dict], List[Dict], List[Dict]]:
-        """Compare current data with previous version to find changes"""
-        previous_file = 'halal_establishments.json'
+def save_csv(data: List[Dict], filename: str):
+    with open(filename, 'w', newline='', encoding='utf-8') as f:
+        writer = csv.DictWriter(f, fieldnames=data[0].keys())
+        writer.writeheader()
+        writer.writerows(data)
 
-        if not os.path.exists(previous_file):
-            logger.info("No previous data found - treating all establishments as new")
-            return current_data, [], []
 
-        try:
-            with open(previous_file, 'r', encoding='utf-8') as f:
-                previous_data = json.load(f)
-        except Exception as e:
-            logger.error(f"Error reading previous data: {e}")
-            return current_data, [], []
+def check_plausible(current: List[Dict], previous: List[Dict], allow_drop: bool = False):
+    """Raise ScrapeError when the new list cannot be right"""
+    if not current:
+        raise ScrapeError("No establishments found")
+    current_keys = {establishment_key(item) for item in current}
+    gone = sum(establishment_key(item) not in current_keys for item in previous)
+    if gone > len(previous) * MAX_DROP and not allow_drop:
+        raise ScrapeError(
+            f"{gone} of {len(previous)} establishments disappeared since the last update. If that is "
+            f"right, run again with --allow-drop (the 'allow_drop' box when starting the workflow by hand)")
 
-        # Create sets of unique identifiers for comparison
-        current_ids = {f"{item['id']}-{item['number']}" for item in current_data}
-        previous_ids = {f"{item['id']}-{item['number']}" for item in previous_data}
 
-        # Create dictionaries for easy lookup
-        current_dict = {f"{item['id']}-{item['number']}": item for item in current_data}
-        previous_dict = {f"{item['id']}-{item['number']}": item for item in previous_data}
+def compare(current: List[Dict], previous: List[Dict]) -> Tuple[List[Dict], List[Dict], List[Dict]]:
+    """Find new, removed and updated establishments"""
+    current_by_key = {establishment_key(item): item for item in current}
+    previous_by_key = {establishment_key(item): item for item in previous}
+    new = [item for key, item in current_by_key.items() if key not in previous_by_key]
+    removed = [item for key, item in previous_by_key.items() if key not in current_by_key]
+    updated = [
+        {'previous': previous_by_key[key], 'current': item}
+        for key, item in current_by_key.items()
+        if key in previous_by_key
+        and any(item[field] != previous_by_key[key][field] for field in ('name', 'address', 'type'))
+    ]
+    return new, removed, updated
 
-        # Find new, removed, and updated establishments
-        new_ids = current_ids - previous_ids
-        removed_ids = previous_ids - current_ids
-        existing_ids = current_ids & previous_ids
 
-        new_establishments = [current_dict[id_] for id_ in new_ids]
-        removed_establishments = [previous_dict[id_] for id_ in removed_ids]
+def create_metadata(data: List[Dict], now: datetime) -> Dict:
+    metadata = {'last_updated': now.isoformat(), 'total_establishments': len(data), 'types': {}, 'schemes': {}}
+    for item in data:
+        for field, counts in (('type', metadata['types']), ('scheme', metadata['schemes'])):
+            counts[item[field]] = counts.get(item[field], 0) + 1
+    return metadata
 
-        # Check for updates in existing establishments
-        updated_establishments = []
-        for id_ in existing_ids:
-            current_item = current_dict[id_]
-            previous_item = previous_dict[id_]
-
-            # Compare key fields (excluding timestamps)
-            if (current_item['name'] != previous_item['name'] or
-                current_item['address'] != previous_item['address'] or
-                current_item['type'] != previous_item['type']):
-                updated_establishments.append({
-                    'previous': previous_item,
-                    'current': current_item
-                })
-
-        logger.info(f"Found {len(new_establishments)} new, {len(removed_establishments)} removed, "
-                   f"{len(updated_establishments)} updated establishments")
-
-        return new_establishments, removed_establishments, updated_establishments
-
-    def save_changelog(self, new_establishments: List[Dict], removed_establishments: List[Dict],
-                      updated_establishments: List[Dict]):
-        """Save changelog of changes"""
-        changelog_entry = {
-            'timestamp': datetime.now().isoformat(),
-            'date': datetime.now().strftime('%Y-%m-%d'),
-            'summary': {
-                'new': len(new_establishments),
-                'removed': len(removed_establishments),
-                'updated': len(updated_establishments)
-            },
-            'changes': {
-                'new': new_establishments,
-                'removed': removed_establishments,
-                'updated': updated_establishments
-            }
-        }
-
-        # Load existing changelog or create new one
-        changelog_file = 'changelog.json'
-        changelog = []
-
-        if os.path.exists(changelog_file):
-            try:
-                with open(changelog_file, 'r', encoding='utf-8') as f:
-                    changelog = json.load(f)
-            except Exception as e:
-                logger.error(f"Error reading changelog: {e}")
-
-        # Add new entry to the beginning
-        changelog.insert(0, changelog_entry)
-
-        # Keep only last 50 entries to prevent file from growing too large
-        changelog = changelog[:50]
-
-        # Save updated changelog
-        with open(changelog_file, 'w', encoding='utf-8') as f:
-            json.dump(changelog, f, indent=2, ensure_ascii=False)
-
-        logger.info(f"Changelog updated with {len(new_establishments)} new, "
-                   f"{len(removed_establishments)} removed, {len(updated_establishments)} updated establishments")
 
 def main():
-    """Main function to run the scraper"""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--allow-drop', action='store_true', help="save even when many establishments disappeared")
+    parser.add_argument('--note', default='', help="text to show with this update in the changelog")
+    args = parser.parse_args()
+
+    # Nothing is written until the scrape is complete and plausible: an error leaves the files as they are.
     scraper = HalalScraper()
+    current = scraper.clean_data(scraper.scrape_all())
+    previous = load_json('halal_establishments.json')
+    check_plausible(current, previous, args.allow_drop)
 
-    # Scrape all data
-    raw_data = scraper.scrape_all()
+    now = datetime.now(SGT)
+    new, removed, updated = compare(current, previous)
+    logger.info(f"{len(new)} new, {len(removed)} removed, {len(updated)} updated establishments")
+    if new or removed or updated:
+        entry = {
+            'timestamp': now.isoformat(),
+            'date': now.strftime('%Y-%m-%d'),
+            'summary': {'new': len(new), 'removed': len(removed), 'updated': len(updated)},
+            'changes': {'new': new, 'removed': removed, 'updated': updated},
+        }
+        if args.note:
+            entry['note'] = args.note
+        # Keep only the last 50 entries to prevent the file from growing too large
+        save_json([entry, *load_json('changelog.json')][:50], 'changelog.json')
 
-    if not raw_data:
-        logger.error("No data scraped. Check if the API is accessible.")
-        # Create empty files so GitHub Actions doesn't fail
-        with open('halal_establishments.json', 'w') as f:
-            json.dump([], f)
-        with open('halal_establishments.csv', 'w') as f:
-            f.write('name,address,type,number,scheme,postal\n')
-        return
+    save_json(current, 'halal_establishments.json')
+    save_csv(current, 'halal_establishments.csv')
+    save_json(create_metadata(current, now), 'metadata.json')
+    logger.info(f"Saved {len(current)} establishments")
 
-    # Clean the data
-    clean_data = scraper.clean_data(raw_data)
-
-    # Compare with previous data to track changes
-    new_establishments, removed_establishments, updated_establishments = scraper.compare_with_previous(clean_data)
-
-    # Save changelog if there are any changes
-    if new_establishments or removed_establishments or updated_establishments:
-        scraper.save_changelog(new_establishments, removed_establishments, updated_establishments)
-    else:
-        logger.info("No changes detected since last update")
-
-    # Save to files
-    scraper.save_to_json(clean_data)
-    scraper.save_to_csv(clean_data)
-
-    # Create and save metadata
-    metadata = scraper.create_metadata(clean_data)
-    with open('metadata.json', 'w', encoding='utf-8') as f:
-        json.dump(metadata, f, indent=2, ensure_ascii=False)
-
-    logger.info("Scraping complete!")
-    logger.info(f"Total establishments: {len(clean_data)}")
-    logger.info(f"Types found: {len(metadata['types'])}")
-    logger.info(f"Schemes found: {len(metadata['schemes'])}")
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (ScrapeError, requests.RequestException) as e:
+        logger.error(f"{e}. The saved data was not changed.")
+        raise SystemExit(1)
