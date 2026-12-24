@@ -110,6 +110,25 @@
             border-color: #3498db;
         }
 
+        .near-me {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        #nearStatus {
+            color: #5f6b6d;
+            font-size: 0.9em;
+        }
+
+        .distance {
+            color: #1e8449;
+            font-size: 0.9em;
+            white-space: nowrap;
+        }
+
         .download-buttons {
             display: flex;
             gap: 10px;
@@ -329,6 +348,11 @@
                 </select>
             </div>
 
+            <div class="near-me">
+                <button type="button" id="nearButton" class="btn btn-success" aria-pressed="false">📍 Near me</button>
+                <span id="nearStatus" role="status"></span>
+            </div>
+
             <div class="download-buttons">
                 <a href="halal_establishments.csv" class="btn btn-success" download>📊 Download CSV</a>
                 <a href="halal_establishments.json" class="btn btn-primary" download>📋 Download JSON</a>
@@ -356,6 +380,8 @@
         </div>
 
         <div class="pagination" id="pagination" style="display: none;"></div>
+
+        <p class="notice" style="text-align: center;">Locations © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
     </div>
 
     <script>
@@ -363,6 +389,7 @@
         let filteredEstablishments = [];
         let currentPage = 1;
         const itemsPerPage = 50;
+        let distances = null; // Map from postal code to km while "Near me" is on
 
         // The data comes from another site: show it as text, never as HTML
         function escapeHtml(value) {
@@ -433,6 +460,57 @@
                 });
         }
 
+        // Straight-line distance in km between two [latitude, longitude] points
+        function distanceKm([lat1, lon1], [lat2, lon2]) {
+            const rad = Math.PI / 180;
+            const h = Math.sin((lat2 - lat1) * rad / 2) ** 2 +
+                Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin((lon2 - lon1) * rad / 2) ** 2;
+            return 2 * 6371 * Math.asin(Math.sqrt(h));
+        }
+
+        function distanceHtml(establishment) {
+            const km = distances?.get(establishment.postal);
+            if (km === undefined) return '';
+            const text = km < 1 ? `${Math.round(km * 100) * 10} m` : `${km.toFixed(1)} km`;
+            return ` <span class="distance">📍 ${text}</span>`;
+        }
+
+        // Sort by distance from the visitor, or back to the normal order
+        async function toggleNearMe() {
+            const button = document.getElementById('nearButton');
+            const status = document.getElementById('nearStatus');
+
+            if (distances) {
+                distances = null;
+                status.textContent = '';
+            } else {
+                button.disabled = true;
+                status.textContent = 'Finding your location...';
+                try {
+                    const position = await new Promise((resolve, reject) =>
+                        navigator.geolocation.getCurrentPosition(resolve, reject, { timeout: 15000, maximumAge: 60000 }));
+                    const response = await fetch('postal_locations.json');
+                    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                    const here = [position.coords.latitude, position.coords.longitude];
+                    distances = new Map(Object.entries(await response.json())
+                        .map(([postal, point]) => [postal, distanceKm(here, point)]));
+                    const unknown = allEstablishments.filter(e => !distances.has(e.postal)).length;
+                    status.textContent = `Nearest first, in a straight line. Your location stays on your device. ` +
+                        `${unknown.toLocaleString()} places without a known location are listed last.`;
+                } catch (error) {
+                    console.error('Near me failed:', error);
+                    status.textContent = error.code === 1
+                        ? 'Allow location access in your browser to use this.'
+                        : 'Could not find your location. Please try again.';
+                }
+                button.disabled = false;
+            }
+
+            button.setAttribute('aria-pressed', String(!!distances));
+            button.textContent = distances ? '✕ Stop sorting by distance' : '📍 Near me';
+            filterData();
+        }
+
         // Filter data
         function filterData() {
             const searchTerm = document.getElementById('searchInput').value.toLowerCase();
@@ -447,6 +525,11 @@
 
                 return matchesSearch && matchesType && matchesScheme;
             });
+
+            if (distances) {
+                const distance = est => distances.get(est.postal) ?? Number.MAX_VALUE;
+                filteredEstablishments.sort((a, b) => distance(a) - distance(b));
+            }
 
             currentPage = 1;
             displayTable();
@@ -466,7 +549,7 @@
                 const row = document.createElement('tr');
                 row.innerHTML = `
                     <td><strong>${escapeHtml(establishment.name)}</strong></td>
-                    <td>${escapeHtml(establishment.address)}</td>
+                    <td>${escapeHtml(establishment.address)}${distanceHtml(establishment)}</td>
                     <td><span class="type-badge">${escapeHtml(establishment.type)}</span></td>
                     <td>${escapeHtml(establishment.number)}</td>
                     <td>${escapeHtml(establishment.scheme)}</td>
@@ -485,7 +568,7 @@
                     <div class="mobile-card-header">${escapeHtml(establishment.name)}</div>
                     <div class="mobile-card-row">
                         <span class="mobile-card-label">Address:</span>
-                        <span class="mobile-card-value">${escapeHtml(establishment.address)}</span>
+                        <span class="mobile-card-value">${escapeHtml(establishment.address)}${distanceHtml(establishment)}</span>
                     </div>
                     <div class="mobile-card-row">
                         <span class="mobile-card-label">Type:</span>
@@ -546,6 +629,8 @@
         document.getElementById('searchInput').addEventListener('input', filterData);
         document.getElementById('typeFilter').addEventListener('change', filterData);
         document.getElementById('schemeFilter').addEventListener('change', filterData);
+
+        document.getElementById('nearButton').addEventListener('click', toggleNearMe);
 
         // Load data on page load
         loadData();

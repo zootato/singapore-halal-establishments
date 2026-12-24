@@ -50,6 +50,11 @@ jobs:
         if [ "$ALLOW_DROP" = "true" ]; then args+=(--allow-drop); fi
         python scrape_halal.py "${args[@]}"
 
+    # Once a week is enough: new places are mostly in buildings that already have a location
+    - name: Update locations
+      continue-on-error: true
+      run: if [ "$(date +%u)" = 7 ]; then python update_locations.py; fi
+
     - name: Update README with stats
       run: |
         TOTAL=$(python -c "import json; print(json.load(open('metadata.json'))['total_establishments'])")
@@ -61,7 +66,7 @@ jobs:
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add halal_establishments.csv halal_establishments.json metadata.json changelog.json README.md
+        git add halal_establishments.csv halal_establishments.json metadata.json changelog.json postal_locations.json README.md
         git diff --cached --quiet && exit 0
         git commit -m "Update halal establishments data - $(date '+%Y-%m-%d %H:%M:%S SGT')"
         git push

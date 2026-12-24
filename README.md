@@ -40,6 +40,10 @@ This repository updates every morning (Singapore Time) using GitHub Actions:
 }
 ```
 
+### Locations
+
+[postal_locations.json](postal_locations.json) maps postal codes to `[latitude, longitude]`. It covers most but not all of them and is updated weekly. The coordinates are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
+
 ## 🛠 API Usage
 
 ### Direct CSV Access
@@ -89,6 +93,7 @@ const results = establishments.filter(est =>
 The included web interface provides:
 
 - **Live Search**: Filter by name or address
+- **Near Me**: Sort by distance from you. Your location stays on your device
 - **Category Filters**: Filter by establishment type and certification scheme
 - **Responsive Design**: Works on desktop and mobile
 - **Pagination**: Easy browsing of large dataset
