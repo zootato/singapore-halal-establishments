@@ -2,6 +2,8 @@
 
 Automated daily-updated database of halal-certified establishments in Singapore from MUIS (Majlis Ugama Islam Singapura).
 
+**Unofficial:** this project is not run or endorsed by MUIS. Always check the [MUIS directory](https://halal.muis.gov.sg/halal/establishments) before you rely on a listing.
+
 ## 📊 Data Access
 
 - **CSV**: [halal_establishments.csv](halal_establishments.csv) - Direct download
