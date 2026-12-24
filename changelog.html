@@ -119,6 +119,10 @@
             padding: 20px;
         }
 
+        .changelog-note {
+            margin-bottom: 20px;
+        }
+
         .change-section {
             margin-bottom: 25px;
         }
@@ -273,6 +277,13 @@
     </div>
 
     <script>
+        // The data comes from another site: show it as text, never as HTML
+        function escapeHtml(value) {
+            const div = document.createElement('div');
+            div.textContent = value ?? '';
+            return div.innerHTML;
+        }
+
         async function loadChangelog() {
             try {
                 const response = await fetch('changelog.json');
@@ -291,7 +302,7 @@
                 console.error('Error loading changelog:', error);
                 document.getElementById('loadingMessage').innerHTML = `
                     <div class="error">
-                        <strong>Error loading changelog:</strong> ${error.message}
+                        <strong>Error loading changelog:</strong> ${escapeHtml(error.message)}
                         <br><br>
                         This might be the first run - changelog will be available after the first automated update.
                     </div>
@@ -349,6 +360,7 @@
                     </div>
                 </div>
                 <div class="changelog-content">
+                    ${entry.note ? `<p class="changelog-note">${escapeHtml(entry.note)}</p>` : ''}
                     ${createChangeSection('New Establishments', entry.changes.new, 'new')}
                     ${createChangeSection('Removed Establishments', entry.changes.removed, 'removed')}
                     ${createUpdateSection('Updated Establishments', entry.changes.updated)}
@@ -373,11 +385,11 @@
                     <div class="establishment-list">
                         ${establishments.map(est => `
                             <div class="establishment-item ${type}">
-                                <div class="establishment-name">${est.name}</div>
+                                <div class="establishment-name">${escapeHtml(est.name)}</div>
                                 <div class="establishment-details">
-                                    <div class="establishment-address">${est.address}</div>
-                                    <span class="establishment-type">${est.type}</span>
-                                    <span class="establishment-type">${est.number}</span>
+                                    <div class="establishment-address">${escapeHtml(est.address)}</div>
+                                    <span class="establishment-type">${escapeHtml(est.type)}</span>
+                                    <span class="establishment-type">${escapeHtml(est.number)}</span>
                                 </div>
                             </div>
                         `).join('')}
@@ -398,11 +410,11 @@
                     <div class="establishment-list">
                         ${updates.map(update => `
                             <div class="establishment-item updated">
-                                <div class="establishment-name">${update.current.name}</div>
+                                <div class="establishment-name">${escapeHtml(update.current.name)}</div>
                                 <div class="establishment-details">
-                                    <div class="establishment-address">${update.current.address}</div>
-                                    <span class="establishment-type">${update.current.type}</span>
-                                    <span class="establishment-type">${update.current.number}</span>
+                                    <div class="establishment-address">${escapeHtml(update.current.address)}</div>
+                                    <span class="establishment-type">${escapeHtml(update.current.type)}</span>
+                                    <span class="establishment-type">${escapeHtml(update.current.number)}</span>
                                 </div>
                                 ${createUpdateDetails(update)}
                             </div>
@@ -419,8 +431,8 @@
                 changes.push(`
                     <div class="update-field">
                         <span class="field-label">Name:</span>
-                        <span class="field-old">${update.previous.name}</span> →
-                        <span class="field-new">${update.current.name}</span>
+                        <span class="field-old">${escapeHtml(update.previous.name)}</span> →
+                        <span class="field-new">${escapeHtml(update.current.name)}</span>
                     </div>
                 `);
             }
@@ -429,8 +441,8 @@
                 changes.push(`
                     <div class="update-field">
                         <span class="field-label">Address:</span>
-                        <span class="field-old">${update.previous.address}</span> →
-                        <span class="field-new">${update.current.address}</span>
+                        <span class="field-old">${escapeHtml(update.previous.address)}</span> →
+                        <span class="field-new">${escapeHtml(update.current.address)}</span>
                     </div>
                 `);
             }
@@ -439,8 +451,8 @@
                 changes.push(`
                     <div class="update-field">
                         <span class="field-label">Type:</span>
-                        <span class="field-old">${update.previous.type}</span> →
-                        <span class="field-new">${update.current.type}</span>
+                        <span class="field-old">${escapeHtml(update.previous.type)}</span> →
+                        <span class="field-new">${escapeHtml(update.current.type)}</span>
                     </div>
                 `);
             }
