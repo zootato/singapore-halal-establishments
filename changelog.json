@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-24T02:35:19.999297",
+    "date": "2026-12-24",
+    "summary": {
+      "new": 1,
+      "removed": 0,
+      "updated": 0
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "JING",
+          "address": "11 TANJONG KATONG ROAD 02-19/20 KINEX 437157",
+          "type": "Restaurant",
+          "number": "EERT26110000114",
+          "scheme": "Eating Establishment",
+          "id": "80abd96b-41e4-4ae5-ab6a-da8f2431e4ec",
+          "postal": "437157"
+        }
+      ],
+      "removed": [],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-23T02:11:43.567887",
     "date": "2026-12-23",
     "summary": {
@@ -13227,57 +13251,6 @@
           "postal": "520419"
         }
       ],
-      "updated": []
-    }
-  },
-  {
-    "timestamp": "2026-10-23T00:38:01.914689",
-    "date": "2026-10-23",
-    "summary": {
-      "new": 4,
-      "removed": 0,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "MALAY STALL (S4 & S5) @EAGLE (MNGD BY PRO*3 INSTITUTIONAL CTRG PL)",
-          "address": "51 CALSHOT ROAD #02-00 ENGINE OVERHAUL COMPLEX 509927",
-          "type": "Staff Canteen",
-          "number": "EESC20240000800",
-          "scheme": "Eating Establishment",
-          "id": "a0317bce-ccf3-42d5-830d-609ee262dec6",
-          "postal": "509927"
-        },
-        {
-          "name": "Monster Western",
-          "address": "1 HARBOURFRONT WALK #03-01 VIVOCITY, Stall 13 @ Food Republic 098585",
-          "type": "Hawker",
-          "number": "EEHK26100000088",
-          "scheme": "Eating Establishment",
-          "id": "82f4a80a-99a8-43df-b711-4fe91e5b3a34",
-          "postal": "098585"
-        },
-        {
-          "name": "Staff Canteen Stall @ Nestle (Mngd By The Wok People)",
-          "address": "50 International Road 619625",
-          "type": "Staff Canteen",
-          "number": "EEFN21090012539",
-          "scheme": "Eating Establishment",
-          "id": "ce9c9714-ee0c-46fc-a05b-bd64549cbf2c",
-          "postal": "619625"
-        },
-        {
-          "name": "Krispi Chinese Roti . Dumpling",
-          "address": "1 JURONG WEST CENTRAL 2 Stall 14, Bagus #B1-42, #B1-43, #B1-44 JURONG POINT 648886",
-          "type": "Hawker",
-          "number": "EEHK26100000118",
-          "scheme": "Eating Establishment",
-          "id": "f5cb390b-6f6b-49d4-8e23-e687148e46af",
-          "postal": "648886"
-        }
-      ],
-      "removed": [],
       "updated": []
     }
   }
