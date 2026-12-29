@@ -4995,6 +4995,15 @@
     "postal": "308433"
   },
   {
+    "name": "BUTTER BEAN",
+    "address": "53 Ang Mo Kio avenue 3 #B2-40 AMK HUB 569933",
+    "type": "Halal Section",
+    "number": "EEHS26120000084",
+    "scheme": "Eating Establishment",
+    "id": "7d36eb8a-552e-4dde-82a4-acc10df2d122",
+    "postal": "569933"
+  },
+  {
     "name": "BUTTER PEOPLE GROUP PTE LTD",
     "address": "9 CHIN BEE DRIVE #04-05 INNOVATE 360 619860",
     "type": "Central Kitchen",
@@ -5289,6 +5298,15 @@
     "number": "FPCA26070000057",
     "scheme": "Food Preparation Area",
     "id": "83ed610f-16fa-4230-a910-df6e93ba2fbb",
+    "postal": "819664"
+  },
+  {
+    "name": "CAMELLIA BALLROOM KITCHEN @ CROWNE PLAZA HOTEL",
+    "address": "75 AIRPORT BOULEVARD #02 CROWNE PLAZA CHANGI AIRPORT 819664",
+    "type": "Catering Company",
+    "number": "FPCA26120000082",
+    "scheme": "Food Preparation Area",
+    "id": "16a82fbe-75e3-4260-8941-6d3766bf28a2",
     "postal": "819664"
   },
   {
@@ -6838,6 +6856,15 @@
     "scheme": "Eating Establishment",
     "id": "f83770ff-fb31-4cfa-96b0-2d41995cc111",
     "postal": "819643"
+  },
+  {
+    "name": "CLOUTEA",
+    "address": "1 RAFFLES PLACE #B1-38 ONE RAFFLES PLACE 048616",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB26120000078",
+    "scheme": "Eating Establishment",
+    "id": "3057f896-81e7-4bcc-8238-30a763bcff74",
+    "postal": "048616"
   },
   {
     "name": "Club B2 Cafe@ Marriott Tang Plaza Hotel (Mngd by The Wok People)",

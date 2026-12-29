@@ -1,5 +1,47 @@
 [
   {
+    "timestamp": "2026-12-29T12:24:46.093408+08:00",
+    "date": "2026-12-29",
+    "summary": {
+      "new": 3,
+      "removed": 0,
+      "updated": 0
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "BUTTER BEAN",
+          "address": "53 Ang Mo Kio avenue 3 #B2-40 AMK HUB 569933",
+          "type": "Halal Section",
+          "number": "EEHS26120000084",
+          "scheme": "Eating Establishment",
+          "id": "7d36eb8a-552e-4dde-82a4-acc10df2d122",
+          "postal": "569933"
+        },
+        {
+          "name": "CAMELLIA BALLROOM KITCHEN @ CROWNE PLAZA HOTEL",
+          "address": "75 AIRPORT BOULEVARD #02 CROWNE PLAZA CHANGI AIRPORT 819664",
+          "type": "Catering Company",
+          "number": "FPCA26120000082",
+          "scheme": "Food Preparation Area",
+          "id": "16a82fbe-75e3-4260-8941-6d3766bf28a2",
+          "postal": "819664"
+        },
+        {
+          "name": "CLOUTEA",
+          "address": "1 RAFFLES PLACE #B1-38 ONE RAFFLES PLACE 048616",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26120000078",
+          "scheme": "Eating Establishment",
+          "id": "3057f896-81e7-4bcc-8238-30a763bcff74",
+          "postal": "048616"
+        }
+      ],
+      "removed": [],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-25T07:42:25.547592+08:00",
     "date": "2026-12-25",
     "summary": {
@@ -18365,40 +18407,6 @@
           "scheme": "Eating Establishment",
           "id": "d26ef0bb-762d-448c-a550-7374d18dc917",
           "postal": "688236"
-        }
-      ],
-      "updated": []
-    }
-  },
-  {
-    "timestamp": "2026-10-25T00:20:21.343019",
-    "date": "2026-10-25",
-    "summary": {
-      "new": 1,
-      "removed": 1,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "The Arena @ Singapore Sports School (Mngd by Compass Group)",
-          "address": "1 CHAMPIONS WAY #02-50 Singapore Sports School 737913",
-          "type": "Catering Company",
-          "number": "FPCA26100000123",
-          "scheme": "Food Preparation Area",
-          "id": "ec319ee1-0242-48ef-934d-87f3d6e7e85f",
-          "postal": "737913"
-        }
-      ],
-      "removed": [
-        {
-          "name": "CRAVE",
-          "address": "6 RAFFLES BOULEVARD #02-233 MARINA SQUARE 039594",
-          "type": "Restaurant",
-          "number": "EERT20240000169",
-          "scheme": "Eating Establishment",
-          "id": "7253e58b-8a56-49a4-ac1a-7ab6232d8b2b",
-          "postal": "039594"
         }
       ],
       "updated": []
