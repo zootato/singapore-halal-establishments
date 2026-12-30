@@ -1,5 +1,110 @@
 [
   {
+    "timestamp": "2026-12-30T10:47:33.442267+08:00",
+    "date": "2026-12-30",
+    "summary": {
+      "new": 10,
+      "removed": 0,
+      "updated": 0
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "EDITH PATISSERIE",
+          "address": "1 MAJU AVENUE #01-24 MYVILLAGE AT SERANGOON GARDEN 556679",
+          "type": "Restaurant",
+          "number": "EERT26120000064",
+          "scheme": "Eating Establishment",
+          "id": "fa5b0bd5-4506-4b60-ada6-efd7340fcc97",
+          "postal": "556679"
+        },
+        {
+          "name": "EDITH PATISSERIE",
+          "address": "112 EAST COAST ROAD #B1-30 I12 KATONG 428802",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26120000063",
+          "scheme": "Eating Establishment",
+          "id": "fa5b0bd5-4506-4b60-ada6-efd7340fcc97",
+          "postal": "428802"
+        },
+        {
+          "name": "Edith Patisserie Cake Bar",
+          "address": "9 PENANG ROAD #01-06 PARK MALL 238459",
+          "type": "Restaurant",
+          "number": "EERT26120000062",
+          "scheme": "Eating Establishment",
+          "id": "a06efee7-f0d6-477d-a332-5ec3493d7c48",
+          "postal": "238459"
+        },
+        {
+          "name": "HEI SIGNATURE CATERING",
+          "address": "28 TAI SENG STREET #04-01 SAKAE BUILDING 534106",
+          "type": "Catering Company",
+          "number": "FPCA26020000043",
+          "scheme": "Food Preparation Area",
+          "id": "44ef4462-3836-4d55-9067-69482c8aeb32",
+          "postal": "534106"
+        },
+        {
+          "name": "HEI SUSHI",
+          "address": "1 PASIR RIS CLOSE #02-334 E!Hub Downtown East 519599",
+          "type": "Restaurant",
+          "number": "EERT25100000035",
+          "scheme": "Eating Establishment",
+          "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+          "postal": "519599"
+        },
+        {
+          "name": "HEI SUSHI",
+          "address": "2 JURONG EAST STREET 21 #01-K10 IMM BUILDING 609601",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB25100000038",
+          "scheme": "Eating Establishment",
+          "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+          "postal": "609601"
+        },
+        {
+          "name": "HEI SUSHI",
+          "address": "28 TAI SENG STREET #01-02 SAKAE BUILDING 534106",
+          "type": "Restaurant",
+          "number": "EERT25100000036",
+          "scheme": "Eating Establishment",
+          "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+          "postal": "534106"
+        },
+        {
+          "name": "HEI SUSHI",
+          "address": "28 TAI SENG STREET #04-01 SAKAE BUILDING 534106",
+          "type": "Catering Company",
+          "number": "FPCA25100000033",
+          "scheme": "Food Preparation Area",
+          "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+          "postal": "534106"
+        },
+        {
+          "name": "HEI SUSHI",
+          "address": "604 SEMBAWANG ROAD #01-22-23 SEMBAWANG SHOPPING CENTRE 758459",
+          "type": "Restaurant",
+          "number": "EERT25100000034",
+          "scheme": "Eating Establishment",
+          "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+          "postal": "758459"
+        },
+        {
+          "name": "HEI SUSHI",
+          "address": "900 SOUTH WOODLANDS DRIVE #01-04 WOODLANDS CIVIC CENTRE 730900",
+          "type": "Restaurant",
+          "number": "EERT25100000037",
+          "scheme": "Eating Establishment",
+          "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+          "postal": "730900"
+        }
+      ],
+      "removed": [],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-29T12:24:46.093408+08:00",
     "date": "2026-12-29",
     "summary": {
@@ -18304,112 +18409,6 @@
           }
         }
       ]
-    }
-  },
-  {
-    "timestamp": "2026-10-27T01:29:36.731163",
-    "date": "2026-10-27",
-    "summary": {
-      "new": 5,
-      "removed": 5,
-      "updated": 0
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "Kitchen Solutions Pte. Ltd.",
-          "address": "33 TUAS BAY WALK LEVEL 1, MAGAZINE & LEVEL 2 WESTVIEW FOOD FACTORY 637130",
-          "type": "Catering Company",
-          "number": "FPCA26100000127",
-          "scheme": "Food Preparation Area",
-          "id": "7d553c5d-3564-4ec8-aff6-e27e6a37c8ee",
-          "postal": "637130"
-        },
-        {
-          "name": "NASI CAMPUR",
-          "address": "5 HOSPITAL DRIVE LEVEL 2 MR1 NATIONAL HEART CENTRE OF SINGAPORE, Bagus 169609",
-          "type": "Hawker",
-          "number": "EEHK26100000059",
-          "scheme": "Eating Establishment",
-          "id": "c164c269-e3d9-4113-8693-e3d186c7ef5b",
-          "postal": "169609"
-        },
-        {
-          "name": "WONG WONG CRISPY CURRY PUFF",
-          "address": "51 OLD AIRPORT ROAD #01-126 OLD AIRPORT ROAD HAWKERS' CENTRE 390051",
-          "type": "Hawker",
-          "number": "EEHK20250000867",
-          "scheme": "Eating Establishment",
-          "id": "00fde22a-2151-47ec-92ac-4db5b3b55eed",
-          "postal": "390051"
-        },
-        {
-          "name": "Aishwarya Kitchen (S2) @ Adi Foods",
-          "address": "180 WOODLANDS INDUSTRIAL PARK E5 #01-01 WOODLANDS AUTO HUB, STALL 2 757512",
-          "type": "Hawker",
-          "number": "EEHN21100012688",
-          "scheme": "Eating Establishment",
-          "id": "e3e6339f-2dc4-40cc-b8a7-80d315beebd3",
-          "postal": "757512"
-        },
-        {
-          "name": "CHICKEN RICE",
-          "address": "5 HOSPITAL DRIVE #02-01 NATIONAL HEART CENTRE SINGAPORE, S3 @ BAGUS 169609",
-          "type": "Hawker",
-          "number": "EEHK26100000060",
-          "scheme": "Eating Establishment",
-          "id": "7e2cfcd5-ae1e-4d6c-b73f-6e2c5a2efa7b",
-          "postal": "169609"
-        }
-      ],
-      "removed": [
-        {
-          "name": "MR BEAN",
-          "address": "1 BUKIT BATOK CENTRAL LINK #01-07A WEST MALL 658713",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20220000215",
-          "scheme": "Eating Establishment",
-          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
-          "postal": "658713"
-        },
-        {
-          "name": "Sanook Kitchen",
-          "address": "1 HARBOURFRONT WALK #B2-23C VIVO CITY 098585",
-          "type": "Restaurant",
-          "number": "EERT20220000545",
-          "scheme": "Eating Establishment",
-          "id": "35fc820b-7762-4fa0-ab5e-7c545a3c9c54",
-          "postal": "098585"
-        },
-        {
-          "name": "PRIMADELI",
-          "address": "10 EUNOS ROAD 8 #B1-164 SINGAPORE POST CENTRE 408600",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20250000742",
-          "scheme": "Eating Establishment",
-          "id": "b865b2c7-fef4-4a90-823a-e1fd0f138e96",
-          "postal": "408600"
-        },
-        {
-          "name": "PRIMADELI",
-          "address": "1 PASIR RIS CENTRAL STREET 3 #B1-K15 WHITE SANDS 518457",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20250000751",
-          "scheme": "Eating Establishment",
-          "id": "b865b2c7-fef4-4a90-823a-e1fd0f138e96",
-          "postal": "518457"
-        },
-        {
-          "name": "Tuan Yuan Chicken Rice",
-          "address": "1 CHOA CHU KANG GROVE #02-01 ITE COLLEGE WEST, Stall 9, Food Fest 688236",
-          "type": "Hawker",
-          "number": "EEHK26080000042",
-          "scheme": "Eating Establishment",
-          "id": "d26ef0bb-762d-448c-a550-7374d18dc917",
-          "postal": "688236"
-        }
-      ],
-      "updated": []
     }
   }
 ]

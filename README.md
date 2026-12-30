@@ -12,8 +12,8 @@ Automated daily-updated database of halal-certified establishments in Singapore 
 
 ## 📈 Statistics
 
-- **Total Establishments**: 4748
-- **Last Updated**: 2026-12-29
+- **Total Establishments**: 4758
+- **Last Updated**: 2026-12-30
 - **Data Source**: [MUIS Halal Directory](https://halal.muis.gov.sg/halal/establishments)
 
 ## 🔄 Automated Updates

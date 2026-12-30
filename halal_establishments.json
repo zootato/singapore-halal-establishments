@@ -9990,6 +9990,33 @@
     "postal": "619629"
   },
   {
+    "name": "EDITH PATISSERIE",
+    "address": "1 MAJU AVENUE #01-24 MYVILLAGE AT SERANGOON GARDEN 556679",
+    "type": "Restaurant",
+    "number": "EERT26120000064",
+    "scheme": "Eating Establishment",
+    "id": "fa5b0bd5-4506-4b60-ada6-efd7340fcc97",
+    "postal": "556679"
+  },
+  {
+    "name": "EDITH PATISSERIE",
+    "address": "112 EAST COAST ROAD #B1-30 I12 KATONG 428802",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB26120000063",
+    "scheme": "Eating Establishment",
+    "id": "fa5b0bd5-4506-4b60-ada6-efd7340fcc97",
+    "postal": "428802"
+  },
+  {
+    "name": "Edith Patisserie Cake Bar",
+    "address": "9 PENANG ROAD #01-06 PARK MALL 238459",
+    "type": "Restaurant",
+    "number": "EERT26120000062",
+    "scheme": "Eating Establishment",
+    "id": "a06efee7-f0d6-477d-a332-5ec3493d7c48",
+    "postal": "238459"
+  },
+  {
     "name": "EDMOND CHICKEN RICE",
     "address": "11 TELOK BLANGAH CRESCENT #01-110 090011",
     "type": "Hawker",
@@ -13570,6 +13597,69 @@
     "scheme": "Eating Establishment",
     "id": "f1c6eecf-4e4e-4ee1-acba-c4c4b78312b8",
     "postal": "529509"
+  },
+  {
+    "name": "HEI SIGNATURE CATERING",
+    "address": "28 TAI SENG STREET #04-01 SAKAE BUILDING 534106",
+    "type": "Catering Company",
+    "number": "FPCA26020000043",
+    "scheme": "Food Preparation Area",
+    "id": "44ef4462-3836-4d55-9067-69482c8aeb32",
+    "postal": "534106"
+  },
+  {
+    "name": "HEI SUSHI",
+    "address": "1 PASIR RIS CLOSE #02-334 E!Hub Downtown East 519599",
+    "type": "Restaurant",
+    "number": "EERT25100000035",
+    "scheme": "Eating Establishment",
+    "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+    "postal": "519599"
+  },
+  {
+    "name": "HEI SUSHI",
+    "address": "2 JURONG EAST STREET 21 #01-K10 IMM BUILDING 609601",
+    "type": "Snack Bar / Bakery",
+    "number": "EESB25100000038",
+    "scheme": "Eating Establishment",
+    "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+    "postal": "609601"
+  },
+  {
+    "name": "HEI SUSHI",
+    "address": "28 TAI SENG STREET #01-02 SAKAE BUILDING 534106",
+    "type": "Restaurant",
+    "number": "EERT25100000036",
+    "scheme": "Eating Establishment",
+    "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+    "postal": "534106"
+  },
+  {
+    "name": "HEI SUSHI",
+    "address": "28 TAI SENG STREET #04-01 SAKAE BUILDING 534106",
+    "type": "Catering Company",
+    "number": "FPCA25100000033",
+    "scheme": "Food Preparation Area",
+    "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+    "postal": "534106"
+  },
+  {
+    "name": "HEI SUSHI",
+    "address": "604 SEMBAWANG ROAD #01-22-23 SEMBAWANG SHOPPING CENTRE 758459",
+    "type": "Restaurant",
+    "number": "EERT25100000034",
+    "scheme": "Eating Establishment",
+    "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+    "postal": "758459"
+  },
+  {
+    "name": "HEI SUSHI",
+    "address": "900 SOUTH WOODLANDS DRIVE #01-04 WOODLANDS CIVIC CENTRE 730900",
+    "type": "Restaurant",
+    "number": "EERT25100000037",
+    "scheme": "Eating Establishment",
+    "id": "ea7b9721-6c1e-4e4d-9b9b-d81839264558",
+    "postal": "730900"
   },
   {
     "name": "Hello(MR3) @ Mei De Coffeeshop 279 Bukit Batok",
