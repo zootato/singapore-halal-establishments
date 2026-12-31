@@ -1,5 +1,1740 @@
 [
   {
+    "timestamp": "2026-12-31T10:34:38.618358+08:00",
+    "date": "2026-12-31",
+    "summary": {
+      "new": 4,
+      "removed": 187,
+      "updated": 0
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "ABANG GEMUK",
+          "address": "279 SENGKANG EAST AVENUE #01-01 COMPASSVALE ANCILLA, Stall 3 @ FOODHUB 540279",
+          "type": "Hawker",
+          "number": "EEHK26110000048",
+          "scheme": "Eating Establishment",
+          "id": "6f49f8c4-4fa7-4efc-a2b9-b6cb1fa05d08",
+          "postal": "540279"
+        },
+        {
+          "name": "Encik Tan",
+          "address": "11 TANJONG KATONG ROAD 01-50, 01-51 KINEX 437157",
+          "type": "Restaurant",
+          "number": "EERT26120000079",
+          "scheme": "Eating Establishment",
+          "id": "008ded89-78a7-4d68-8a1e-8fdc67f56423",
+          "postal": "437157"
+        },
+        {
+          "name": "Encik Tan",
+          "address": "205 HOUGANG STREET 21 #01-08 HEARTLAND MALL-KOVAN 530205",
+          "type": "Restaurant",
+          "number": "EERT26120000085",
+          "scheme": "Eating Establishment",
+          "id": "008ded89-78a7-4d68-8a1e-8fdc67f56423",
+          "postal": "530205"
+        },
+        {
+          "name": "Halal Preparation Area @ Giant",
+          "address": "21 TAMPINES NORTH DRIVE 2 GIANT 528765",
+          "type": "Central Kitchen",
+          "number": "FPCK26120000113",
+          "scheme": "Food Preparation Area",
+          "id": "8cb337b7-8f29-4dfd-a379-fd923ae65ff3",
+          "postal": "528765"
+        }
+      ],
+      "removed": [
+        {
+          "name": "Aladdin Lanzhou Beef Noodles",
+          "address": "200 JALAN SULTAN #01-07 JUBILEE ASSEMBLY 199018",
+          "type": "Restaurant",
+          "number": "EERT25120000108",
+          "scheme": "Eating Establishment",
+          "id": "695d10af-ff34-4312-8d8c-605aef6c8ae9",
+          "postal": "199018"
+        },
+        {
+          "name": "Ameerah Restaurant",
+          "address": "306 WOODLANDS STREET 31 #01-41 FUCHUN NEIGHBOURHOOD CENTRE 730306",
+          "type": "Restaurant",
+          "number": "EERT25120000062",
+          "scheme": "Eating Establishment",
+          "id": "53f639bb-55d2-488d-a11b-ad341f92ef27",
+          "postal": "730306"
+        },
+        {
+          "name": "Ampang Yong Tau Foo",
+          "address": "1 HARBOURFRONT WALK #B2-40 VIVOCITY, Stall 19, Kopitiam Food Hall 098585",
+          "type": "Hawker",
+          "number": "EEHK26080000045",
+          "scheme": "Eating Establishment",
+          "id": "ac004075-5f44-4091-8917-4f36da74b4b7",
+          "postal": "098585"
+        },
+        {
+          "name": "Ampang Yong Tau Foo",
+          "address": "1 JURONG WEST CENTRAL 2 B1-42,43,44 CANTINE JURONG POINT, Stall 8 648886",
+          "type": "Hawker",
+          "number": "EEHK25120000084",
+          "scheme": "Eating Establishment",
+          "id": "ac004075-5f44-4091-8917-4f36da74b4b7",
+          "postal": "648886"
+        },
+        {
+          "name": "Ampang Yong Tau Foo",
+          "address": "418 NORTHSHORE DRIVE Stall 4 #02-07-09 CANTINE NORTHSHORE PLAZA II 820418",
+          "type": "Hawker",
+          "number": "EEHK26010000145",
+          "scheme": "Eating Establishment",
+          "id": "ac004075-5f44-4091-8917-4f36da74b4b7",
+          "postal": "820418"
+        },
+        {
+          "name": "Ampang Yong Tau Foo & Beef Noodle (S8) @ Kopitiam T3",
+          "address": "65 AIRPORT BOULEVARD #B2-03 CHANGI AIRPORT TERMINAL 3, Stall 8 819663",
+          "type": "Hawker",
+          "number": "EEHK20250000277",
+          "scheme": "Eating Establishment",
+          "id": "bdecf2f5-a032-4428-9cf2-8c0b0c98295f",
+          "postal": "819663"
+        },
+        {
+          "name": "Ampang Yong Tau Foo (S1) @ Koufu SGH",
+          "address": "1 HOSPITAL CRESCENT SINGAPORE GENERAL HOSPITAL (BLOCK 6), STALL 1 169608",
+          "type": "Hawker",
+          "number": "EEHK20240000852",
+          "scheme": "Eating Establishment",
+          "id": "d8ea78ff-8829-44ec-b13f-d4619a8ea441",
+          "postal": "169608"
+        },
+        {
+          "name": "Ampang Yong Tau Foo (S1) @ Koufu SKGH",
+          "address": "1 ANCHORVALE STREET #01-21 SENGKANG COMMUNITY HOSPITAL, Stall 1 544835",
+          "type": "Hawker",
+          "number": "EEHK20250000210",
+          "scheme": "Eating Establishment",
+          "id": "f58219c7-e751-44cc-9d27-e3680f73cb9f",
+          "postal": "544835"
+        },
+        {
+          "name": "Ampang Yong Tau Foo (S12) @Cantine Pasir Ris Mall",
+          "address": "7 PASIR RIS CENTRAL #b2-17, stall 12 519612",
+          "type": "Hawker",
+          "number": "EEHK20240000851",
+          "scheme": "Eating Establishment",
+          "id": "a3bb6476-1c7d-4c47-a415-d6b81246d9b8",
+          "postal": "519612"
+        },
+        {
+          "name": "Ampang Yong Tau Foo (S2) @ Cantine Paya Lebar Square",
+          "address": "60 PAYA LEBAR ROAD #B1-51 PAYA LEBAR SQUARE, Stall 2 409051",
+          "type": "Hawker",
+          "number": "EEHK20240000853",
+          "scheme": "Eating Establishment",
+          "id": "fb8fb028-7ebe-42d6-8e52-550e9026a087",
+          "postal": "409051"
+        },
+        {
+          "name": "Ampang Yong Tau Foo (S4) @ Cookhouse by Koufu White Sands.",
+          "address": "1 PASIR RIS CENTRAL STREET 3 #03-01, Stall 4 518457",
+          "type": "Hawker",
+          "number": "EEHK20240000855",
+          "scheme": "Eating Establishment",
+          "id": "2e5c7a19-9552-4944-aeea-6d7be7a0b6db",
+          "postal": "518457"
+        },
+        {
+          "name": "Ampang Yong Tau Foo (S5) @The Food Market Century Square",
+          "address": "2 TAMPINES CENTRAL 5 #03-19 CENTURY SQUARE, Stall 5 529509",
+          "type": "Hawker",
+          "number": "EEHN21070012560",
+          "scheme": "Eating Establishment",
+          "id": "c201eb89-d4d7-4de8-88c5-8d7c6f1274cb",
+          "postal": "529509"
+        },
+        {
+          "name": "Ariff's",
+          "address": "451 JURONG WEST STREET 42 #01-174 640451",
+          "type": "Restaurant",
+          "number": "EERT20240001282",
+          "scheme": "Eating Establishment",
+          "id": "e8ba6fb7-0b2d-48d5-8b3d-9a0c5b80a73e",
+          "postal": "640451"
+        },
+        {
+          "name": "Atrium Restaurant @ Holiday Inn Singapore Atrium",
+          "address": "317 OUTRAM ROAD #04-00 HOLIDAY INN SINGAPORE ATRIUM 169075",
+          "type": "Restaurant",
+          "number": "EERN21120013309",
+          "scheme": "Eating Establishment",
+          "id": "910bf7f4-e569-4828-861a-3d5fb6315e84",
+          "postal": "169075"
+        },
+        {
+          "name": "Bakery @ Sats Inflight Catering Ctr 2",
+          "address": "30 CHANGI NORTH CRESCENT SATS INFLIGHT CATERING CENTRE 2 499612",
+          "type": "Central Kitchen",
+          "number": "FPCN21110001612",
+          "scheme": "Food Preparation Area",
+          "id": "bc55a5f3-307a-4013-a390-50cab8a3c1f0",
+          "postal": "499612"
+        },
+        {
+          "name": "Ban Mian",
+          "address": "1 JURONG WEST CENTRAL 2 Stall 6 @ Cantine Jurong Point #B1-43 JURONG POINT 648886",
+          "type": "Hawker",
+          "number": "EEHK25120000060",
+          "scheme": "Eating Establishment",
+          "id": "abf1a3cb-75ff-4ba3-b654-6d47b59545bd",
+          "postal": "648886"
+        },
+        {
+          "name": "Boleh! Boleh! Indonesian Nasi Padang",
+          "address": "4 WOODLANDS STREET 12 STALL 70 MARSILING MALL HAWKER CENTRE #01-70 738623",
+          "type": "Hawker",
+          "number": "EEHK25120000103",
+          "scheme": "Eating Establishment",
+          "id": "2847210e-285e-48bc-bfaa-ab984268439b",
+          "postal": "738623"
+        },
+        {
+          "name": "BREAD JUNCTION",
+          "address": "11 JALAN TAN TOCK SENG STALL 2 @ KOPITIAM #01-13/14/15 TAN TOCK SENG HOSPITAL 308433",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26010000150",
+          "scheme": "Eating Establishment",
+          "id": "decb19b6-4968-48c5-9a89-c3fed4934b22",
+          "postal": "308433"
+        },
+        {
+          "name": "BREAD JUNCTION",
+          "address": "201D TAMPINES STREET 21 #01-1123 524201",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20060011285",
+          "scheme": "Eating Establishment",
+          "id": "decb19b6-4968-48c5-9a89-c3fed4934b22",
+          "postal": "524201"
+        },
+        {
+          "name": "BREAD JUNCTION",
+          "address": "37 CIRCUIT ROAD #01-415 370037",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20220000977",
+          "scheme": "Eating Establishment",
+          "id": "decb19b6-4968-48c5-9a89-c3fed4934b22",
+          "postal": "370037"
+        },
+        {
+          "name": "BREAD JUNCTION",
+          "address": "5 LOWER KENT RIDGE ROAD #01-01 NUH MAIN BUILDING LOBBY-LEVEL 1 119074",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20060011288",
+          "scheme": "Eating Establishment",
+          "id": "decb19b6-4968-48c5-9a89-c3fed4934b22",
+          "postal": "119074"
+        },
+        {
+          "name": "BREAD JUNCTION",
+          "address": "639 PUNGGOL DRIVE #01-03 THE MEADOWS 820639",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20060011287",
+          "scheme": "Eating Establishment",
+          "id": "decb19b6-4968-48c5-9a89-c3fed4934b22",
+          "postal": "820639"
+        },
+        {
+          "name": "BREAD JUNCTION",
+          "address": "888 WOODLANDS DRIVE 50 #01-723 888 PLAZA 730888",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240000976",
+          "scheme": "Eating Establishment",
+          "id": "decb19b6-4968-48c5-9a89-c3fed4934b22",
+          "postal": "730888"
+        },
+        {
+          "name": "BREAD JUNCTION",
+          "address": "991 BUANGKOK LINK #01-20/21 MULTI STOREY CAR PARK 530991",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20060011286",
+          "scheme": "Eating Establishment",
+          "id": "decb19b6-4968-48c5-9a89-c3fed4934b22",
+          "postal": "530991"
+        },
+        {
+          "name": "CATERCO CONCEPTS PTE. LTD.",
+          "address": "30B QUALITY ROAD #03-102 618826",
+          "type": "Catering Company",
+          "number": "FPCA20250000097",
+          "scheme": "Food Preparation Area",
+          "id": "c09f42b8-f9fe-44ba-9c92-94375d86a1a4",
+          "postal": "618826"
+        },
+        {
+          "name": "CELEBOX",
+          "address": "30B QUALITY ROAD #06-03 618826",
+          "type": "Catering Company",
+          "number": "FPCA26010000081",
+          "scheme": "Food Preparation Area",
+          "id": "b7d396ff-a39a-41e1-856c-9b5296701347",
+          "postal": "618826"
+        },
+        {
+          "name": "CHILLI MANIS CATERING PTE. LTD.",
+          "address": "30B QUALITY ROAD #03-102 618826",
+          "type": "Catering Company",
+          "number": "FPCA20250000098",
+          "scheme": "Food Preparation Area",
+          "id": "bf23ba90-6f5e-4aa6-bd66-8d06b03050f8",
+          "postal": "618826"
+        },
+        {
+          "name": "Chimichurri",
+          "address": "103 IRRAWADDY ROAD #01-22 ROYAL SQUARE AT NOVENA 329566",
+          "type": "Restaurant",
+          "number": "EERT25120000049",
+          "scheme": "Eating Establishment",
+          "id": "02110098-6693-408a-ba39-ba2ddb576a6d",
+          "postal": "329566"
+        },
+        {
+          "name": "Chumpo2",
+          "address": "118 RIVERVALE DRIVE #01-39 RIVERVALE PLAZA 540118",
+          "type": "Restaurant",
+          "number": "EERT20240001193",
+          "scheme": "Eating Establishment",
+          "id": "33214625-9125-42b1-9706-5dd5c4deb40d",
+          "postal": "540118"
+        },
+        {
+          "name": "Cinta Chicken Rice (S19) @ Kopitiam Compass One",
+          "address": "1 SENGKANG SQUARE #04-11 COMPASS ONE, Stall 19 545078",
+          "type": "Hawker",
+          "number": "EEHK20240001123",
+          "scheme": "Eating Establishment",
+          "id": "32d1aa66-b6cb-4985-a8e7-0d3cd958c274",
+          "postal": "545078"
+        },
+        {
+          "name": "Cinta Hainanese Chicken Rice",
+          "address": "1 ANCHORVALE STREET #01-21 SENGKANG COMMUNITY HOSPITAL 544835",
+          "type": "Restaurant",
+          "number": "EERT26020000066",
+          "scheme": "Eating Establishment",
+          "id": "4f8511ab-2f47-49ce-8fba-6cfcbcb7ae04",
+          "postal": "544835"
+        },
+        {
+          "name": "Cinta Hainanese Chicken Rice",
+          "address": "11 JALAN TAN TOCK SENG #01-13/14/15 TAN TOCK SENG HOSPITAL, Stall 14, Kopitiam 308433",
+          "type": "Hawker",
+          "number": "EEHK26080000023",
+          "scheme": "Eating Establishment",
+          "id": "4f8511ab-2f47-49ce-8fba-6cfcbcb7ae04",
+          "postal": "308433"
+        },
+        {
+          "name": "Cinta Hainanese Chicken Rice",
+          "address": "16 JALAN TAN TOCK SENG Stall 6 #B1-01 Kopitiam NATIONAL CENTRE FOR INFECTIOUS DISEASES 308442",
+          "type": "Hawker",
+          "number": "EEHK25120000083",
+          "scheme": "Eating Establishment",
+          "id": "4f8511ab-2f47-49ce-8fba-6cfcbcb7ae04",
+          "postal": "308442"
+        },
+        {
+          "name": "Cinta Hainanese Chicken Rice",
+          "address": "7 PASIR RIS CENTRAL Stall 11 #B2-17 Cantine PASIR RIS MALL 519612",
+          "type": "Hawker",
+          "number": "EEHK25120000085",
+          "scheme": "Eating Establishment",
+          "id": "4f8511ab-2f47-49ce-8fba-6cfcbcb7ae04",
+          "postal": "519612"
+        },
+        {
+          "name": "Cinta Hainanese Chicken Rice",
+          "address": "84 PUNGGOL WAY #02-K72 PUNGGOL COAST HAWKER CENTRE 829911",
+          "type": "Hawker",
+          "number": "EEHK26030000053",
+          "scheme": "Eating Establishment",
+          "id": "4f8511ab-2f47-49ce-8fba-6cfcbcb7ae04",
+          "postal": "829911"
+        },
+        {
+          "name": "Cinta Hainanese Chicken Rice (S4) @ SG Hawker",
+          "address": "80 AIRPORT BOULEVARD #03-47-48 CHANGI AIRPORT TERMINAL 1, Stall 4 819642",
+          "type": "Hawker",
+          "number": "EEHK20240001124",
+          "scheme": "Eating Establishment",
+          "id": "1c391382-fc45-4285-839a-c0f79bd074a9",
+          "postal": "819642"
+        },
+        {
+          "name": "Cinta Hainanese Chicken Rice (S9) @ Kopitiam T3",
+          "address": "65 AIRPORT BOULEVARD #B2-03 CHANGI AIRPORT TERMINAL 3, Stall 9 819663",
+          "type": "Hawker",
+          "number": "EEHK20250000278",
+          "scheme": "Eating Establishment",
+          "id": "985f18c8-98bc-4e7d-825c-c8f3db862cbc",
+          "postal": "819663"
+        },
+        {
+          "name": "Cinta Hainanese Chicken Rice / Ampang Yong Tau Foo",
+          "address": "1 HOUGANG STREET 91 #01-19 HOUGANG 1, Stall 17, Kopitiam 538692",
+          "type": "Hawker",
+          "number": "EEHK26080000116",
+          "scheme": "Eating Establishment",
+          "id": "0410ff01-9588-405d-a4ff-91989a3492f6",
+          "postal": "538692"
+        },
+        {
+          "name": "Club B2 Cafe@ Marriott Tang Plaza Hotel (Mngd by The Wok People)",
+          "address": "320 ORCHARD ROAD #B2-00 SINGAPORE MARRIOTT TANG PLAZA HOTEL 238865",
+          "type": "Staff Canteen",
+          "number": "EESC20240000307",
+          "scheme": "Eating Establishment",
+          "id": "726702be-4aec-405f-b086-a29d9a95f4be",
+          "postal": "238865"
+        },
+        {
+          "name": "Coffee House",
+          "address": "1 TANJONG PAGAR PLAZA #01-36 082001",
+          "type": "Restaurant",
+          "number": "EERN21080012837",
+          "scheme": "Eating Establishment",
+          "id": "5c8c651f-1277-448c-b77f-87ba9a992db9",
+          "postal": "082001"
+        },
+        {
+          "name": "Coffee House",
+          "address": "20 MANDAI LAKE ROAD #02-04 729825",
+          "type": "Restaurant",
+          "number": "EERT20230000640",
+          "scheme": "Eating Establishment",
+          "id": "5c8c651f-1277-448c-b77f-87ba9a992db9",
+          "postal": "729825"
+        },
+        {
+          "name": "Curry Times",
+          "address": "10 AIRPORT BOULEVARD #02-82 CHANGI AIRPORT TERMINAL 4 819665",
+          "type": "Restaurant",
+          "number": "EERT20240000604",
+          "scheme": "Eating Establishment",
+          "id": "9a6d88b0-64c6-405c-9bb8-f2ad06d3f829",
+          "postal": "819665"
+        },
+        {
+          "name": "Curry Times",
+          "address": "238 THOMSON ROAD #02-33/34/41/42 VELOCITY, NOVENA SQUARE 307683",
+          "type": "Restaurant",
+          "number": "EERN20090011846",
+          "scheme": "Eating Establishment",
+          "id": "9a6d88b0-64c6-405c-9bb8-f2ad06d3f829",
+          "postal": "307683"
+        },
+        {
+          "name": "Curry Times",
+          "address": "3 Gateway Drive #02-08 Westgate 608532",
+          "type": "Restaurant",
+          "number": "EERN20090011844",
+          "scheme": "Eating Establishment",
+          "id": "9a6d88b0-64c6-405c-9bb8-f2ad06d3f829",
+          "postal": "608532"
+        },
+        {
+          "name": "Curry Times",
+          "address": "65 AIRPORT BOULEVARD #B2-51 CHANGI AIRPORT TERMINAL 3 819663",
+          "type": "Restaurant",
+          "number": "EERN20090011845",
+          "scheme": "Eating Establishment",
+          "id": "9a6d88b0-64c6-405c-9bb8-f2ad06d3f829",
+          "postal": "819663"
+        },
+        {
+          "name": "Curry Times Bento",
+          "address": "30 WOODLANDS AVENUE 2 #01-31 WOODLANDS MRT STATION (NS9) 738343",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26080000025",
+          "scheme": "Eating Establishment",
+          "id": "122305c4-29db-4efa-812e-4de875feb081",
+          "postal": "738343"
+        },
+        {
+          "name": "DELI HUB CATERING PTE. LTD.",
+          "address": "30B QUALITY ROAD #04-01/02 618826",
+          "type": "Catering Company",
+          "number": "FPCA20250000096",
+          "scheme": "Food Preparation Area",
+          "id": "58cb4690-26ec-46f6-b1a4-4016d27db927",
+          "postal": "618826"
+        },
+        {
+          "name": "Dhaba @ HP INC (Mngd by Sodexo Singapore Pte Ltd)",
+          "address": "1 DEPOT CLOSE Block A LEVEL 2, Stall 9 109841",
+          "type": "Staff Canteen",
+          "number": "EEFN22010012561",
+          "scheme": "Eating Establishment",
+          "id": "85e29fc1-d3f7-4d03-97d6-9991c9eaaf95",
+          "postal": "109841"
+        },
+        {
+          "name": "Dignity Kitchen",
+          "address": "69 BOON KENG ROAD 339772",
+          "type": "Restaurant",
+          "number": "EERT20220000637",
+          "scheme": "Eating Establishment",
+          "id": "26b6c6ed-6bef-4e08-bb60-a30b1720199b",
+          "postal": "339772"
+        },
+        {
+          "name": "Double K (S6) @ S11 Woodlands",
+          "address": "304 WOODLANDS STREET 31 #01-125 FUCHUN NEIGHBOURHOOD CENTRE, STALL 6 730304",
+          "type": "Hawker",
+          "number": "EEHK20220001019",
+          "scheme": "Eating Establishment",
+          "id": "bbc9d245-8fb2-4c42-a547-0791e51fe2f4",
+          "postal": "730304"
+        },
+        {
+          "name": "Double K (S7) @ KPT Woodlands",
+          "address": "515A WOODLANDS DRIVE 14 #01-181, STALL 7 731515",
+          "type": "Hawker",
+          "number": "EEHK20220000614",
+          "scheme": "Eating Establishment",
+          "id": "c7c11045-96ac-4082-a3da-19f4e6258415",
+          "postal": "731515"
+        },
+        {
+          "name": "FISH & CO.",
+          "address": "11 BIDADARI PARK DRIVE #01-37 THE WOODLEIGH MALL 367803",
+          "type": "Restaurant",
+          "number": "EERT20240001259",
+          "scheme": "Eating Establishment",
+          "id": "df22ebcd-10f7-43a7-8143-8eaecd612a7a",
+          "postal": "367803"
+        },
+        {
+          "name": "Fish & Co.",
+          "address": "524A JELAPANG ROAD #01-03 GREENRIDGE SHOPPING CENTRE, STALL 6 671524",
+          "type": "Hawker",
+          "number": "EEHN21110012968",
+          "scheme": "Eating Establishment",
+          "id": "6abb1b61-dc88-42cc-9d64-a8e900a62115",
+          "postal": "671524"
+        },
+        {
+          "name": "FISH & CO. RESTAURANTS PTE. LTD.",
+          "address": "151 LORONG CHUAN #01-05 NEW TECH PARK 556741",
+          "type": "Restaurant",
+          "number": "EERT20230001265",
+          "scheme": "Eating Establishment",
+          "id": "9e822efe-efa0-4188-86ff-8993b0247d49",
+          "postal": "556741"
+        },
+        {
+          "name": "Geylang Food Corner Pte Ltd",
+          "address": "269 GEYLANG ROAD #1st Storey GEYLANG CONSERVATION AREA 389323",
+          "type": "Restaurant",
+          "number": "EERT25120000109",
+          "scheme": "Eating Establishment",
+          "id": "d0b54507-0782-4532-af1c-2ff1e11944ff",
+          "postal": "389323"
+        },
+        {
+          "name": "GOGO FRANKS",
+          "address": "63 JURONG WEST CENTRAL 3 #03-89B JURONG POINT 648331",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21100012892",
+          "scheme": "Eating Establishment",
+          "id": "46dc3d57-aa01-4556-b871-2900a6a3a796",
+          "postal": "648331"
+        },
+        {
+          "name": "Indonesian Nasi Padang",
+          "address": "30 WOODLANDS AVENUE 2 Stall 2 NTWU Canteen Woodlands MRT #B1-01 WOODLANDS MRT STATION (NS9) 738343",
+          "type": "Hawker",
+          "number": "EEHK25120000015",
+          "scheme": "Eating Establishment",
+          "id": "e38daedf-0293-4265-b80d-48ecd8b13446",
+          "postal": "738343"
+        },
+        {
+          "name": "J & C BAKERY",
+          "address": "430 UPPER CHANGI ROAD #01-58 EAST VILLAGE 487048",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21050012348",
+          "scheme": "Eating Establishment",
+          "id": "aca6b67f-b8bf-45d7-aeb5-391dc9b3b24c",
+          "postal": "487048"
+        },
+        {
+          "name": "J & C Bakery Pte Ltd",
+          "address": "15 WOODLANDS LOOP #03-03 738322",
+          "type": "Central Kitchen",
+          "number": "FPCN21040001501",
+          "scheme": "Food Preparation Area",
+          "id": "458bf659-ae09-48ee-8183-a6a6ae47372e",
+          "postal": "738322"
+        },
+        {
+          "name": "J&C BAKERY",
+          "address": "3700 YISHUN RING ROAD CALTEX SERVICE STATION 768690",
+          "type": "Food Kiosk",
+          "number": "EEFK20250000101",
+          "scheme": "Eating Establishment",
+          "id": "2cd161a8-0cff-43bd-8b55-5af850f521de",
+          "postal": "768690"
+        },
+        {
+          "name": "Khatib Foodshop",
+          "address": "201 YISHUN AVENUE 2 #01-01 KHATIB MRT STATION 769092",
+          "type": "Restaurant",
+          "number": "EERT20240001194",
+          "scheme": "Eating Establishment",
+          "id": "6f14ea9e-8a91-4daf-8b03-015c6bf1e4bc",
+          "postal": "769092"
+        },
+        {
+          "name": "KIM PARADISE PTE. LTD.",
+          "address": "30B QUALITY ROAD #04-102 618826",
+          "type": "Catering Company",
+          "number": "FPCA20250000076",
+          "scheme": "Food Preparation Area",
+          "id": "95e20e4f-ae45-4c04-8065-c275a711d9ce",
+          "postal": "618826"
+        },
+        {
+          "name": "KOPI & TEH @ HP INC (Managed by Sodexo Singapore Pte Ltd)",
+          "address": "1 DEPOT CLOSE Block A LEVEL 2, Stall 6 109841",
+          "type": "Staff Canteen",
+          "number": "EESC20230000763",
+          "scheme": "Eating Establishment",
+          "id": "ba7aa83e-d86a-4d35-b712-4c1fae08b6a2",
+          "postal": "109841"
+        },
+        {
+          "name": "KRYSTON F&B PTE. LTD.",
+          "address": "30B QUALITY ROAD #06-03 618826",
+          "type": "Catering Company",
+          "number": "FPCA20240000635",
+          "scheme": "Food Preparation Area",
+          "id": "df50ed4e-47b1-4f7d-a019-2d19853c6833",
+          "postal": "618826"
+        },
+        {
+          "name": "Malay Kitchen @ Sats Inflight Catering Ctr 2",
+          "address": "30 CHANGI NORTH CRESCENT SATS INFLIGHT CATERING CENTRE 2 499612",
+          "type": "Central Kitchen",
+          "number": "FPCN21110001613",
+          "scheme": "Food Preparation Area",
+          "id": "c486de1a-27f7-43f6-bf15-589e189651b4",
+          "postal": "499612"
+        },
+        {
+          "name": "Metta Cafe",
+          "address": "32 SIMEI STREET 1 METTA BUILDING 529950",
+          "type": "Restaurant",
+          "number": "EERN21030012180",
+          "scheme": "Eating Establishment",
+          "id": "9869ce0b-96b9-470c-9264-4633fb08e4e1",
+          "postal": "529950"
+        },
+        {
+          "name": "Metta Cafe",
+          "address": "32 SIMEI STREET 1 METTA BUILDING 529950",
+          "type": "Catering Company",
+          "number": "FPCA25120000114",
+          "scheme": "Food Preparation Area",
+          "id": "9869ce0b-96b9-470c-9264-4633fb08e4e1",
+          "postal": "529950"
+        },
+        {
+          "name": "Nasi Lemak & Curry Rice (S1) @ Kawan Station Sembawang MRT",
+          "address": "11 CANBERRA ROAD #01-04 SEMBAWANG MRT STATION 759775",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240001197",
+          "scheme": "Eating Establishment",
+          "id": "4514b55f-b89b-4bb8-b432-8d3270e888bd",
+          "postal": "759775"
+        },
+        {
+          "name": "NEO GARDEN CATERING PTE. LTD.",
+          "address": "30B QUALITY ROAD #03-01/01/02 618826",
+          "type": "Catering Company",
+          "number": "FPCA20250000075",
+          "scheme": "Food Preparation Area",
+          "id": "1078743b-5d11-456e-95c3-923bc8c62336",
+          "postal": "618826"
+        },
+        {
+          "name": "NEO GARDEN CATERING PTE. LTD.",
+          "address": "30B QUALITY ROAD #03-03 618826",
+          "type": "Catering Company",
+          "number": "FPCA20250000040",
+          "scheme": "Food Preparation Area",
+          "id": "1078743b-5d11-456e-95c3-923bc8c62336",
+          "postal": "618826"
+        },
+        {
+          "name": "Noodles Delight @ HP INC (managed by Sodexo Singapore Pte Ltd)",
+          "address": "1 DEPOT CLOSE BLOCK A LEVEL 2, STALL 8 109841",
+          "type": "Staff Canteen",
+          "number": "EESC25120000105",
+          "scheme": "Eating Establishment",
+          "id": "c1e7f3e3-d6ed-4281-9bda-c44b3f9ce1d2",
+          "postal": "109841"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "1 HARBOURFRONT WALK #B2-K15 VIVO CITY 098585",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240001285",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "098585"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "1 JELEBU ROAD #01-16 BUKIT PANJANG PLAZA 677743",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011407",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "677743"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "1 JOO KOON CIRCLE #01-35 FAIRPRICE HUB 629117",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011378",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "629117"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "1 PASIR RIS CENTRAL STREET 3 #01-42 WHITE SAND SHOPPING MALL 518457",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011448",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "518457"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "1 SENGKANG SQUARE #01-27 COMPASS ONE 545078",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011435",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "545078"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "1 TAMPINES WALK #01-105 OUR TAMPINES HUB 528523",
+          "type": "Restaurant",
+          "number": "EERT25100000145",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "528523"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "1 TANJONG PAGAR PLAZA #01-36 082001",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21080012659",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "082001"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "1 WOODLANDS SQUARE #01-K11 CAUSEWAY POINT 738099",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011402",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "738099"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "10 AIRPORT BOULEVARD #02-81 CHANGI AIRPORT TERMINAL 4 Departure/ Transit Lounge North Level 2 819665",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230000310",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "819665"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "10 BUKIT BATOK CENTRAL #01-09 BUKIT BATOK MRT STATION 659958",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20110011488",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "659958"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "10 PAYA LEBAR ROAD #B2-32 PLQ Mall 409057",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011387",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "409057"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "100 PUNGGOL CENTRAL SPC SERVICE STATION 828839",
+          "type": "Food Kiosk",
+          "number": "EEKN20090000478",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "828839"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "100 VICTORIA STREET #01-01 NATIONAL LIBRARY BUILDING 188064",
+          "type": "Restaurant",
+          "number": "EERT20240001284",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "188064"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "101 THOMSON ROAD #01-K2 UNITED SQUARE 307591",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011381",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "307591"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "107 NORTH BRIDGE ROAD #B2-K06 Funan Mall 179105",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011459",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "179105"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "11 BIDADARI PARK DRIVE #B1-K1/K2 THE WOODLEIGH MALL 367803",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230000787",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "367803"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "12 ALEXANDRA VIEW #01-10 ARTRA 158736",
+          "type": "Restaurant",
+          "number": "EERN20110011924",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "158736"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "133 NEW BRIDGE ROAD #B1-47A CHINATOWN POINT 059413",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26010000071",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "059413"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "14 SCOTTS ROAD FAR EAST PLAZA,KIOSK 3 228213",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011401",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "228213"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "166 BUKIT MERAH CENTRAL #02-3531 150166",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011460",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "150166"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "17 PETIR ROAD #B2-36 HILLION MALL 678278",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB25100000108",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "678278"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "17 WOODLANDS DRIVE 17 #B2-07/08 737628",
+          "type": "Restaurant",
+          "number": "EERT20250000057",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "737628"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "180 KITCHENER ROAD #B1-K5 CITY SQUARE MALL,Stall K5 208539",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011436",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "208539"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "19/21/23 MACKENZIE ROAD #01-01 228678",
+          "type": "Restaurant",
+          "number": "EERN20090011802",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "228678"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "2 JURONG EAST STREET 21 #01-35 IMM BUILDING 609601",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011397",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "609601"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "2 ORCHARD TURN #B4-36 ION ORCHARD 238801",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011444",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "238801"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "2/4 WOODLANDS TERRACE 738427",
+          "type": "Catering Company",
+          "number": "FPGN22010001652",
+          "scheme": "Food Preparation Area",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "738427"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "20 TAMPINES CENTRAL 1 #01-03 TAMPINES MRT STATION 529538",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011453",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "529538"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "20 WOODLANDS AVENUE 9, SHELL 738954",
+          "type": "Food Kiosk",
+          "number": "EEKN20090000472",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "738954"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "200 Holland Avenue #B1-14 HOLLAND VILLAGE MRT STATION 278995",
+          "type": "Restaurant",
+          "number": "EERN20090011806",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "278995"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "200 VICTORIA STREET #B1-13 BUGIS JUNCTION,Stall 13 188021",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011461",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "188021"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "205 HOUGANG STREET 21 #01-133 HEARTLAND MALL, KOVAN 530205",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011445",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "530205"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "21 CHOA CHU KANG AVENUE 4 #B1-K23 LOT 1 MALL 689812",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011391",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "689812"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "21 CHOA CHU KANG NORTH 6 #01-37 YEWTEE POINT 689578",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011380",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "689578"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "21 JURONG WEST STREET 93 CALTEX SERVICE STATION 648964",
+          "type": "Food Kiosk",
+          "number": "EEKN20090000475",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "648964"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "22 SERANGOON CENTRAL #B2-12 NEX 556083",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011390",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "556083"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "238 THOMSON ROAD #01-70/71 NOVENA SQUARE 307683",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011379",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "307683"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "252 NORTH BRIDGE ROAD #B1-55 RAFFLES CITY SHOPPING CENTRE 179103",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN21010011964",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "179103"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "290 ORCHARD ROAD #B1-10 PARAGON, THE 238859",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011456",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "238859"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "30 RAFFLES PLACE #B1-33 CHANGE ALLEY MALL 048622",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20110011487",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "048622"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "30 SEMBAWANG DRIVE #B1-44 SUN PLAZA 757713",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011385",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "757713"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "30 SIMEI STREET 3 #01-02 SIMEI MRT STATION 529888",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011454",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "529888"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "301 UPPER THOMSON ROAD #01-K7 THOMSON PLAZA 574408",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011383",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "574408"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "302 TIONG BAHRU ROAD #B1-119 TIONG BAHRU PLAZA 168732",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011452",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "168732"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "3020 UBI AVENUE 2 #01-125 408896",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011382",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "408896"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "311 NEW UPPER CHANGI ROAD #B2-K4 BEDOK MALL 467360",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011408",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "467360"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "313 ORCHARD ROAD #B3-24 313@somerset 238895",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011462",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "238895"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "3155 Commonwealth Avenue West #B1-K11 The Clementi Mall 129588",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011403",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "129588"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "33 SENGKANG WEST AVENUE #B1-K20 THE SELETAR MALL 797653",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26040000010",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "797653"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "450 TELOK BLANGAH STREET 31 #01-02 TELOK BLANGAH COMMUNITY CLUB 108943",
+          "type": "Restaurant",
+          "number": "EERN20100011891",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "108943"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "460 ALEXANDRA ROAD #02-36 ALEXANDRA RETAIL CENTRE 119963",
+          "type": "Restaurant",
+          "number": "EERN20090011409",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "119963"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #B1-K2 CHANGI CITY POINT 486038",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB25100000094",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "486038"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "5 SIMS AVENUE #01-07 KALLANG MRT STATION 387405",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011393",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "387405"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "50 BEACH VIEW #01-K7 SENTOSA 098604",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011446",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "098604"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "50 JURONG GATEWAY ROAD #B1-K05 JEM 608549",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011394",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "608549"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "500 LORONG 6 TOA PAYOH #01-34 HDB HUB 310500",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011398",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "310500"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "53 ANG MO KIO AVENUE 3 #01-32 AMK HUB 569933",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011410",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "569933"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "55 SIMS AVENUE EAST #01-03 KEMBANGAN MRT STATION 416551",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011392",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "416551"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "55 UPPER SERANGOON ROAD #01-03/04 POTONG PASIR MRT STATION,Stall 03/04 347694",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011377",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "347694"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "585 NORTH BRIDGE ROAD #02-01 RAFFLES HOSPITAL 188770",
+          "type": "Restaurant",
+          "number": "EERT26080000143",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "188770"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "60 AIRPORT BOULEVARD #02-K7 CHANGI AIRPORT TERMINAL 2 819643",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230001236",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "819643"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "60 Paya Lebar Road #01-47 Paya Lebar Square 409051",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011386",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "409051"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "63 JURONG WEST CENTRAL 3 #01-37/39 JURONG POINT SHOPPING CENTRE 648331",
+          "type": "Restaurant",
+          "number": "EERN20090011800",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "648331"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "65 AIRPORT BOULEVARD #02-K2 CHANGI AIRPORT TERMINAL 3 819663",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230000991",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "819663"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "65 AIRPORT BOULEVARD #B2-51 CHANGI AIRPORT TERMINAL 3 819663",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011384",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "819663"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "678A WOODLANDS AVENUE 6 #01-06 ADMIRALTY PLACE 731678",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230000261",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "731678"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "68 ORCHARD ROAD #B2-02 PLAZA SINGAPURA 238839",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011455",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "238839"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "70 COMPASSVALE BOW #01-06 544692",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20230000564",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "544692"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "70 Jellicoe Road #01-06/07 V-Hotel @ Lavender 208767",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011451",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "208767"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "78 AIRPORT BOULEVARD #B2-247 JEWEL CHANGI AIPORT 819666",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011396",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "819666"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "80 MARINE PARADE ROAD #01-14 PARKWAY PARADE 449269",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011388",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "449269"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "81 LORONG 25 GEYLANG #01-13 ALJUNIED MRT STATION 388310",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011411",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "388310"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "83 Punggol Central #01-K2 Watertown 828761",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011449",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "828761"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "9 BISHAN PLACE #B1-12 JUNCTION 8 SHOPPING CENTRE 579837",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011395",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "579837"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "90 HOUGANG AVENUE 10 #01-18D HOUGANG MALL 538766",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26050000034",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "538766"
+        },
+        {
+          "name": "OLD CHANG KEE",
+          "address": "930 YISHUN AVENUE 2 #01-04 NORTHPOINT 769098",
+          "type": "Snack Bar / Bakery",
+          "number": "EEBN20090011376",
+          "scheme": "Eating Establishment",
+          "id": "9bfaf0f1-ab40-4142-b26e-f870fdee8156",
+          "postal": "769098"
+        },
+        {
+          "name": "ORANGE CLOVE CATERING PTE LTD",
+          "address": "1 KAKI BUKIT ROAD 1 #05-03/04/05/06 ENTERPRISE ONE 415934",
+          "type": "Catering Company",
+          "number": "FPGX22020001653",
+          "scheme": "Food Preparation Area",
+          "id": "8e1c9885-5e1b-4918-8d88-fa95b24ef370",
+          "postal": "415934"
+        },
+        {
+          "name": "OVERLY CHEEZY",
+          "address": "311 HOUGANG AVENUE 5 #01-189 530311",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB20240001276",
+          "scheme": "Eating Establishment",
+          "id": "40734d6a-68c4-482b-9726-63f1b313c923",
+          "postal": "530311"
+        },
+        {
+          "name": "Padi Emas BBQ (S1) @ Padi Emas",
+          "address": "214 JURONG EAST STREET 21 #01-441 600214",
+          "type": "Hawker",
+          "number": "EEHX21120013028",
+          "scheme": "Eating Establishment",
+          "id": "51abadd4-6e20-4bcd-b473-f847e8f6c0c4",
+          "postal": "600214"
+        },
+        {
+          "name": "Padi Emas BBQ (S2) @ Padi Emas",
+          "address": "214 JURONG EAST STREET 21 #01-441 600214",
+          "type": "Hawker",
+          "number": "EEHX21120013029",
+          "scheme": "Eating Establishment",
+          "id": "e66b42d5-97d2-4c95-bd87-86903d49cdb0",
+          "postal": "600214"
+        },
+        {
+          "name": "Preparation Kitchen @ HP INC (Managed by Sodexo Singapore Pte Ltd)",
+          "address": "1 DEPOT CLOSE BLOCK A LEVEL 2 109841",
+          "type": "Central Kitchen",
+          "number": "FPCK20240001013",
+          "scheme": "Food Preparation Area",
+          "id": "62ff506a-7493-4d94-bce9-742edd355284",
+          "postal": "109841"
+        },
+        {
+          "name": "RASA CHICKEN RICE",
+          "address": "10 HOSPITAL BOULEVARD #02-03 MR4, KOUFU OUTRAM COMMUNITY HOSPITAL 168582",
+          "type": "Hawker",
+          "number": "EEHK25120000064",
+          "scheme": "Eating Establishment",
+          "id": "46772f21-cbed-4936-bf37-73ed5e73a10a",
+          "postal": "168582"
+        },
+        {
+          "name": "RASORN CATERING PTE. LTD",
+          "address": "30B QUALITY ROAD #03-01/02 618826",
+          "type": "Catering Company",
+          "number": "FPCA26100000015",
+          "scheme": "Food Preparation Area",
+          "id": "cd962a8c-3c47-4167-bdf0-1eaf2dda82a9",
+          "postal": "618826"
+        },
+        {
+          "name": "SALBIAH MALAY STALL (S5) @TEBAN MARKET PLACE FOOD CENTRE",
+          "address": "37A TEBAN GARDENS ROAD #01-05 601037",
+          "type": "Hawker",
+          "number": "EEHK20230000940",
+          "scheme": "Eating Establishment",
+          "id": "a3e8fec2-3828-43fc-85de-32ef613fedc3",
+          "postal": "601037"
+        },
+        {
+          "name": "SALLY'S",
+          "address": "1 SENGKANG SQUARE #01-25 COMPASS ONE 545078",
+          "type": "Restaurant",
+          "number": "EERT20250000099",
+          "scheme": "Eating Establishment",
+          "id": "6f827384-9e88-428e-916c-92f3bda83560",
+          "postal": "545078"
+        },
+        {
+          "name": "Sandwich  / Special Meal Section  @ Sats Inflight Catering Ctr 2",
+          "address": "30 CHANGI NORTH CRESCENT SATS INFLIGHT CATERING CENTRE 2 499612",
+          "type": "Central Kitchen",
+          "number": "FPCX21110001614",
+          "scheme": "Food Preparation Area",
+          "id": "5b0d93db-404b-4218-bdb5-e1c6a3b04da7",
+          "postal": "499612"
+        },
+        {
+          "name": "Staff Canteen Stall @ Lonza Biologics ( Mngd by ISS Catering )",
+          "address": "35 TUAS SOUTH AVENUE 6 637377",
+          "type": "Staff Canteen",
+          "number": "EESC20230001000",
+          "scheme": "Eating Establishment",
+          "id": "29940345-bf67-4e70-b9c1-4cc6d0f3b954",
+          "postal": "637377"
+        },
+        {
+          "name": "Staple Food Cafe",
+          "address": "196 JOO CHIAT ROAD 01-01 427467",
+          "type": "Restaurant",
+          "number": "EERT25120000031",
+          "scheme": "Eating Establishment",
+          "id": "65acada9-cad8-4602-a99e-47fa2a0eeb55",
+          "postal": "427467"
+        },
+        {
+          "name": "SUBWAY",
+          "address": "820 THOMSON ROAD #01-30 MOUNT ALVERNIA HOSPITAL 574623",
+          "type": "Restaurant",
+          "number": "EERN21110013184",
+          "scheme": "Eating Establishment",
+          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
+          "postal": "574623"
+        },
+        {
+          "name": "SV Caterers Pte Ltd",
+          "address": "7 MANDAI ESTATE #05-05 FOODFAB@MANDAI 729904",
+          "type": "Catering Company",
+          "number": "FPCA25120000004",
+          "scheme": "Food Preparation Area",
+          "id": "46167b0c-c1af-4ff3-9419-759ae1e04805",
+          "postal": "729904"
+        },
+        {
+          "name": "THE COFFEE BEAN & TEA LEAF",
+          "address": "598 YISHUN RING ROAD #01-27/28, 44/45/46 WISTERIA MALL 768698",
+          "type": "Restaurant",
+          "number": "EERN21120013253",
+          "scheme": "Eating Establishment",
+          "id": "4d57bbd4-9bf2-4ab8-9791-05213305f92b",
+          "postal": "768698"
+        },
+        {
+          "name": "TUK TUK CHA TREASURES",
+          "address": "1 SENGKANG SQUARE #01-47 COMPASS ONE 545078",
+          "type": "Restaurant",
+          "number": "EERT20230001171",
+          "scheme": "Eating Establishment",
+          "id": "19a80b74-3a39-4fc4-b0f0-0a533c24dde5",
+          "postal": "545078"
+        },
+        {
+          "name": "TUK TUK CHA TREASURES",
+          "address": "23 SERANGOON CENTRAL #02-12 NEX 556083",
+          "type": "Restaurant",
+          "number": "EERT20240001129",
+          "scheme": "Eating Establishment",
+          "id": "19a80b74-3a39-4fc4-b0f0-0a533c24dde5",
+          "postal": "556083"
+        },
+        {
+          "name": "Uncle John's Makan Place",
+          "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #B1-35 CHANGI CITY POINT 486038",
+          "type": "Restaurant",
+          "number": "EERT20240001255",
+          "scheme": "Eating Establishment",
+          "id": "d8e9c95f-2c9f-447a-aef7-1ffd77568867",
+          "postal": "486038"
+        },
+        {
+          "name": "Western Cuisine (S6) @ Foodgle Hub ITE College Central",
+          "address": "2 Ang Mo Kio Drive #01-14 ITE College Central, Stall 6 567720",
+          "type": "Hawker",
+          "number": "EEHK20230001077",
+          "scheme": "Eating Establishment",
+          "id": "5b0bec33-4231-4559-8514-b8316681d5a9",
+          "postal": "567720"
+        },
+        {
+          "name": "WESTERN CUISINE (S8) @ MAKAN PLACE NGEE ANN POLYTECHNIC",
+          "address": "535 CLEMENTI ROAD #02-00 NGEE ANN POLYTECHNIC (Blk 51) 599489",
+          "type": "Hawker",
+          "number": "EEHK20220001048",
+          "scheme": "Eating Establishment",
+          "id": "586b5a83-8e81-48db-b9bc-6ea23be8cb65",
+          "postal": "599489"
+        },
+        {
+          "name": "Yi ZUN NOODLE",
+          "address": "6 RAFFLES BOULEVARD #02-103 MARINA SQUARE 039594",
+          "type": "Restaurant",
+          "number": "EERT20220001030",
+          "scheme": "Eating Establishment",
+          "id": "4ea3aab4-1a6b-420b-8619-5ebe53859320",
+          "postal": "039594"
+        },
+        {
+          "name": "Yong Tau Foo (S8) @ Cantine Causeway Point",
+          "address": "1 WOODLANDS SQUARE #07-03 CAUSEWAY POINT, STALL 8 738099",
+          "type": "Hawker",
+          "number": "EEHN21070012561",
+          "scheme": "Eating Establishment",
+          "id": "3a574c22-0947-4a10-a3f6-496330c842ce",
+          "postal": "738099"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "1 SENGKANG SQUARE #01-35 COMPASS ONE 545078",
+          "type": "Restaurant",
+          "number": "EERT20240001206",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "545078"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "1 TAMPINES WALK #B1-K1/K22/K2 OUR TAMPINES HUB 528523",
+          "type": "Restaurant",
+          "number": "EERT20240001212",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "528523"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "1 VISTA EXCHANGE GREEN #02-07 THE STAR VISTA 138617",
+          "type": "Restaurant",
+          "number": "EERT20240001213",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "138617"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "1 WOODLANDS SQUARE #01-12 CAUSEWAY POINT 738099",
+          "type": "Restaurant",
+          "number": "EERT20240001207",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "738099"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "12 ALEXANDRA VIEW #01-03/04 ARTRA 158736",
+          "type": "Restaurant",
+          "number": "EERT20250000170",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "158736"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "2 HANDY ROAD #B1-08 FORMER CATHAY BUILDING 229233",
+          "type": "Restaurant",
+          "number": "EERT20250000635",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "229233"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "2 YISHUN WALK #01-07 Hometeam NS Khatib 767944",
+          "type": "Restaurant",
+          "number": "EERT20240001204",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "767944"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "200 PANDAN LOOP #09-04 CT FOODCHAIN 128388",
+          "type": "Central Kitchen",
+          "number": "FPCK20250000485",
+          "scheme": "Food Preparation Area",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "128388"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "23 SERANGOON CENTRAL #B1-36/37 NEX 556083",
+          "type": "Restaurant",
+          "number": "EERT20240001210",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "556083"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "230 VICTORIA STREET #B1-10 BUGIS JUNCTION TOWERS 188024",
+          "type": "Restaurant",
+          "number": "EERT20240001205",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "188024"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "258 PASIR RIS STREET 21 #01-22/26 LOYANG POINT 510258",
+          "type": "Restaurant",
+          "number": "EERT20240001209",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "510258"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "311 NEW UPPER CHANGI ROAD #B2-30 BEDOK MALL 467360",
+          "type": "Restaurant",
+          "number": "EERT20240001203",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "467360"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "370 ALEXANDRA ROAD #01-01A ANCHORPOINT SHOPPING CENTRE 159953",
+          "type": "Restaurant",
+          "number": "EERT25120000106",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "159953"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "601 MACPHERSON ROAD #01-44 GRANTRAL COMPLEX 368242",
+          "type": "Restaurant",
+          "number": "EERT26070000102",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "368242"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "8 LORONG MAMBONG HOLLAND VILLAGE 277674",
+          "type": "Restaurant",
+          "number": "EERT26030000074",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "277674"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "9 BISHAN PLACE #01-49/50 JUNCTION 8 579837",
+          "type": "Restaurant",
+          "number": "EERT20240001208",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "579837"
+        },
+        {
+          "name": "YOSHINOYA",
+          "address": "9 RAFFLES BOULEVARD #01-106 MILLENIA WALK 039596",
+          "type": "Restaurant",
+          "number": "EERT20250000169",
+          "scheme": "Eating Establishment",
+          "id": "b3f7acc2-ed44-4e1d-be2f-ddfd176c2011",
+          "postal": "039596"
+        },
+        {
+          "name": "Yumen Hut",
+          "address": "108 ANG MO KIO AVENUE 4 Kedai Kopi SG, Stall No. 5 #01-74 KEBUN BARU HEIGHTS 560108",
+          "type": "Hawker",
+          "number": "EEHK26030000011",
+          "scheme": "Eating Establishment",
+          "id": "4456907f-0dca-4387-b38c-8604c449411d",
+          "postal": "560108"
+        }
+      ],
+      "updated": []
+    }
+  },
+  {
     "timestamp": "2026-12-30T10:47:33.442267+08:00",
     "date": "2026-12-30",
     "summary": {
@@ -18252,160 +19987,6 @@
             "scheme": "Eating Establishment",
             "id": "72f74b55-08dd-46c3-b2c7-5ae2bd5d52df",
             "postal": "363202"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "timestamp": "2026-10-28T01:13:40.851939",
-    "date": "2026-10-28",
-    "summary": {
-      "new": 11,
-      "removed": 2,
-      "updated": 1
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "LAAZIIZ",
-          "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #B1-39 & 40 CHANGI CITY POINT 486038",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26100000130",
-          "scheme": "Eating Establishment",
-          "id": "62ed509d-90f4-46bc-acc1-d0d80c2d441e",
-          "postal": "486038"
-        },
-        {
-          "name": "LOTTERIA",
-          "address": "78 AIRPORT BOULEVARD #B1-248 JEWEL CHANGI AIRPORT 819666",
-          "type": "Restaurant",
-          "number": "EERT26100000120",
-          "scheme": "Eating Establishment",
-          "id": "600c0fc6-80ba-4ad7-8cf1-fffc6747d6a3",
-          "postal": "819666"
-        },
-        {
-          "name": "LOTTERIA",
-          "address": "63 JURONG WEST CENTRAL 3 #01-47/48/87/88/89/90/91 648331",
-          "type": "Restaurant",
-          "number": "EERT26100000119",
-          "scheme": "Eating Establishment",
-          "id": "600c0fc6-80ba-4ad7-8cf1-fffc6747d6a3",
-          "postal": "648331"
-        },
-        {
-          "name": "Heavenly Wang",
-          "address": "12 MARINA BOULEVARD Stall 12, Kopitiam #02-01/02/03/04 MARINA BAY FINANCIAL CENTRE (TOWER 3) 018982",
-          "type": "Hawker",
-          "number": "EEHK26100000102",
-          "scheme": "Eating Establishment",
-          "id": "cd36d89f-b7ee-484b-8ced-cbcecd381471",
-          "postal": "018982"
-        },
-        {
-          "name": "Monster Western",
-          "address": "80 MANDAI LAKE ROAD 01-01/02 Food Republic, Stall 4 729826",
-          "type": "Hawker",
-          "number": "EEHK26100000133",
-          "scheme": "Eating Establishment",
-          "id": "82f4a80a-99a8-43df-b711-4fe91e5b3a34",
-          "postal": "729826"
-        },
-        {
-          "name": "Heavenly Wang",
-          "address": "321 JOO CHIAT PLACE Part Of #01-10 PARKWAY EAST HOSPITAL 427990",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26100000103",
-          "scheme": "Eating Establishment",
-          "id": "cd36d89f-b7ee-484b-8ced-cbcecd381471",
-          "postal": "427990"
-        },
-        {
-          "name": "The Makan Place @ Shunfu Rd",
-          "address": "320 SHUNFU ROAD #02-23 SHUNFU MART 570320",
-          "type": "Hawker",
-          "number": "EEHK26100000058",
-          "scheme": "Eating Establishment",
-          "id": "c750274e-e8ef-4b01-964b-7202c9b7f063",
-          "postal": "570320"
-        },
-        {
-          "name": "Heavenly Wang",
-          "address": "100 BUKIT TIMAH ROAD #01-33A KK WOMEN'S AND CHILDREN'S HOSPITAL 229899",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26100000101",
-          "scheme": "Eating Establishment",
-          "id": "cd36d89f-b7ee-484b-8ced-cbcecd381471",
-          "postal": "229899"
-        },
-        {
-          "name": "Heavenly Wang / Wang Noodle House",
-          "address": "65 AIRPORT BOULEVARD #01-25 CHANGI AIRPORT TERMINAL 3 819663",
-          "type": "Restaurant",
-          "number": "EERT26100000121",
-          "scheme": "Eating Establishment",
-          "id": "7906a6e4-97c4-41eb-aaba-5bd1847b3076",
-          "postal": "819663"
-        },
-        {
-          "name": "Heavenly Wang",
-          "address": "80 AIRPORT BOULEVARD #02-03, #02-04 CHANGI AIRPORT TERMINAL 1 819642",
-          "type": "Restaurant",
-          "number": "EERT26100000104",
-          "scheme": "Eating Establishment",
-          "id": "cd36d89f-b7ee-484b-8ced-cbcecd381471",
-          "postal": "819642"
-        },
-        {
-          "name": "Heavenly Wang / Crave / Stuff'd",
-          "address": "60 AIRPORT BOULEVARD #01-09 CHANGI AIRPORT TERMINAL 2 819643",
-          "type": "Restaurant",
-          "number": "EERT26100000105",
-          "scheme": "Eating Establishment",
-          "id": "67950ebc-c2d5-4b03-87b2-6ccd6d306dce",
-          "postal": "819643"
-        }
-      ],
-      "removed": [
-        {
-          "name": "McDonald's",
-          "address": "632 BUKIT BATOK CENTRAL #01-138, Mcdonald's 650632",
-          "type": "Restaurant",
-          "number": "EERN20020011015",
-          "scheme": "Eating Establishment",
-          "id": "1eb5ea3a-9562-4e1f-a4ad-d444ba0f3acd",
-          "postal": "650632"
-        },
-        {
-          "name": "Srisun Express",
-          "address": "56 SERANGOON GARDEN WAY SERANGOON GARDEN ESTATE 555952",
-          "type": "Restaurant",
-          "number": "EERX21040012274",
-          "scheme": "Eating Establishment",
-          "id": "b34e6110-c03c-442c-8d0a-3fb8e1e763f5",
-          "postal": "555952"
-        }
-      ],
-      "updated": [
-        {
-          "previous": {
-            "name": "SWENSEN'S UNLIMITED",
-            "address": "1 HARBOURFRONT WALK #02-117 VIVO CITY 098585",
-            "type": "Restaurant",
-            "number": "EERT20250000409",
-            "scheme": "Eating Establishment",
-            "id": "625c1c28-9ecb-4ea9-add3-37c5b8dd63ef",
-            "postal": "098585"
-          },
-          "current": {
-            "name": "MORE BATTER",
-            "address": "1 HARBOURFRONT WALK #02-117 VIVO CITY 098585",
-            "type": "Restaurant",
-            "number": "EERT20250000409",
-            "scheme": "Eating Establishment",
-            "id": "625c1c28-9ecb-4ea9-add3-37c5b8dd63ef",
-            "postal": "098585"
           }
         }
       ]
