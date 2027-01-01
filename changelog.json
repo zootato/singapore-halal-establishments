@@ -1,5 +1,257 @@
 [
   {
+    "timestamp": "2027-01-01T10:45:53.709710+08:00",
+    "date": "2027-01-01",
+    "summary": {
+      "new": 24,
+      "removed": 0,
+      "updated": 1
+    },
+    "changes": {
+      "new": [
+        {
+          "name": "BAKEINC",
+          "address": "Lunar New Year Festive Celebration 2027, 391A ORCHARD ROAD #B2 NGEE ANN CITY, Booth 7 @ Takashimaya Square 238873",
+          "type": "Short Term Stall(Bazaar/Road Shows)",
+          "number": "EEST26120000133",
+          "scheme": "Eating Establishment",
+          "id": "edbe1a4e-d230-4fe7-914b-eb8d94f1245a",
+          "postal": "238873"
+        },
+        {
+          "name": "CHEF CHICKEN RICE",
+          "address": "201D TAMPINES STREET 21 Stall 6@7-Stars #01-1105 524201",
+          "type": "Hawker",
+          "number": "EEHK26120000117",
+          "scheme": "Eating Establishment",
+          "id": "12722e93-7eb4-4c75-9181-0eb1606d2ca3",
+          "postal": "524201"
+        },
+        {
+          "name": "Claypot Rice & Penang Char Kuay Teow",
+          "address": "18 YISHUN AVENUE 9 #02-05/06 JUNCTION NINE, Stall 5, Boleh Boleh ! 768897",
+          "type": "Hawker",
+          "number": "EEHK26120000125",
+          "scheme": "Eating Establishment",
+          "id": "02f8fc15-216f-4ed3-9f1e-b8dcd0f87dbb",
+          "postal": "768897"
+        },
+        {
+          "name": "Daily Roti",
+          "address": "2 ORCHARD LINK #02-10A SCAPE 237978",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26120000124",
+          "scheme": "Eating Establishment",
+          "id": "dcbd9ec1-2e94-4153-90ad-6ffe0d31f00f",
+          "postal": "237978"
+        },
+        {
+          "name": "E18HTEENCHEFS",
+          "address": "33 SENGKANG WEST AVENUE #02-14,15,16 THE SELETAR MALL 797653",
+          "type": "Restaurant",
+          "number": "EERT26120000143",
+          "scheme": "Eating Establishment",
+          "id": "a43c4044-2cb3-4fc5-ab3b-6e9556e5d35d",
+          "postal": "797653"
+        },
+        {
+          "name": "Eat Taste Enterprise Pte Ltd",
+          "address": "8A ADMIRALTY STREET #02-37 FOOD XCHANGE @ ADMIRALTY 757437",
+          "type": "Catering Company",
+          "number": "FPCA26120000131",
+          "scheme": "Food Preparation Area",
+          "id": "b7d9aca6-b8c9-47fc-86cf-021f6b0890bb",
+          "postal": "757437"
+        },
+        {
+          "name": "Fitra Chicken Rice",
+          "address": "681 PUNGGOL DRIVE STALL 06, GOURMET PARADISE #04-01 OASIS TERRACES 820681",
+          "type": "Hawker",
+          "number": "EEHK26120000120",
+          "scheme": "Eating Establishment",
+          "id": "7e4e3477-7002-48e6-844b-fd38a0cdfeeb",
+          "postal": "820681"
+        },
+        {
+          "name": "Happiness Sunbo Chicken Rice",
+          "address": "133 CANBERRA VIEW MR3,Bagus #01-21, #01-22, #01-23 Canberra Plaza CANBERRA PLAZA 750133",
+          "type": "Hawker",
+          "number": "EEHK26120000096",
+          "scheme": "Eating Establishment",
+          "id": "7569dd61-cfac-409b-8a6f-bd66fb5ebb3a",
+          "postal": "750133"
+        },
+        {
+          "name": "HE LE NOODLE",
+          "address": "50 JURONG WEST STREET 61 #02-10 Jurong West Hawker Centre (JW50 Hawker Heritage), Stall 10 648202",
+          "type": "Hawker",
+          "number": "EEHK26120000092",
+          "scheme": "Eating Establishment",
+          "id": "fdb360cf-c781-4ab1-8d51-7648c7a7fff2",
+          "postal": "648202"
+        },
+        {
+          "name": "Jing House Yong Tau Foo",
+          "address": "638A JURONG WEST STREET 61 KOUFU @ PIONEER MALL #01-22 MULTI STOREY CAR PARK, STALL 2 641638",
+          "type": "Hawker",
+          "number": "EEHK26120000097",
+          "scheme": "Eating Establishment",
+          "id": "50d59ca9-d61a-4a97-9271-358661f98c0a",
+          "postal": "641638"
+        },
+        {
+          "name": "KEBABS FAKTORY",
+          "address": "80 MANDAI LAKE ROAD Mandai Wildlife EAST #01-01/02 FOOD REPUBLIC, S6 729826",
+          "type": "Hawker",
+          "number": "EEHK26120000095",
+          "scheme": "Eating Establishment",
+          "id": "21b6e186-826d-452d-bcee-19319a1907a2",
+          "postal": "729826"
+        },
+        {
+          "name": "Khatib Foodshop",
+          "address": "201 YISHUN AVENUE 2 #01-01 KHATIB MRT STATION 769092",
+          "type": "Restaurant",
+          "number": "EERT20240001194",
+          "scheme": "Eating Establishment",
+          "id": "6f14ea9e-8a91-4daf-8b03-015c6bf1e4bc",
+          "postal": "769092"
+        },
+        {
+          "name": "KOPI PAGI",
+          "address": "704 ANG MO KIO AVENUE 8 #01-2559 (Unit C) 560704",
+          "type": "Restaurant",
+          "number": "EERT26120000121",
+          "scheme": "Eating Establishment",
+          "id": "8300e7a3-0dd9-4823-8bad-3b4e4d6e5b96",
+          "postal": "560704"
+        },
+        {
+          "name": "Kopi Satu / Rojak Popiah",
+          "address": "18 YISHUN AVENUE 9 #02-05/06 JUNCTION NINE, Stall 7, Boleh Boleh ! 768897",
+          "type": "Hawker",
+          "number": "EEHK26120000126",
+          "scheme": "Eating Establishment",
+          "id": "79f997b4-c1bd-442f-9613-43fd8681d92c",
+          "postal": "768897"
+        },
+        {
+          "name": "MOON RIVER CAKE SHOP",
+          "address": "624 CHOA CHU KANG STREET 62 #01-232 YEW TEE SQUARE 680624",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26120000102",
+          "scheme": "Eating Establishment",
+          "id": "b9173614-f492-4762-b2a6-ad4b0ac7045e",
+          "postal": "680624"
+        },
+        {
+          "name": "Ms Delhi",
+          "address": "7 CHANGI BUSINESS PARK CRESCENT STANDARD CHARTERED @ CHANGI, Stall No 3 486028",
+          "type": "Hawker",
+          "number": "EEHK26120000142",
+          "scheme": "Eating Establishment",
+          "id": "ff6eba97-6853-4677-9a04-dd2042d6bb77",
+          "postal": "486028"
+        },
+        {
+          "name": "Nasi Lemak & Curry Rice",
+          "address": "11 CANBERRA ROAD Stall 1, Kawan Station (Part of - Unit A) #01-04 SEMBAWANG MRT STATION (NS11) 759775",
+          "type": "Snack Bar / Bakery",
+          "number": "EESB26120000132",
+          "scheme": "Eating Establishment",
+          "id": "732b9860-57f8-4a8d-8c13-3914e6a40b25",
+          "postal": "759775"
+        },
+        {
+          "name": "Pepper Lunch",
+          "address": "238 THOMSON ROAD #01-48/49 NOVENA SQUARE 307683",
+          "type": "Restaurant",
+          "number": "EERT26120000101",
+          "scheme": "Eating Establishment",
+          "id": "213fca37-45af-445e-b285-ee6f9b583390",
+          "postal": "307683"
+        },
+        {
+          "name": "Pondok Nasi Padang",
+          "address": "60 AIRPORT BOULEVARD #03-179/180/181/182/183/184 CHANGI AIRPORT TERMINAL 2 BUILDING, MR2, COOKHOUSE 819643",
+          "type": "Hawker",
+          "number": "EEHK26120000141",
+          "scheme": "Eating Establishment",
+          "id": "6211a462-145b-489f-93ab-5e4dea1a27e2",
+          "postal": "819643"
+        },
+        {
+          "name": "Rasa Rasa Dimsum",
+          "address": "348 YISHUN AVENUE 11 #01-04 ADORA GREEN, Rasa Rasa @ Yishun (Stall 8) 760348",
+          "type": "Hawker",
+          "number": "EEHK26120000118",
+          "scheme": "Eating Establishment",
+          "id": "ab6c0bce-0a6d-4d51-9b6d-e2def0cdaf31",
+          "postal": "760348"
+        },
+        {
+          "name": "Sedap Noodle Ban Mee & Fish Soup",
+          "address": "18 YISHUN AVENUE 9 #02-05/06 JUNCTION NINE, Stall 4, Boleh Boleh ! 768897",
+          "type": "Hawker",
+          "number": "EEHK26120000127",
+          "scheme": "Eating Establishment",
+          "id": "3be77011-67cc-4c68-87ca-c09dfb40230c",
+          "postal": "768897"
+        },
+        {
+          "name": "Tenderbest",
+          "address": "163A GANGSA ROAD #01-01 Kimly 24Hrs, Stall 4 671163",
+          "type": "Hawker",
+          "number": "EEHK26120000091",
+          "scheme": "Eating Establishment",
+          "id": "4e24cbe3-2ce4-461f-aaec-e706a1114d7d",
+          "postal": "671163"
+        },
+        {
+          "name": "THE COFFEE BEAN & TEA LEAF",
+          "address": "598 YISHUN RING ROAD #01-27/28/43 WISTERIA MALL 768698",
+          "type": "Restaurant",
+          "number": "EERT26120000069",
+          "scheme": "Eating Establishment",
+          "id": "4d57bbd4-9bf2-4ab8-9791-05213305f92b",
+          "postal": "768698"
+        },
+        {
+          "name": "Western",
+          "address": "991 BUANGKOK LINK #O2-21 KOUFU @ BUANGKOK SQUARE, MR2 530991",
+          "type": "Hawker",
+          "number": "EEHK26120000119",
+          "scheme": "Eating Establishment",
+          "id": "9a834b48-4865-4161-955d-b59e5ccd1f7f",
+          "postal": "530991"
+        }
+      ],
+      "removed": [],
+      "updated": [
+        {
+          "previous": {
+            "name": "Seabay Delight Mini Wok (MR1)@Kopitiam KTPH",
+            "address": "90 YISHUN CENTRAL #01-12 KHOO TECK PUAT HOSPITAL, MR1 768828",
+            "type": "Hawker",
+            "number": "EEHK20240001098",
+            "scheme": "Eating Establishment",
+            "id": "a099af52-728a-4f85-b30c-eb2b232f605d",
+            "postal": "768828"
+          },
+          "current": {
+            "name": "Makcik Kitchen - Bittergroud Double Fish Soup",
+            "address": "90 YISHUN CENTRAL #01-12 KHOO TECK PUAT HOSPITAL, MR1 768828",
+            "type": "Hawker",
+            "number": "EEHK20240001098",
+            "scheme": "Eating Establishment",
+            "id": "a099af52-728a-4f85-b30c-eb2b232f605d",
+            "postal": "768828"
+          }
+        }
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-31T10:34:38.618358+08:00",
     "date": "2026-12-31",
     "summary": {
@@ -19761,232 +20013,6 @@
             "scheme": "Eating Establishment",
             "id": "aa181053-066a-4079-a515-02447f2a1746",
             "postal": "117275"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "timestamp": "2026-10-29T01:49:27.340555",
-    "date": "2026-10-29",
-    "summary": {
-      "new": 17,
-      "removed": 4,
-      "updated": 1
-    },
-    "changes": {
-      "new": [
-        {
-          "name": "Terbaik Ban Mian Fish Soup",
-          "address": "5 CHANGI BUSINESS PARK CENTRAL 1 #02-01 FOOD ARENA CHANGI CITY POINT, MR1 486038",
-          "type": "Hawker",
-          "number": "EEHK26100000139",
-          "scheme": "Eating Establishment",
-          "id": "5b328f6d-7c76-45e8-84e8-a6954ad0b0de",
-          "postal": "486038"
-        },
-        {
-          "name": "Malay&Western/WokFried@Cafeteria SCDFHQ (Mgd By Hong Yun Catering)",
-          "address": "91 UBI AVENUE 4 #02-00 HQ SINGAPORE CIVIL DEFENCE FORCE, Stall 2 408827",
-          "type": "Staff Canteen",
-          "number": "EESC20230000670",
-          "scheme": "Eating Establishment",
-          "id": "46fa89cb-eed4-4b8d-956d-0b283f5a5882",
-          "postal": "408827"
-        },
-        {
-          "name": "Majulah Nasi Padang",
-          "address": "1 JURONG WEST CENTRAL 2 #B1-42, #B1-43, #B1-44 JURONG POINT, Stall 12, Bagus 648886",
-          "type": "Hawker",
-          "number": "EEHK26100000134",
-          "scheme": "Eating Establishment",
-          "id": "acf5cf80-ccf0-4f46-b55e-76a0e175fb27",
-          "postal": "648886"
-        },
-        {
-          "name": "Triplets",
-          "address": "9 WOODLANDS AVENUE 9 #01-06 REPUBLIC POLYTECHNIC (RP) 738964",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26100000151",
-          "scheme": "Eating Establishment",
-          "id": "dab0805f-9331-4888-a1cd-a03c1fe02399",
-          "postal": "738964"
-        },
-        {
-          "name": "SELERA RESTAURANT",
-          "address": "15 MACKENZIE ROAD 228677",
-          "type": "Restaurant",
-          "number": "EERN21060012504",
-          "scheme": "Eating Establishment",
-          "id": "033b4db5-e729-40d2-a655-632a9c407a4e",
-          "postal": "228677"
-        },
-        {
-          "name": "Beverages & Snacks@Cafeteria SCDF HQ (Mgd by Hong Yun Catering)",
-          "address": "91 UBI AVENUE 4 #02-00 HQ SINGAPORE CIVIL DEFENCE FORCE 408827",
-          "type": "Staff Canteen",
-          "number": "EESC20230000671",
-          "scheme": "Eating Establishment",
-          "id": "66db4428-8fc0-4c6b-9274-fa204515a07d",
-          "postal": "408827"
-        },
-        {
-          "name": "SAKON THAI VILLAGE",
-          "address": "302 TIONG BAHRU ROAD #02-135 TIONG BAHRU PLAZA 168732",
-          "type": "Restaurant",
-          "number": "EERN21090012892",
-          "scheme": "Eating Establishment",
-          "id": "65a1b383-2510-4745-9dae-23d78efed785",
-          "postal": "168732"
-        },
-        {
-          "name": "ROTIKEK",
-          "address": "302 TENGAH PARK AVENUE #B1-K4 PARC POINT 690302",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB26100000152",
-          "scheme": "Eating Establishment",
-          "id": "42d34450-5869-4fe6-94cb-107c37145b50",
-          "postal": "690302"
-        },
-        {
-          "name": "Majulah Nasi Padang",
-          "address": "17 PETIR ROAD #02-15, #02-16, #02-18, #02-19, #02-20 HILLION MALL, Kopitiam Food Hall, Stall 16 678278",
-          "type": "Hawker",
-          "number": "EEHK26100000138",
-          "scheme": "Eating Establishment",
-          "id": "acf5cf80-ccf0-4f46-b55e-76a0e175fb27",
-          "postal": "678278"
-        },
-        {
-          "name": "Nasi Padang",
-          "address": "17A JURONG GATEWAY ROAD JURONG EAST BUS INTERCHANGE, Stall 2 , NTWU Canteen 608513",
-          "type": "Hawker",
-          "number": "EEHK26100000150",
-          "scheme": "Eating Establishment",
-          "id": "71d8b4f3-b437-4b6e-b67b-cfc619101180",
-          "postal": "608513"
-        },
-        {
-          "name": "SAI KITCHEN INDIAN MUSLIM & TANDOORI FOOD",
-          "address": "1 JURONG WEST CENTRAL 2 #B1-42/43/44 JURONG POINT, BAGUS (MR1) 648886",
-          "type": "Hawker",
-          "number": "EEHK26100000115",
-          "scheme": "Eating Establishment",
-          "id": "96c5a669-3eb5-4990-a5ed-ea036258293c",
-          "postal": "648886"
-        },
-        {
-          "name": "SAKON THAI",
-          "address": "1 PASIR RIS CLOSE #01-108 E!HUB@DOWNTOWN EAST 519599",
-          "type": "Restaurant",
-          "number": "EERT20220000713",
-          "scheme": "Eating Establishment",
-          "id": "4d60624a-70ec-4812-8be4-993ad3bc5831",
-          "postal": "519599"
-        },
-        {
-          "name": "Majulah Nasi Padang",
-          "address": "1 HOSPITAL CRESCENT SINGAPORE GENERAL HOSPITAL (BLK 6), Stall 4, Koufu 169608",
-          "type": "Hawker",
-          "number": "EEHK26100000137",
-          "scheme": "Eating Establishment",
-          "id": "acf5cf80-ccf0-4f46-b55e-76a0e175fb27",
-          "postal": "169608"
-        },
-        {
-          "name": "RM Food Manufacturing Pte Ltd",
-          "address": "24A SENOKO SOUTH ROAD #05-01 SELECT GROUP BUILDING 758099",
-          "type": "Catering Company",
-          "number": "FPCA26100000077",
-          "scheme": "Food Preparation Area",
-          "id": "f97455c4-c46f-4dee-8575-1343afb4665b",
-          "postal": "758099"
-        },
-        {
-          "name": "Terbaik Ban Mian & Fish Soup",
-          "address": "548 WOODLANDS DRIVE 44 KOUFU @ VISTA POINT #02-34 VISTA POINT, STALL 5 730548",
-          "type": "Hawker",
-          "number": "EEHK26100000140",
-          "scheme": "Eating Establishment",
-          "id": "c0d9d30d-5308-4c5a-9cc8-a39d00d4896f",
-          "postal": "730548"
-        },
-        {
-          "name": "CHEF CHICKEN RICE",
-          "address": "824 TAMPINES STREET 81 #01-38, Stall 5 @ BK 520824",
-          "type": "Hawker",
-          "number": "EEHK26100000153",
-          "scheme": "Eating Establishment",
-          "id": "12722e93-7eb4-4c75-9181-0eb1606d2ca3",
-          "postal": "520824"
-        },
-        {
-          "name": "Majulah Nasi Padang",
-          "address": "11 JALAN TAN TOCK SENG #01-13/14/15 TAN TOCK SENG HOSPITAL, Stall 19, Kopitiam 308433",
-          "type": "Hawker",
-          "number": "EEHK26100000135",
-          "scheme": "Eating Establishment",
-          "id": "acf5cf80-ccf0-4f46-b55e-76a0e175fb27",
-          "postal": "308433"
-        }
-      ],
-      "removed": [
-        {
-          "name": "SUBWAY",
-          "address": "60 JURONG WEST STREET 91 #01-03 NANYANG COMMUNITY CLUB 649040",
-          "type": "Restaurant",
-          "number": "EERN21110013198",
-          "scheme": "Eating Establishment",
-          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
-          "postal": "649040"
-        },
-        {
-          "name": "SUPER SUSHI",
-          "address": "4 TAMPINES CENTRAL 5 #B1-K4 TAMPINES MALL 529510",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20240000837",
-          "scheme": "Eating Establishment",
-          "id": "1d981b18-6ac5-4980-8ec8-31e1a8601928",
-          "postal": "529510"
-        },
-        {
-          "name": "MR BEAN",
-          "address": "90 HOUGANG AVENUE 10 #B1-13A HOUGANG MALL 538766",
-          "type": "Snack Bar / Bakery",
-          "number": "EESB20220000178",
-          "scheme": "Eating Establishment",
-          "id": "eac4ee95-a18c-4b71-9999-a22d314b11bf",
-          "postal": "538766"
-        },
-        {
-          "name": "SUBWAY",
-          "address": "253 JURONG EAST STREET 24 #01-261 YUHUA VILLAGE 600253",
-          "type": "Restaurant",
-          "number": "EERT20240001151",
-          "scheme": "Eating Establishment",
-          "id": "8f8a812e-a782-41ce-8b8f-503d10e22218",
-          "postal": "600253"
-        }
-      ],
-      "updated": [
-        {
-          "previous": {
-            "name": "Kubis Authentic Korean Food @ Woodleigh Village Hawker Centre",
-            "address": "202C WOODLEIGH LINK #01-36 WOODLEIGH VILLAGE 363202",
-            "type": "Hawker",
-            "number": "EEHK20250000471",
-            "scheme": "Eating Establishment",
-            "id": "72f74b55-08dd-46c3-b2c7-5ae2bd5d52df",
-            "postal": "363202"
-          },
-          "current": {
-            "name": "Kubis Authentic Korean Food @ Woodleigh Village Hawker Centre",
-            "address": "202C WOODLEIGH LINK #01-36, STALL 36, Woodleigh Village Hawker Centre 363202",
-            "type": "Hawker",
-            "number": "EEHK20250000471",
-            "scheme": "Eating Establishment",
-            "id": "72f74b55-08dd-46c3-b2c7-5ae2bd5d52df",
-            "postal": "363202"
           }
         }
       ]
